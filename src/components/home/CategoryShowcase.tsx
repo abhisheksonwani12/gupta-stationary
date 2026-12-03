@@ -34,23 +34,27 @@ export default function CategoryShowcase() {
             <Link
               key={category.id}
               href={`/shop/${category.slug}`}
-              className="group flex flex-col"
+              className="group flex flex-col bg-white border border-[#EAE6DF] rounded-lg p-3 transition-all duration-300 hover:-translate-y-1 hover:border-[#B38E5D]/60 hover:shadow-luxury"
             >
-              <div className="relative aspect-square bg-[#F7F5F0] border border-[#EAE6DF] rounded-md overflow-hidden transition-all duration-300 group-hover:border-[#18181B] group-hover:shadow-luxury">
+              <div className="relative aspect-square bg-gradient-to-b from-white via-[#FDFCFB] to-[#F7F4EE] border border-[#F2EFE9] rounded-md overflow-hidden p-4 flex items-center justify-center">
                 <img
                   src={category.image}
                   alt={category.name}
-                  className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                  loading="lazy"
+                  className="w-full h-full object-contain drop-shadow-[0_6px_12px_rgba(0,0,0,0.06)] transition-transform duration-500 ease-out group-hover:scale-108"
                 />
               </div>
 
-              <div className="mt-2.5">
-                <h3 className="text-xs sm:text-sm font-medium text-[#18181B] group-hover:text-[#967448] transition-colors line-clamp-1">
-                  {category.name}
-                </h3>
-                <span className="text-[11px] text-[#8A8780] lowercase">
-                  {category.itemCount} items
-                </span>
+              <div className="mt-3 px-0.5 flex items-center justify-between gap-2">
+                <div className="min-w-0">
+                  <h3 className="text-xs sm:text-sm font-semibold text-[#18181B] group-hover:text-[#967448] transition-colors truncate">
+                    {category.name}
+                  </h3>
+                  <span className="text-[11px] text-[#8A8780]">
+                    {category.itemCount} items
+                  </span>
+                </div>
+                <ArrowUpRight className="w-3.5 h-3.5 text-[#B38E5D] opacity-0 -translate-x-1 group-hover:opacity-100 group-hover:translate-x-0 transition-all shrink-0" />
               </div>
             </Link>
           ))}

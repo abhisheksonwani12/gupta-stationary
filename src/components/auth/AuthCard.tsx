@@ -20,7 +20,7 @@ interface AuthCardProps {
 export default function AuthCard({
   initialMode = "login",
   initialMethod = "email",
-  redirectTo,
+  redirectTo = "/",
   onSuccess,
   title,
   subtitle,

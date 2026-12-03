@@ -21,7 +21,12 @@ export default function ProductCard({ product }: ProductCardProps) {
 
   const isFavorited = isInWishlist(product.id);
   const secondImage = product.images[1] || product.images[0];
+  const hasSecondImage = Boolean(product.images[1] && product.images[1] !== product.images[0]);
   const isOutOfStock = (product.stock ?? 0) <= 0;
+  const discountPercent =
+    product.originalPrice && product.originalPrice > product.price
+      ? Math.round(((product.originalPrice - product.price) / product.originalPrice) * 100)
+      : 0;
 
   const handleQuickAdd = (e: React.MouseEvent) => {
     e.preventDefault();
@@ -42,24 +47,29 @@ export default function ProductCard({ product }: ProductCardProps) {
 
   return (
     <div
-      className={`group relative bg-white border border-[#EAE6DF] rounded-md flex flex-col justify-between overflow-hidden transition-all duration-300 hover:border-[#1C1C1C]/30 hover:shadow-luxury ${
+      className={`group relative bg-white border border-[#EAE6DF] rounded-lg flex flex-col justify-between overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:border-[#B38E5D]/60 hover:shadow-luxury ${
         isOutOfStock ? "opacity-75" : ""
       }`}
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
     >
-      {/* Top Image Container */}
-      <div className="relative aspect-square bg-[#F7F5F0]/70 overflow-hidden">
-        {/* Single Minimal Badge */}
-        {badge && (
-          <div className="absolute top-3 left-3 z-10">
+      {/* Top Studio Image Container */}
+      <div className="relative aspect-square bg-gradient-to-b from-white via-[#FDFCFB] to-[#F7F4EE] border-b border-[#F2EFE9] overflow-hidden">
+        {/* Badges (Top Left) */}
+        <div className="absolute top-3 left-3 z-10 flex flex-col gap-1.5 items-start">
+          {badge && (
             <span
-              className={`text-[10px] font-medium tracking-wider uppercase px-2.5 py-1 rounded-sm border shadow-xs ${badge.style}`}
+              className={`text-[10px] font-semibold tracking-wider uppercase px-2.5 py-1 rounded-sm border shadow-xs ${badge.style}`}
             >
               {badge.label}
             </span>
-          </div>
-        )}
+          )}
+          {!isOutOfStock && discountPercent > 0 && (
+            <span className="text-[10px] font-bold tracking-wide uppercase px-2 py-0.5 rounded-sm bg-[#B38E5D]/12 text-[#895037] border border-[#B38E5D]/25">
+              {discountPercent}% OFF
+            </span>
+          )}
+        </div>
 
         {/* Wishlist Button - Subtle & Elegant */}
         <button
@@ -71,21 +81,32 @@ export default function ProductCard({ product }: ProductCardProps) {
           className={`absolute top-3 right-3 z-10 w-8 h-8 rounded-full flex items-center justify-center transition-all duration-200 border ${
             isFavorited
               ? "bg-white border-red-200 text-red-600 shadow-sm opacity-100"
-              : "bg-white/90 border-transparent text-gray-500 hover:text-black opacity-0 group-hover:opacity-100 shadow-xs"
+              : "bg-white/95 border-[#EAE6DF] text-gray-500 hover:text-black opacity-0 group-hover:opacity-100 shadow-xs"
           }`}
         >
           <Heart className={`w-3.5 h-3.5 ${isFavorited ? "fill-red-600" : ""}`} />
         </button>
 
-        {/* Product Image Link */}
-        <Link href={`/product/${product.slug}`} className="block w-full h-full p-2 flex items-center justify-center">
+        {/* Product Image Link with Smooth Studio Framing & Crossfade */}
+        <Link href={`/product/${product.slug}`} className="relative block w-full h-full p-5 sm:p-6 flex items-center justify-center">
           <img
-            src={isHovered ? secondImage : product.images[0]}
+            src={product.images[0]}
             alt={product.name}
-            className={`w-full h-full object-contain transition-transform duration-500 ease-out group-hover:scale-105 ${
-              isOutOfStock ? "grayscale contrast-75" : ""
-            }`}
+            loading="lazy"
+            className={`w-full h-full object-contain drop-shadow-[0_6px_12px_rgba(0,0,0,0.06)] transition-all duration-500 ease-out ${
+              hasSecondImage && isHovered ? "opacity-0 scale-95" : "opacity-100 group-hover:scale-105"
+            } ${isOutOfStock ? "grayscale contrast-75" : ""}`}
           />
+          {hasSecondImage && (
+            <img
+              src={secondImage}
+              alt={`${product.name} alternate view`}
+              loading="lazy"
+              className={`absolute inset-0 w-full h-full p-5 sm:p-6 object-contain drop-shadow-[0_6px_12px_rgba(0,0,0,0.06)] transition-all duration-500 ease-out ${
+                isHovered ? "opacity-100 scale-105" : "opacity-0 scale-100 pointer-events-none"
+              } ${isOutOfStock ? "grayscale contrast-75" : ""}`}
+            />
+          )}
         </Link>
 
         {/* Quick Add Overlay on Desktop */}

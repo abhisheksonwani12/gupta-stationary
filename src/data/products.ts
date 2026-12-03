@@ -1614,8 +1614,7 @@ export const PRODUCTS: Product[] = [
     "isEcoFriendly": false,
     "sku": "ORIENT-COP-500",
     "images": [
-      "https://ggumahzbwhgvgortfnvz.supabase.co/storage/v1/object/public/product-images/orient-copier-paper-ream.jpg",
-      "https://ggumahzbwhgvgortfnvz.supabase.co/storage/v1/object/public/product-images/copier-paper.jpg"
+      "https://ggumahzbwhgvgortfnvz.supabase.co/storage/v1/object/public/product-images/orient-copier-paper-ream.jpg"
     ],
     "shortDescription": "Affordable, versatile 70 GSM multi-purpose copier paper for daily xerox, study materials, and office prints.",
     "description": "Orient Copier Paper provides exceptional value for commercial xerox centers, coaching institutes, schools, and offices requiring high-volume economical duplicating paper.",
@@ -3244,8 +3243,7 @@ export const PRODUCTS: Product[] = [
     "isNew": false,
     "sku": "CAMEL-GUM-75",
     "images": [
-      "https://ggumahzbwhgvgortfnvz.supabase.co/storage/v1/object/public/product-images/camel-office-gum.jpg",
-      "https://ggumahzbwhgvgortfnvz.supabase.co/storage/v1/object/public/product-images/office-supplies.jpg"
+      "https://ggumahzbwhgvgortfnvz.supabase.co/storage/v1/object/public/product-images/camel-synthetic-office-gum-75ml-dispenser-3.jpg"
     ],
     "shortDescription": "Camel non-toxic transparent paper gum adhesive (75ml Dispenser) for office envelopes & documents.",
     "description": "Camel Office Gum is a classic transparent adhesive crafted for smooth, ripple-free gluing of envelopes, paper documents, labels, and receipts without page wrinkling.",

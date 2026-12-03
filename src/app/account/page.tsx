@@ -100,6 +100,7 @@ function AccountDashboardContent() {
       <div className="min-h-screen bg-[#FAF8F5] py-12 sm:py-20 flex flex-col items-center justify-center p-4">
         <AuthCard
           initialMode="login"
+          redirectTo="/"
           title="Sign In to Your Account"
           subtitle="Access your orders, saved addresses, and loyalty points"
         />

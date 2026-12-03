@@ -8,7 +8,7 @@ import AuthCard from "@/components/auth/AuthCard";
 
 function LoginContent() {
   const searchParams = useSearchParams();
-  const redirect = searchParams.get("redirect") || "/account";
+  const redirect = searchParams.get("redirect") || "/";
 
   return (
     <div className="min-h-[80vh] bg-[#FDFCFB] flex flex-col justify-center items-center py-12 px-4 sm:px-6 lg:px-8">

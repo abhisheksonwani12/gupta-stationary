@@ -153,23 +153,23 @@ export default function ProductDetailPage({ params }: ProductPageProps) {
           {/* Left Column: Image Gallery */}
           <div className="lg:col-span-7 space-y-4">
             {/* Main Featured Image */}
-            <div className="relative aspect-square bg-[#FAF8F5] border border-[#E8E3DA] overflow-hidden group">
+            <div className="relative aspect-square bg-gradient-to-b from-white via-[#FDFCFB] to-[#F7F4EE] border border-[#EAE6DF] rounded-lg p-6 sm:p-10 overflow-hidden group shadow-soft flex items-center justify-center">
               <img
                 src={product.images[selectedImage] || product.images[0]}
                 alt={product.name}
-                className="w-full h-full object-cover transition-transform duration-500 hover:scale-110"
+                className="w-full h-full object-contain drop-shadow-[0_10px_24px_rgba(0,0,0,0.08)] transition-transform duration-500 group-hover:scale-105"
               />
 
               {/* Badges */}
               <div className="absolute top-4 left-4 flex flex-col gap-1.5">
                 {product.isBestseller && (
-                  <span className="bg-[#1C1C1C] text-white text-xs font-bold uppercase tracking-wider px-3 py-1">
+                  <span className="bg-[#1C1C1C] text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-sm shadow-xs">
                     Bestseller
                   </span>
                 )}
                 {product.isEcoFriendly && (
-                  <span className="bg-emerald-800 text-white text-xs font-bold uppercase tracking-wider px-3 py-1">
-                    Eco-Friendly 🌱
+                  <span className="bg-emerald-800 text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-sm shadow-xs">
+                    Eco-Friendly
                   </span>
                 )}
               </div>
@@ -182,13 +182,13 @@ export default function ProductDetailPage({ params }: ProductPageProps) {
                   <button
                     key={idx}
                     onClick={() => setSelectedImage(idx)}
-                    className={`relative w-20 h-20 bg-[#FAF8F5] border-2 flex-shrink-0 overflow-hidden transition-all ${
+                    className={`relative w-20 h-20 bg-white p-1.5 rounded-md border-2 flex-shrink-0 overflow-hidden transition-all ${
                       selectedImage === idx
                         ? "border-[#1C1C1C] shadow-md"
                         : "border-[#E8E3DA] opacity-70 hover:opacity-100"
                     }`}
                   >
-                    <img src={img} alt="" className="w-full h-full object-cover" />
+                    <img src={img} alt="" className="w-full h-full object-contain" />
                   </button>
                 ))}
               </div>
