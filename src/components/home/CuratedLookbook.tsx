@@ -1,11 +1,12 @@
 import React from "react";
 import Link from "next/link";
 import { ArrowRight, Check } from "lucide-react";
+import ScrollReveal from "@/components/ui/ScrollReveal";
 
 export default function CuratedLookbook() {
   return (
     <section className="py-16 sm:py-20 bg-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <ScrollReveal className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-xl mx-auto mb-12">
           <span className="text-[11px] uppercase tracking-[0.18em] font-medium text-[#967448]">
             Solutions
@@ -18,9 +19,9 @@ export default function CuratedLookbook() {
         {/* 2-Column Split */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
           {/* Card 1: Corporate & Office Suite */}
-          <div className="group bg-gradient-to-b from-[#FBFBFA] to-[#F7F5F0]/60 border border-[#EAE6DF] rounded-lg overflow-hidden flex flex-col justify-between p-8 sm:p-10 hover:border-[#B38E5D]/60 hover:shadow-luxury transition-all duration-300">
+          <div className="group bg-gradient-to-br from-indigo-50/70 via-white to-sky-50/50 border border-indigo-100 rounded-xl overflow-hidden flex flex-col justify-between p-8 sm:p-10 hover:border-indigo-300 hover:shadow-luxury transition-all duration-300">
             <div className="space-y-4 max-w-md">
-              <span className="text-[10px] uppercase font-semibold tracking-wider text-[#967448] bg-white px-2.5 py-1 border border-[#EAE6DF] rounded-sm inline-block">
+              <span className="text-[10px] uppercase font-semibold tracking-wider text-indigo-700 bg-indigo-50 px-2.5 py-1 border border-indigo-200 rounded-full inline-block">
                 For Offices & Enterprises
               </span>
               <h3 className="font-serif text-xl sm:text-2xl font-bold text-[#141416]">
@@ -46,7 +47,7 @@ export default function CuratedLookbook() {
               <div className="pt-3">
                 <Link
                   href="/shop/office-stationery"
-                  className="inline-flex items-center gap-2 px-5 py-2.5 bg-[#18181B] hover:bg-[#967448] text-white text-xs font-semibold uppercase tracking-wider transition-colors rounded-sm shadow-xs"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold uppercase tracking-wider transition-colors rounded-md shadow-xs"
                 >
                   <span>Explore Office Supplies</span>
                   <ArrowRight className="w-3.5 h-3.5" />
@@ -54,20 +55,20 @@ export default function CuratedLookbook() {
               </div>
             </div>
 
-            <div className="mt-8 h-60 sm:h-64 rounded-lg bg-gradient-to-b from-white to-[#FAF8F5] border border-[#EAE6DF] p-6 overflow-hidden flex items-center justify-center">
+            <div className="mt-8 h-60 sm:h-64 rounded-lg bg-[#FAF8F5] border border-[#EAE6DF] overflow-hidden">
               <img
                 src="/images/products/office-supplies.jpg"
                 alt="Corporate Office Supplies"
                 loading="lazy"
-                className="w-full h-full object-contain drop-shadow-[0_10px_20px_rgba(0,0,0,0.08)] group-hover:scale-105 transition-transform duration-500"
+                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               />
             </div>
           </div>
 
           {/* Card 2: Academic & Student Excellence */}
-          <div className="group bg-gradient-to-b from-[#FBFBFA] to-[#F7F5F0]/60 border border-[#EAE6DF] rounded-lg overflow-hidden flex flex-col justify-between p-8 sm:p-10 hover:border-[#B38E5D]/60 hover:shadow-luxury transition-all duration-300">
+          <div className="group bg-gradient-to-br from-amber-50/70 via-white to-rose-50/50 border border-amber-100 rounded-xl overflow-hidden flex flex-col justify-between p-8 sm:p-10 hover:border-amber-300 hover:shadow-luxury transition-all duration-300">
             <div className="space-y-4 max-w-md">
-              <span className="text-[10px] uppercase font-semibold tracking-wider text-[#967448] bg-white px-2.5 py-1 border border-[#EAE6DF] rounded-sm inline-block">
+              <span className="text-[10px] uppercase font-semibold tracking-wider text-amber-800 bg-amber-50 px-2.5 py-1 border border-amber-200 rounded-full inline-block">
                 For Schools, Colleges & Students
               </span>
               <h3 className="font-serif text-xl sm:text-2xl font-bold text-[#141416]">
@@ -93,7 +94,7 @@ export default function CuratedLookbook() {
               <div className="pt-3">
                 <Link
                   href="/shop/notebooks-notepads"
-                  className="inline-flex items-center gap-2 px-5 py-2.5 bg-[#18181B] hover:bg-[#967448] text-white text-xs font-semibold uppercase tracking-wider transition-colors rounded-sm shadow-xs"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 bg-amber-600 hover:bg-amber-700 text-white text-xs font-semibold uppercase tracking-wider transition-colors rounded-md shadow-xs"
                 >
                   <span>Explore Student Supplies</span>
                   <ArrowRight className="w-3.5 h-3.5" />
@@ -101,17 +102,17 @@ export default function CuratedLookbook() {
               </div>
             </div>
 
-            <div className="mt-8 h-60 sm:h-64 rounded-lg bg-gradient-to-b from-white to-[#FAF8F5] border border-[#EAE6DF] p-6 overflow-hidden flex items-center justify-center">
+            <div className="mt-8 h-60 sm:h-64 rounded-lg bg-[#FAF8F5] border border-[#EAE6DF] overflow-hidden">
               <img
                 src="/images/products/classmate-longbook.jpg"
                 alt="Student Notebooks"
                 loading="lazy"
-                className="w-full h-full object-contain drop-shadow-[0_10px_20px_rgba(0,0,0,0.08)] group-hover:scale-105 transition-transform duration-500"
+                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               />
             </div>
           </div>
         </div>
-      </div>
+      </ScrollReveal>
     </section>
   );
 }

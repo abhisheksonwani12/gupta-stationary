@@ -36,11 +36,6 @@ export default function Navbar() {
   const { user, isAuthenticated, logout } = useAuth();
   const pathname = usePathname();
 
-  // Hide customer navbar inside admin panel
-  if (pathname?.startsWith("/admin")) {
-    return null;
-  }
-
   useEffect(() => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 20);
@@ -53,6 +48,11 @@ export default function Navbar() {
     setIsMobileMenuOpen(false);
     setActiveMegaMenu(null);
   }, [pathname]);
+
+  // Hide customer navbar inside admin panel
+  if (pathname?.startsWith("/admin")) {
+    return null;
+  }
 
   return (
     <>

@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import ProductCard from "@/components/products/ProductCard";
+import ScrollReveal from "@/components/ui/ScrollReveal";
 import { PRODUCTS } from "@/data/products";
 import { useInventory } from "@/context/InventoryContext";
 
@@ -24,7 +25,7 @@ export default function BestsellersCarousel() {
 
   return (
     <section className="py-16 sm:py-20 bg-[#FBFBFA] border-y border-[#EAE6DF]">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <ScrollReveal className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header with Tabs */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-6 border-b border-[#EAE6DF] pb-5">
           <div>
@@ -40,30 +41,30 @@ export default function BestsellersCarousel() {
           <div className="flex items-center gap-2 overflow-x-auto pb-1">
             <button
               onClick={() => setActiveTab("bestsellers")}
-              className={`px-3.5 py-1.5 text-xs font-medium rounded-full transition-all whitespace-nowrap ${
+              className={`px-4 py-1.5 text-xs font-semibold rounded-full transition-all whitespace-nowrap ${
                 activeTab === "bestsellers"
-                  ? "bg-[#18181B] text-white shadow-xs"
-                  : "bg-white text-[#57534E] hover:text-black border border-[#EAE6DF]"
+                  ? "bg-indigo-600 text-white shadow-sm"
+                  : "bg-white text-[#57534E] hover:text-indigo-700 border border-[#EAE6DF] hover:border-indigo-200"
               }`}
             >
               Top Bestsellers
             </button>
             <button
               onClick={() => setActiveTab("eco")}
-              className={`px-3.5 py-1.5 text-xs font-medium rounded-full transition-all whitespace-nowrap ${
+              className={`px-4 py-1.5 text-xs font-semibold rounded-full transition-all whitespace-nowrap ${
                 activeTab === "eco"
-                  ? "bg-[#18181B] text-white shadow-xs"
-                  : "bg-white text-[#57534E] hover:text-black border border-[#EAE6DF]"
+                  ? "bg-emerald-600 text-white shadow-sm"
+                  : "bg-white text-[#57534E] hover:text-emerald-700 border border-[#EAE6DF] hover:border-emerald-200"
               }`}
             >
               Eco-Friendly
             </button>
             <button
               onClick={() => setActiveTab("all")}
-              className={`px-3.5 py-1.5 text-xs font-medium rounded-full transition-all whitespace-nowrap ${
+              className={`px-4 py-1.5 text-xs font-semibold rounded-full transition-all whitespace-nowrap ${
                 activeTab === "all"
-                  ? "bg-[#18181B] text-white shadow-xs"
-                  : "bg-white text-[#57534E] hover:text-black border border-[#EAE6DF]"
+                  ? "bg-amber-600 text-white shadow-sm"
+                  : "bg-white text-[#57534E] hover:text-amber-700 border border-[#EAE6DF] hover:border-amber-200"
               }`}
             >
               All Essentials
@@ -72,7 +73,7 @@ export default function BestsellersCarousel() {
         </div>
 
         {/* Product Grid */}
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-6">
+        <div key={activeTab} className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 animate-fade-up">
           {displayedProducts.map((product) => (
             <ProductCard key={product.id} product={product} />
           ))}
@@ -82,13 +83,13 @@ export default function BestsellersCarousel() {
         <div className="mt-12 text-center">
           <Link
             href="/shop"
-            className="inline-flex items-center gap-2 px-7 py-3.5 bg-[#18181B] hover:bg-[#967448] text-white text-xs font-semibold uppercase tracking-wider transition-colors rounded-sm shadow-sm"
+            className="inline-flex items-center gap-2 px-7 py-3.5 bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold uppercase tracking-wider transition-colors rounded-md shadow-sm"
           >
             <span>Browse Full 142 Products Catalog</span>
             <ArrowRight className="w-3.5 h-3.5" />
           </Link>
         </div>
-      </div>
+      </ScrollReveal>
     </section>
   );
 }
