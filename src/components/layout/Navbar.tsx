@@ -22,7 +22,7 @@ import CartDrawer from "@/components/cart/CartDrawer";
 import { useCart } from "@/context/CartContext";
 import { useWishlist } from "@/context/WishlistContext";
 import { useAuth } from "@/context/AuthContext";
-import { CATEGORIES } from "@/data/products";
+import { CATEGORIES, PRODUCTS } from "@/data/products";
 
 export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -131,7 +131,7 @@ export default function Navbar() {
                         href="/shop"
                         className="font-semibold text-[#18181B] hover:text-[#967448] inline-flex items-center gap-1 transition-colors"
                       >
-                        <span>View all 142 products</span>
+                        <span>View all {PRODUCTS.length} products</span>
                         <ArrowRight className="w-3.5 h-3.5" />
                       </Link>
                     </div>
@@ -318,7 +318,7 @@ export default function Navbar() {
                   href="/shop"
                   className="block py-2 text-[#18181B] border-b border-[#F0ECE4]"
                 >
-                  All 142 Products
+                  All {PRODUCTS.length} Products
                 </Link>
                 <Link
                   href="/bulk-orders"

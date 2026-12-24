@@ -3,7 +3,7 @@
 import React, { useEffect, useRef } from "react";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
-import { CATEGORIES } from "@/data/products";
+import { CATEGORIES, PRODUCTS } from "@/data/products";
 import ScrollReveal from "@/components/ui/ScrollReveal";
 
 const CARD_TINTS = [
@@ -55,7 +55,7 @@ export default function CategoryShowcase() {
             href="/shop"
             className="text-xs font-semibold uppercase tracking-wider text-[#18181B] hover:text-[#967448] transition-colors inline-flex items-center gap-1 self-start sm:self-auto"
           >
-            <span>All 142 Products</span>
+            <span>All {PRODUCTS.length} Products</span>
             <ArrowUpRight className="w-3.5 h-3.5" />
           </Link>
         </div>

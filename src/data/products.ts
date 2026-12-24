@@ -1,4 +1,5 @@
 import { Product, Category } from "@/types";
+import { CATALOGUE_PRODUCTS } from "./catalogueProducts";
 
 export const CATEGORIES: Category[] = [
   {
@@ -8950,5 +8951,6 @@ export const PRODUCTS: Product[] = [
         "pricePerUnit": 148.75
       }
     ]
-  }
+  },
+  ...CATALOGUE_PRODUCTS,
 ];

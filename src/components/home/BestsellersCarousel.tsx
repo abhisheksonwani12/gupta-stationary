@@ -85,7 +85,7 @@ export default function BestsellersCarousel() {
             href="/shop"
             className="inline-flex items-center gap-2 px-7 py-3.5 bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold uppercase tracking-wider transition-colors rounded-md shadow-sm"
           >
-            <span>Browse Full 142 Products Catalog</span>
+            <span>Browse Full {liveList.length} Products Catalog</span>
             <ArrowRight className="w-3.5 h-3.5" />
           </Link>
         </div>
