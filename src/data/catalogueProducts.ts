@@ -1,4 +1,4 @@
-import { Product } from "@/types";
+import type { Product } from "@/types";
 
 interface CatalogueSeed {
   name: string;
@@ -218,7 +218,7 @@ function slugify(text: string): string {
 export const CATALOGUE_PRODUCTS: Product[] = CATALOGUE_SEEDS.map((item, idx) => {
   const slug = slugify(item.name);
   const mrp = Math.round(item.price * 1.15);
-  const img = item.image || DEFAULT_IMAGE_BY_CATEGORY[item.category];
+  const img = item.image || `/images/placeholders/${slug}.svg`;
 
   return {
     id: `cat205-${slug}`,
