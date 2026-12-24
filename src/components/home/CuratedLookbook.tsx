@@ -19,9 +19,9 @@ export default function CuratedLookbook() {
         {/* 2-Column Split */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
           {/* Card 1: Corporate & Office Suite */}
-          <div className="group bg-gradient-to-br from-indigo-50/70 via-white to-sky-50/50 border border-indigo-100 rounded-xl overflow-hidden flex flex-col justify-between p-8 sm:p-10 hover:border-indigo-300 hover:shadow-luxury transition-all duration-300">
+          <div className="group bg-[#F0FDFA] border border-teal-100 rounded-xl overflow-hidden flex flex-col justify-between p-8 sm:p-10 hover:border-teal-300 hover:shadow-luxury transition-all duration-300">
             <div className="space-y-4 max-w-md">
-              <span className="text-[10px] uppercase font-semibold tracking-wider text-indigo-700 bg-indigo-50 px-2.5 py-1 border border-indigo-200 rounded-full inline-block">
+              <span className="text-[10px] uppercase font-semibold tracking-wider text-teal-800 bg-white px-2.5 py-1 border border-teal-200 rounded-md inline-block">
                 For Offices & Enterprises
               </span>
               <h3 className="font-serif text-xl sm:text-2xl font-bold text-[#141416]">
@@ -47,7 +47,7 @@ export default function CuratedLookbook() {
               <div className="pt-3">
                 <Link
                   href="/shop/office-stationery"
-                  className="inline-flex items-center gap-2 px-5 py-2.5 bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold uppercase tracking-wider transition-colors rounded-md shadow-xs"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 bg-teal-700 hover:bg-teal-800 text-white text-xs font-semibold uppercase tracking-wider transition-colors rounded-md shadow-xs"
                 >
                   <span>Explore Office Supplies</span>
                   <ArrowRight className="w-3.5 h-3.5" />
@@ -66,9 +66,9 @@ export default function CuratedLookbook() {
           </div>
 
           {/* Card 2: Academic & Student Excellence */}
-          <div className="group bg-gradient-to-br from-amber-50/70 via-white to-rose-50/50 border border-amber-100 rounded-xl overflow-hidden flex flex-col justify-between p-8 sm:p-10 hover:border-amber-300 hover:shadow-luxury transition-all duration-300">
+          <div className="group bg-[#FFFBEB] border border-amber-100 rounded-xl overflow-hidden flex flex-col justify-between p-8 sm:p-10 hover:border-amber-300 hover:shadow-luxury transition-all duration-300">
             <div className="space-y-4 max-w-md">
-              <span className="text-[10px] uppercase font-semibold tracking-wider text-amber-800 bg-amber-50 px-2.5 py-1 border border-amber-200 rounded-full inline-block">
+              <span className="text-[10px] uppercase font-semibold tracking-wider text-amber-800 bg-white px-2.5 py-1 border border-amber-200 rounded-md inline-block">
                 For Schools, Colleges & Students
               </span>
               <h3 className="font-serif text-xl sm:text-2xl font-bold text-[#141416]">

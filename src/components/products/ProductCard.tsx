@@ -72,7 +72,7 @@ export default function ProductCard({ product }: ProductCardProps) {
   const badge = isOutOfStock
     ? { label: "Out of Stock", style: "bg-gray-100 text-gray-600 border-gray-200" }
     : product.isBestseller
-    ? { label: "Bestseller", style: "bg-indigo-600 text-white border-transparent" }
+    ? { label: "Bestseller", style: "bg-teal-700 text-white border-transparent" }
     : product.isEcoFriendly
     ? { label: "Eco-Friendly", style: "bg-emerald-600 text-white border-transparent" }
     : null;
@@ -166,7 +166,7 @@ export default function ProductCard({ product }: ProductCardProps) {
               className={`w-full py-2.5 px-4 text-xs font-semibold tracking-wider uppercase transition-all duration-200 flex items-center justify-center gap-2 rounded-sm shadow-md ${
                 justAdded
                   ? "bg-emerald-600 text-white"
-                  : "bg-indigo-600 text-white hover:bg-indigo-700"
+                  : "bg-teal-700 text-white hover:bg-teal-800"
               }`}
             >
               {justAdded ? (

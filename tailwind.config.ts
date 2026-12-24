@@ -35,9 +35,9 @@ const config: Config = {
         }
       },
       fontFamily: {
-        sans: ["var(--font-geist-sans)", "Geist", "Inter", "sans-serif"],
+        sans: ["var(--font-geist-sans)", "Geist", "sans-serif"],
         mono: ["var(--font-geist-mono)", "monospace"],
-        serif: ["Playfair Display", "Cormorant Garamond", "Georgia", "serif"],
+        serif: ["var(--font-geist-sans)", "Geist", "sans-serif"],
       },
       letterSpacing: {
         luxury: "0.12em",

@@ -17,12 +17,11 @@ const HERO_SLIDES = [
     image: "/images/hero/hero-single-pen.jpg",
     itemLabel: "Featured: Mastercraft Fountain Pen",
     icon: PenTool,
-    bgClass: "from-[#EEF2FF] via-[#FAF8F5] to-[#FEF3C7]/45",
-    pillClass: "bg-indigo-50/95 border-indigo-200 text-indigo-700",
-    dotClass: "bg-indigo-600",
-    ctaClass: "bg-indigo-600 hover:bg-indigo-700",
-    progressClass: "bg-indigo-600",
-    glowClass: "bg-indigo-400/20",
+    bgClass: "bg-[#F0FDFA]",
+    pillClass: "bg-white border-teal-200 text-teal-800",
+    dotClass: "bg-teal-600",
+    ctaClass: "bg-teal-700 hover:bg-teal-800",
+    progressClass: "bg-teal-700",
   },
   {
     id: 2,
@@ -35,12 +34,11 @@ const HERO_SLIDES = [
     image: "/images/hero/hero-single-notebook.jpg",
     itemLabel: "Featured: Aurora Sage Linen Journal",
     icon: Sparkles,
-    bgClass: "from-[#FFF7ED] via-[#FAF8F5] to-[#FCE7F3]/45",
-    pillClass: "bg-amber-50/95 border-amber-200 text-amber-800",
+    bgClass: "bg-[#FFFBEB]",
+    pillClass: "bg-white border-amber-200 text-amber-800",
     dotClass: "bg-amber-600",
     ctaClass: "bg-amber-600 hover:bg-amber-700",
     progressClass: "bg-amber-600",
-    glowClass: "bg-amber-400/20",
   },
   {
     id: 3,
@@ -53,12 +51,11 @@ const HERO_SLIDES = [
     image: "/images/hero/hero-single-seedpencil.jpg",
     itemLabel: "Featured: Plantable Seed Pencil",
     icon: Leaf,
-    bgClass: "from-[#ECFDF5] via-[#FAF8F5] to-[#FEF9C3]/45",
-    pillClass: "bg-emerald-50/95 border-emerald-200 text-emerald-700",
+    bgClass: "bg-[#ECFDF5]",
+    pillClass: "bg-white border-emerald-200 text-emerald-800",
     dotClass: "bg-emerald-600",
-    ctaClass: "bg-emerald-600 hover:bg-emerald-700",
-    progressClass: "bg-emerald-600",
-    glowClass: "bg-emerald-400/20",
+    ctaClass: "bg-emerald-700 hover:bg-emerald-800",
+    progressClass: "bg-emerald-700",
   },
 ];
 
@@ -101,10 +98,8 @@ export default function HeroSlider() {
     <section
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
-      className={`relative w-full min-h-[calc(100vh-80px)] lg:min-h-[calc(100vh-90px)] flex items-center overflow-hidden border-b border-[#EAE6DF] select-none bg-gradient-to-br transition-colors duration-700 ${slide.bgClass}`}
+      className={`relative w-full min-h-[calc(100vh-80px)] lg:min-h-[calc(100vh-90px)] flex items-center overflow-hidden border-b border-[#EAE6DF] select-none transition-colors duration-500 ${slide.bgClass}`}
     >
-      {/* Ambient Color Glow */}
-      <div className={`absolute -top-24 -left-24 w-96 h-96 rounded-full blur-3xl pointer-events-none transition-colors duration-700 ${slide.glowClass}`} />
       {/* Photo Showcase - Shifted towards the right side */}
       <div className="absolute inset-y-0 right-0 w-full md:w-[60%] lg:w-[55%] z-0 overflow-hidden">
         {HERO_SLIDES.map((s, idx) => (

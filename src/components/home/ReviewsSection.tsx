@@ -50,9 +50,9 @@ export default function ReviewsSection() {
         <div
           onMouseEnter={() => setIsHovered(true)}
           onMouseLeave={() => setIsHovered(false)}
-          className="bg-gradient-to-br from-[#FFFBEB]/80 via-[#FAF8F5] to-[#EEF2FF]/70 border border-indigo-100 rounded-xl p-8 sm:p-12 relative max-w-4xl mx-auto mb-16 shadow-soft"
+          className="bg-[#FAF8F5] border border-[#EAE6DF] rounded-xl p-8 sm:p-12 relative max-w-4xl mx-auto mb-16 shadow-soft"
         >
-          <Quote className="absolute top-6 right-6 w-12 h-12 text-indigo-200/70" />
+          <Quote className="absolute top-6 right-6 w-12 h-12 text-[#E8E3DA]" />
 
           <div key={activeTestimonial} className="space-y-4 animate-fade-up">
             <div className="flex items-center gap-1 text-amber-500">
@@ -136,7 +136,7 @@ export default function ReviewsSection() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
             {INSTITUTIONAL_REVIEWS.map((inst, idx) => {
               const accents = [
-                "text-indigo-700 border-indigo-100 hover:border-indigo-300",
+                "text-teal-700 border-teal-100 hover:border-teal-300",
                 "text-emerald-700 border-emerald-100 hover:border-emerald-300",
                 "text-amber-700 border-amber-100 hover:border-amber-300",
                 "text-rose-700 border-rose-100 hover:border-rose-300",

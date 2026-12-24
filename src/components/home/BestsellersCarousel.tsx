@@ -43,8 +43,8 @@ export default function BestsellersCarousel() {
               onClick={() => setActiveTab("bestsellers")}
               className={`px-4 py-1.5 text-xs font-semibold rounded-full transition-all whitespace-nowrap ${
                 activeTab === "bestsellers"
-                  ? "bg-indigo-600 text-white shadow-sm"
-                  : "bg-white text-[#57534E] hover:text-indigo-700 border border-[#EAE6DF] hover:border-indigo-200"
+                  ? "bg-teal-700 text-white shadow-sm"
+                  : "bg-white text-[#57534E] hover:text-teal-800 border border-[#EAE6DF] hover:border-teal-200"
               }`}
             >
               Top Bestsellers
@@ -83,7 +83,7 @@ export default function BestsellersCarousel() {
         <div className="mt-12 text-center">
           <Link
             href="/shop"
-            className="inline-flex items-center gap-2 px-7 py-3.5 bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold uppercase tracking-wider transition-colors rounded-md shadow-sm"
+            className="inline-flex items-center gap-2 px-7 py-3.5 bg-teal-700 hover:bg-teal-800 text-white text-xs font-semibold uppercase tracking-wider transition-colors rounded-md shadow-sm"
           >
             <span>Browse Full {liveList.length} Products Catalog</span>
             <ArrowRight className="w-3.5 h-3.5" />

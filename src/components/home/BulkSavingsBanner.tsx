@@ -24,9 +24,7 @@ export default function BulkSavingsBanner() {
   );
 
   return (
-    <section className="py-16 sm:py-20 bg-gradient-to-br from-[#FFF7ED] via-[#FEF3C7]/65 to-[#FFE4E6]/60 text-[#18181B] border-y border-amber-200/80 relative overflow-hidden">
-      <div className="absolute top-0 right-0 -translate-y-1/2 translate-x-1/3 w-[500px] h-[500px] bg-amber-300/20 rounded-full blur-3xl pointer-events-none" />
-      <div className="absolute bottom-0 left-0 translate-y-1/2 -translate-x-1/3 w-[400px] h-[400px] bg-rose-300/15 rounded-full blur-3xl pointer-events-none" />
+    <section className="py-16 sm:py-20 bg-[#FFF7ED] text-[#18181B] border-y border-amber-200/80 relative overflow-hidden">
 
       <ScrollReveal className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">

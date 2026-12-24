@@ -37,7 +37,7 @@ export default function Footer() {
   };
 
   return (
-    <footer className="bg-gradient-to-br from-[#EEF2FF] via-[#FAF8F5] to-[#FFF7ED] text-[#18181B] pt-16 pb-12 border-t border-indigo-100">
+    <footer className="bg-[#FAF8F5] text-[#18181B] pt-16 pb-12 border-t border-[#E8E3DA]">
       {/* Brand Value Strip */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-12 mb-12 border-b border-[#E8E3DA]">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -90,11 +90,11 @@ export default function Footer() {
           <div className="lg:col-span-2 space-y-4">
             <div className="space-y-2">
               <Link href="/" className="inline-block group">
-                <span className="font-['Playfair_Display',Georgia,serif] text-2xl sm:text-3xl font-semibold tracking-[-0.01em] text-[#141416] leading-none group-hover:text-indigo-700 transition-colors">
+                <span className="text-2xl sm:text-3xl font-bold tracking-[-0.03em] text-[#141416] leading-none group-hover:text-teal-700 transition-colors">
                   Instant Stationary
                 </span>
               </Link>
-              <p className="text-[10px] uppercase tracking-[0.25em] text-indigo-700 font-semibold">
+              <p className="text-[10px] uppercase tracking-[0.25em] text-teal-700 font-semibold">
                 Fast Dispatch • Raipur & Pan-India
               </p>
             </div>
@@ -108,14 +108,14 @@ export default function Footer() {
                 <span>Mowa, Dubey Colony, Near Durga Temple, Raipur, CG - 492001</span>
               </div>
               <div className="flex items-center gap-2.5">
-                <Phone className="w-4 h-4 text-indigo-600 flex-shrink-0" />
-                <a href="tel:8839715995" className="hover:text-indigo-700 transition-colors">
+                <Phone className="w-4 h-4 text-teal-700 flex-shrink-0" />
+                <a href="tel:8839715995" className="hover:text-teal-700 transition-colors">
                   +91 8839715995 (Phone & WhatsApp)
                 </a>
               </div>
               <div className="flex items-center gap-2.5">
                 <Mail className="w-4 h-4 text-amber-600 flex-shrink-0" />
-                <a href="mailto:support@instantstationary.com" className="hover:text-indigo-700 transition-colors">
+                <a href="mailto:support@instantstationary.com" className="hover:text-teal-700 transition-colors">
                   support@instantstationary.com
                 </a>
               </div>
@@ -128,43 +128,43 @@ export default function Footer() {
 
           {/* Column 2: Quick Links */}
           <div className="space-y-3">
-            <h4 className="text-xs font-bold uppercase tracking-luxury text-indigo-700">
+            <h4 className="text-xs font-bold uppercase tracking-luxury text-teal-700">
               Explore Catalog
             </h4>
             <ul className="space-y-2 text-xs text-[#57534E]">
               <li>
-                <Link href="/shop" className="hover:text-indigo-700 transition-colors">
+                <Link href="/shop" className="hover:text-teal-700 transition-colors">
                   All Products
                 </Link>
               </li>
               <li>
-                <Link href="/shop/pens-pencils" className="hover:text-indigo-700 transition-colors">
+                <Link href="/shop/pens-pencils" className="hover:text-teal-700 transition-colors">
                   Pens & Pencils
                 </Link>
               </li>
               <li>
-                <Link href="/shop/notebooks-notepads" className="hover:text-indigo-700 transition-colors">
+                <Link href="/shop/notebooks-notepads" className="hover:text-teal-700 transition-colors">
                   Notebooks & Planners
                 </Link>
               </li>
               <li>
-                <Link href="/shop/copier-paper" className="hover:text-indigo-700 transition-colors">
+                <Link href="/shop/copier-paper" className="hover:text-teal-700 transition-colors">
                   A4 Copy & Cardstock
                 </Link>
               </li>
               <li>
-                <Link href="/shop/office-stationery" className="hover:text-indigo-700 transition-colors">
+                <Link href="/shop/office-stationery" className="hover:text-teal-700 transition-colors">
                   Office Supplies
                 </Link>
               </li>
               <li>
-                <Link href="/shop/notebooks-notepads" className="hover:text-indigo-700 transition-colors">
+                <Link href="/shop/notebooks-notepads" className="hover:text-teal-700 transition-colors">
                   School & Geometry
                 </Link>
               </li>
               <li>
                 <Link href="/shop?eco=true" className="hover:text-emerald-800 transition-colors text-emerald-700 font-semibold">
-                  Eco-Friendly Range 🌱
+                  Eco-Friendly Range
                 </Link>
               </li>
             </ul>
@@ -177,43 +177,43 @@ export default function Footer() {
             </h4>
             <ul className="space-y-2 text-xs text-[#57534E]">
               <li>
-                <Link href="/bulk-orders" className="hover:text-indigo-700 transition-colors font-semibold text-[#18181B]">
+                <Link href="/bulk-orders" className="hover:text-teal-700 transition-colors font-semibold text-[#18181B]">
                   Wholesale & Bulk Orders
                 </Link>
               </li>
               <li>
-                <Link href="/about" className="hover:text-indigo-700 transition-colors">
+                <Link href="/about" className="hover:text-teal-700 transition-colors">
                   Our 33-Year Story
                 </Link>
               </li>
               <li>
-                <Link href="/testimonials" className="hover:text-indigo-700 transition-colors">
-                  Reviews & Ratings (4.8★)
+                <Link href="/testimonials" className="hover:text-teal-700 transition-colors">
+                  Reviews & Ratings (4.8/5)
                 </Link>
               </li>
               <li>
-                <Link href="/blog" className="hover:text-indigo-700 transition-colors">
+                <Link href="/blog" className="hover:text-teal-700 transition-colors">
                   Articles & Guides
                 </Link>
               </li>
               <li>
-                <Link href="/faq" className="hover:text-indigo-700 transition-colors">
+                <Link href="/faq" className="hover:text-teal-700 transition-colors">
                   Frequently Asked Questions
                 </Link>
               </li>
               <li>
-                <Link href="/contact" className="hover:text-indigo-700 transition-colors">
+                <Link href="/contact" className="hover:text-teal-700 transition-colors">
                   Contact & Store Location
                 </Link>
               </li>
               <li>
-                <Link href="/account" className="hover:text-indigo-700 transition-colors">
+                <Link href="/account" className="hover:text-teal-700 transition-colors">
                   User Account & Orders
                 </Link>
               </li>
               <li>
                 <Link href="/track-order" className="hover:text-amber-800 transition-colors text-amber-700 font-semibold">
-                  Track Your Order 🚚
+                  Track Your Order
                 </Link>
               </li>
             </ul>
@@ -246,7 +246,7 @@ export default function Footer() {
                   />
                   <button
                     type="submit"
-                    className="bg-indigo-600 text-white px-3.5 py-2.5 hover:bg-indigo-700 transition-colors flex items-center justify-center"
+                    className="bg-teal-700 text-white px-3.5 py-2.5 hover:bg-teal-800 transition-colors flex items-center justify-center"
                     aria-label="Subscribe"
                   >
                     <Send className="w-3.5 h-3.5" />
@@ -274,23 +274,23 @@ export default function Footer() {
         {/* Legal Links & Policies */}
         <div className="mt-12 pt-8 border-t border-[#E8E3DA] flex flex-wrap items-center justify-between gap-4 text-[11px] text-[#78716C]">
           <div className="flex flex-wrap items-center gap-4">
-            <Link href="/privacy-policy" className="hover:text-indigo-700 transition-colors">
+            <Link href="/privacy-policy" className="hover:text-teal-700 transition-colors">
               Privacy Policy
             </Link>
             <span>•</span>
-            <Link href="/terms-and-conditions" className="hover:text-indigo-700 transition-colors">
+            <Link href="/terms-and-conditions" className="hover:text-teal-700 transition-colors">
               Terms & Conditions
             </Link>
             <span>•</span>
-            <Link href="/shipping-policy" className="hover:text-indigo-700 transition-colors">
+            <Link href="/shipping-policy" className="hover:text-teal-700 transition-colors">
               Shipping & Delivery Policy
             </Link>
             <span>•</span>
-            <Link href="/return-policy" className="hover:text-indigo-700 transition-colors">
+            <Link href="/return-policy" className="hover:text-teal-700 transition-colors">
               Return & Refund Policy
             </Link>
             <span>•</span>
-            <Link href="/cancellation-policy" className="hover:text-indigo-700 transition-colors">
+            <Link href="/cancellation-policy" className="hover:text-teal-700 transition-colors">
               Cancellation Policy
             </Link>
           </div>
