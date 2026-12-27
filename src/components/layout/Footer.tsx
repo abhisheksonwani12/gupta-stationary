@@ -37,52 +37,7 @@ export default function Footer() {
   };
 
   return (
-    <footer className="bg-[#FAF8F5] text-[#18181B] pt-16 pb-12 border-t border-[#E8E3DA]">
-      {/* Brand Value Strip */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-12 mb-12 border-b border-[#E8E3DA]">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-          <div className="flex items-center gap-4">
-            <div className="w-12 h-12 rounded-xl bg-sky-50 border border-sky-200 flex items-center justify-center text-sky-600 shadow-xs">
-              <Truck className="w-6 h-6" />
-            </div>
-            <div>
-              <h4 className="text-sm font-bold tracking-wide uppercase text-[#18181B]">Same-Day Delivery</h4>
-              <p className="text-xs text-[#57534E] mt-0.5">Free on orders &gt; ₹500 across Raipur</p>
-            </div>
-          </div>
-
-          <div className="flex items-center gap-4">
-            <div className="w-12 h-12 rounded-xl bg-amber-50 border border-amber-200 flex items-center justify-center text-amber-600 shadow-xs">
-              <Award className="w-6 h-6" />
-            </div>
-            <div>
-              <h4 className="text-sm font-bold tracking-wide uppercase text-[#18181B]">33+ Years of Trust</h4>
-              <p className="text-xs text-[#57534E] mt-0.5">Serving Raipur schools & offices since 1990</p>
-            </div>
-          </div>
-
-          <div className="flex items-center gap-4">
-            <div className="w-12 h-12 rounded-xl bg-emerald-50 border border-emerald-200 flex items-center justify-center text-emerald-600 shadow-xs">
-              <ShieldCheck className="w-6 h-6" />
-            </div>
-            <div>
-              <h4 className="text-sm font-bold tracking-wide uppercase text-[#18181B]">100% Original & ISI</h4>
-              <p className="text-xs text-[#57534E] mt-0.5">Direct manufacturer warranty guarantee</p>
-            </div>
-          </div>
-
-          <div className="flex items-center gap-4">
-            <div className="w-12 h-12 rounded-xl bg-rose-50 border border-rose-200 flex items-center justify-center text-rose-600 shadow-xs">
-              <CreditCard className="w-6 h-6" />
-            </div>
-            <div>
-              <h4 className="text-sm font-bold tracking-wide uppercase text-[#18181B]">Up to 60% Bulk Savings</h4>
-              <p className="text-xs text-[#57534E] mt-0.5">Wholesale pricing & GST input credit</p>
-            </div>
-          </div>
-        </div>
-      </div>
-
+    <footer className="bg-[#FAF8F5] text-[#18181B] pt-12 pb-10 border-t border-[#E8E3DA]">
       {/* Main Footer Links */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10">

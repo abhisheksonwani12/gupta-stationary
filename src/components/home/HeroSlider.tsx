@@ -10,10 +10,9 @@ const HERO_SLIDES = [
     id: 1,
     tagline: "Est. 1990 • Raipur",
     title: "The Art of Fine Writing",
-    subtitle:
-      "Handcrafted executive pens, gold-nib fountain pens, and smooth writing instruments. Engineered for effortless flow and lasting prestige.",
+    subtitle: "Executive ball, gel, and fountain pens engineered for effortless daily flow.",
     ctaPrimary: { text: "Shop Pens & Pencils", link: "/shop/pens-pencils" },
-    ctaSecondary: { text: "Wholesale (Up to 60% Off)", link: "/bulk-orders" },
+    ctaSecondary: { text: "Bulk Orders", link: "/bulk-orders" },
     image: "/images/hero/hero-single-pen.jpg",
     itemLabel: "Featured: Mastercraft Fountain Pen",
     icon: PenTool,
@@ -27,10 +26,9 @@ const HERO_SLIDES = [
     id: 2,
     tagline: "100 GSM Acid-Free • Handcrafted Binding",
     title: "Premium Cloth & Leather Journals",
-    subtitle:
-      "Hardcover linen journals, spiral notebooks, and ruled diaries crafted with bleed-resistant luxury cream pages for students and professionals.",
+    subtitle: "Hardcover journals and ruled diaries with bleed-resistant cream paper.",
     ctaPrimary: { text: "Explore Notebooks", link: "/shop/notebooks-notepads" },
-    ctaSecondary: { text: "Institutional Orders", link: "/bulk-orders" },
+    ctaSecondary: { text: "Bulk Orders", link: "/bulk-orders" },
     image: "/images/hero/hero-single-notebook.jpg",
     itemLabel: "Featured: Aurora Sage Linen Journal",
     icon: Sparkles,
@@ -44,10 +42,9 @@ const HERO_SLIDES = [
     id: 3,
     tagline: "Zero Waste • Plantable Organic Seeds",
     title: "Eco-Friendly Plantable Stationery",
-    subtitle:
-      "100% biodegradable wooden seed pencils embedded with organic seeds. Write, plant, and watch them bloom into basil and wildflowers.",
+    subtitle: "Biodegradable wooden seed pencils you can plant when you're done writing.",
     ctaPrimary: { text: "Explore Green Range", link: "/shop/eco-friendly-range" },
-    ctaSecondary: { text: "Our Sustainability Story", link: "/about" },
+    ctaSecondary: { text: "Our Story", link: "/about" },
     image: "/images/hero/hero-single-seedpencil.jpg",
     itemLabel: "Featured: Plantable Seed Pencil",
     icon: Leaf,
@@ -157,22 +154,10 @@ export default function HeroSlider() {
             </Link>
             <Link
               href={slide.ctaSecondary.link}
-              className="px-6 py-3.5 bg-white/80 backdrop-blur-sm border border-[#EAE6DF] text-[#18181B] hover:border-[#967448]/60 hover:text-[#967448] text-xs font-semibold tracking-wider uppercase transition-all duration-200 rounded-md shadow-xs"
+              className="px-6 py-3.5 bg-white/80 backdrop-blur-sm border border-[#EAE6DF] text-[#18181B] hover:border-teal-600 hover:text-teal-700 text-xs font-semibold tracking-wider uppercase transition-all duration-200 rounded-md shadow-xs"
             >
-              {slide.ctaSecondary.text} →
+              {slide.ctaSecondary.text}
             </Link>
-          </div>
-
-          {/* Trust Highlights Strip */}
-          <div className="pt-6 flex flex-wrap items-center gap-6 text-xs text-[#78716C] border-t border-[#EAE6DF]/80">
-            <span className="flex items-center gap-1.5">
-              <CheckCircle2 className="w-4 h-4 text-[#967448]" />
-              <span>Complimentary Raipur Delivery &gt; ₹500</span>
-            </span>
-            <span className="flex items-center gap-1.5">
-              <ShieldCheck className="w-4 h-4 text-[#967448]" />
-              <span>100% Verified Genuine Products</span>
-            </span>
           </div>
         </div>
       </div>

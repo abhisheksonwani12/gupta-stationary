@@ -27,15 +27,10 @@ export default function BestsellersCarousel() {
     <section className="py-16 sm:py-20 bg-[#FBFBFA] border-y border-[#EAE6DF]">
       <ScrollReveal className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header with Tabs */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-6 border-b border-[#EAE6DF] pb-5">
-          <div>
-            <span className="text-[11px] uppercase tracking-[0.18em] font-medium text-[#967448]">
-              Verified Favorites
-            </span>
-            <h2 className="font-serif text-2xl sm:text-3xl font-bold tracking-tight text-[#141416] mt-1.5">
-              Bestselling Stationery
-            </h2>
-          </div>
+        <div className="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4 border-b border-[#EAE6DF] pb-4">
+          <h2 className="font-serif text-2xl sm:text-3xl font-bold tracking-tight text-[#141416]">
+            Bestselling Stationery
+          </h2>
 
           {/* Minimalist Filter Tabs */}
           <div className="flex items-center gap-2 overflow-x-auto pb-1">

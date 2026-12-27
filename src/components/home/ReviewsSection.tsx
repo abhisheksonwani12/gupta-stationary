@@ -2,8 +2,8 @@
 
 import React, { useState, useEffect, useCallback } from "react";
 import Link from "next/link";
-import { Star, CheckCircle, ChevronLeft, ChevronRight, Quote, Building, Pause, Play } from "lucide-react";
-import { TESTIMONIALS, INSTITUTIONAL_REVIEWS, REVIEW_METRICS } from "@/data/testimonials";
+import { Star, CheckCircle, ChevronLeft, ChevronRight, Pause, Play } from "lucide-react";
+import { TESTIMONIALS, REVIEW_METRICS } from "@/data/testimonials";
 import ScrollReveal from "@/components/ui/ScrollReveal";
 
 export default function ReviewsSection() {
@@ -40,19 +40,17 @@ export default function ReviewsSection() {
             <span className="text-xs text-gray-500">({REVIEW_METRICS.totalReviews}+ Verified Customer Reviews)</span>
           </div>
 
-          <h2 className="font-serif text-2xl sm:text-4xl font-bold tracking-tight text-[#141416]">
-            Customer & Institutional Stories
+          <h2 className="font-serif text-2xl sm:text-3xl font-bold tracking-tight text-[#141416]">
+            Customer Stories
           </h2>
-          <div className="w-12 h-0.5 bg-[#B38E5D] mx-auto mt-4" />
         </div>
 
         {/* Featured Testimonial Card */}
         <div
           onMouseEnter={() => setIsHovered(true)}
           onMouseLeave={() => setIsHovered(false)}
-          className="bg-white/70 backdrop-blur-xl border border-[#EAE6DF]/80 rounded-2xl p-8 sm:p-12 relative max-w-4xl mx-auto mb-16 shadow-luxury"
+          className="bg-white/70 backdrop-blur-xl border border-[#EAE6DF]/80 rounded-2xl p-7 sm:p-10 relative max-w-3xl mx-auto shadow-soft"
         >
-          <Quote className="absolute top-6 right-6 w-12 h-12 text-[#E8E3DA]" />
 
           <div key={activeTestimonial} className="space-y-4 animate-fade-up">
             <div className="flex items-center gap-1 text-amber-500">
@@ -127,40 +125,8 @@ export default function ReviewsSection() {
           </div>
         </div>
 
-        {/* Institutional Trust Logos & Snippets */}
-        <div className="border-t border-[#E8E3DA] pt-12">
-          <div className="text-center text-xs font-bold uppercase tracking-luxury text-[#706E6B] mb-8">
-            Trusted by Leading Educational & Corporate Institutions Across Raipur
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
-            {INSTITUTIONAL_REVIEWS.map((inst, idx) => {
-              const accents = [
-                "text-teal-700 border-teal-100 hover:border-teal-300",
-                "text-emerald-700 border-emerald-100 hover:border-emerald-300",
-                "text-amber-700 border-amber-100 hover:border-amber-300",
-                "text-rose-700 border-rose-100 hover:border-rose-300",
-              ];
-              const accent = accents[idx % accents.length];
-              return (
-                <div
-                  key={idx}
-                  className={`bg-white border rounded-xl p-5 hover:shadow-soft hover:-translate-y-0.5 transition-all duration-300 ${accent}`}
-                >
-                  <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider mb-2">
-                    <Building className="w-4 h-4" />
-                    <span>{inst.badge}</span>
-                  </div>
-                  <h4 className="text-sm font-bold text-gray-900 mb-1">{inst.name}</h4>
-                  <p className="text-xs text-gray-600 leading-relaxed">{inst.detail}</p>
-                </div>
-              );
-            })}
-          </div>
-        </div>
-
         {/* Link to all reviews */}
-        <div className="text-center mt-12">
+        <div className="text-center mt-8">
           <Link
             href="/testimonials"
             className="text-xs font-bold uppercase tracking-luxury text-[#1C1C1C] hover:text-[#B38E5D] transition-colors border-b border-black pb-1"
