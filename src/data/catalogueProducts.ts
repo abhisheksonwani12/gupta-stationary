@@ -44,7 +44,6 @@ const CATALOGUE_SEEDS: CatalogueSeed[] = [
   { name: "Pilot V7 Grip", brand: "Pilot", subCategory: "Rollerball Pen", category: "pens-pencils", price: 85 },
   { name: "Pilot Hi-Tecpoint V5", brand: "Pilot", subCategory: "Rollerball Pen", category: "pens-pencils", price: 75 },
   { name: "Pilot Hi-Tecpoint V7", brand: "Pilot", subCategory: "Rollerball Pen", category: "pens-pencils", price: 75 },
-  { name: "Hauser XO Ball Pen", brand: "Hauser", subCategory: "Ball Pen", category: "pens-pencils", price: 10, image: "/images/products/hauser-xo-ball.jpg" },
   { name: "Hauser Gravity Ball Pen", brand: "Hauser", subCategory: "Ball Pen", category: "pens-pencils", price: 15, image: "/images/products/hauser-autoclick-ball-pen-pack-of-10-3.jpg" },
   { name: "DOMS Everyday Ball Pen", brand: "DOMS", subCategory: "Ball Pen", category: "pens-pencils", price: 10 },
   { name: "DOMS Pens", brand: "DOMS", subCategory: "Writing Pen", category: "pens-pencils", price: 10 },

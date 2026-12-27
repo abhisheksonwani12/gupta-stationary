@@ -2,7 +2,7 @@ import { Product } from "@/types";
 import { PRODUCTS as INITIAL_PRODUCTS } from "@/data/products";
 import { supabase } from "@/lib/supabase/client";
 
-const STORAGE_KEY = "instant_live_products";
+const STORAGE_KEY = "instant_live_products_v2";
 const EVENT_KEY = "instant_inventory_updated";
 
 function sanitizeForDb<T>(obj: T): T {
@@ -19,7 +19,7 @@ export const productService = {
       return INITIAL_PRODUCTS;
     }
     try {
-      const stored = localStorage.getItem(STORAGE_KEY) || localStorage.getItem("gupta_live_products");
+      const stored = localStorage.getItem(STORAGE_KEY);
       if (stored) {
         const parsed = JSON.parse(stored);
         if (Array.isArray(parsed) && parsed.length > 0) {
@@ -35,6 +35,9 @@ export const productService = {
             }
             if (!item.bulkPricing) {
               item.bulkPricing = initial?.bulkPricing || [];
+            }
+            if (initial && initial.colors && initial.colors.length > 0 && (!item.colors || item.colors.length === 0)) {
+              item.colors = initial.colors;
             }
             if (initial && initial.images && JSON.stringify(item.images) !== JSON.stringify(initial.images)) {
               hasImageUpdates = true;
