@@ -1,219 +1,59 @@
-"use client";
-
-import React, { useState, useEffect, useCallback } from "react";
+import React from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowRight, ChevronLeft, ChevronRight, Pause, Play, Sparkles, CheckCircle2, ShieldCheck, Leaf, PenTool } from "lucide-react";
-
-const HERO_SLIDES = [
-  {
-    id: 1,
-    tagline: "Est. 1990 • Raipur",
-    title: "The Art of Fine Writing",
-    subtitle: "Executive ball, gel, and fountain pens engineered for effortless daily flow.",
-    ctaPrimary: { text: "Shop Pens & Pencils", link: "/shop/pens-pencils" },
-    ctaSecondary: { text: "Bulk Orders", link: "/bulk-orders" },
-    image: "/images/hero/hero-single-pen.jpg",
-    itemLabel: "Featured: Mastercraft Fountain Pen",
-    icon: PenTool,
-    bgClass: "bg-[#FBF8F3]",
-    pillClass: "bg-white border-[#EDD9BE] text-[#7A5D38]",
-    dotClass: "bg-[#B38E5D]",
-    ctaClass: "bg-[#B38E5D] hover:bg-[#967448]",
-    progressClass: "bg-[#B38E5D]",
-  },
-  {
-    id: 2,
-    tagline: "100 GSM Acid-Free • Handcrafted Binding",
-    title: "Premium Cloth & Leather Journals",
-    subtitle: "Hardcover journals and ruled diaries with bleed-resistant cream paper.",
-    ctaPrimary: { text: "Explore Notebooks", link: "/shop/notebooks-notepads" },
-    ctaSecondary: { text: "Bulk Orders", link: "/bulk-orders" },
-    image: "/images/hero/hero-single-notebook.jpg",
-    itemLabel: "Featured: Aurora Sage Linen Journal",
-    icon: Sparkles,
-    bgClass: "bg-[#FFFBEB]",
-    pillClass: "bg-white border-amber-200 text-amber-800",
-    dotClass: "bg-amber-600",
-    ctaClass: "bg-[#B38E5D] hover:bg-[#967448]",
-    progressClass: "bg-[#B38E5D]",
-  },
-  {
-    id: 3,
-    tagline: "Zero Waste • Plantable Organic Seeds",
-    title: "Eco-Friendly Plantable Stationery",
-    subtitle: "Biodegradable wooden seed pencils you can plant when you're done writing.",
-    ctaPrimary: { text: "Explore Green Range", link: "/shop/eco-friendly-range" },
-    ctaSecondary: { text: "Our Story", link: "/about" },
-    image: "/images/hero/hero-single-seedpencil.jpg",
-    itemLabel: "Featured: Plantable Seed Pencil",
-    icon: Leaf,
-    bgClass: "bg-[#FAF8F5]",
-    pillClass: "bg-white border-[#EDD9BE] text-[#7A5D38]",
-    dotClass: "bg-[#B38E5D]",
-    ctaClass: "bg-[#B38E5D] hover:bg-[#967448]",
-    progressClass: "bg-[#B38E5D]",
-  },
-];
+import { ArrowRight } from "lucide-react";
 
 export default function HeroSlider() {
-  const [currentSlide, setCurrentSlide] = useState(0);
-  const [isPaused, setIsPaused] = useState(false);
-  const [isHovered, setIsHovered] = useState(false);
-
-  const nextSlide = useCallback(() => {
-    setCurrentSlide((prev) => (prev + 1) % HERO_SLIDES.length);
-  }, []);
-
-  const prevSlide = useCallback(() => {
-    setCurrentSlide((prev) => (prev - 1 + HERO_SLIDES.length) % HERO_SLIDES.length);
-  }, []);
-
-  // Auto-play interval that resets on manual interaction, hover, or pause
-  useEffect(() => {
-    if (isPaused || isHovered) return;
-    const timer = setInterval(() => {
-      nextSlide();
-    }, 6000);
-    return () => clearInterval(timer);
-  }, [currentSlide, isPaused, isHovered, nextSlide]);
-
-  // Keyboard navigation
-  useEffect(() => {
-    const handleKeyDown = (e: KeyboardEvent) => {
-      if (e.key === "ArrowLeft") prevSlide();
-      if (e.key === "ArrowRight") nextSlide();
-    };
-    window.addEventListener("keydown", handleKeyDown);
-    return () => window.removeEventListener("keydown", handleKeyDown);
-  }, [nextSlide, prevSlide]);
-
-  const slide = HERO_SLIDES[currentSlide];
-  const IconComponent = slide.icon;
-
   return (
-    <section
-      onMouseEnter={() => setIsHovered(true)}
-      onMouseLeave={() => setIsHovered(false)}
-      className={`relative w-full min-h-[calc(100vh-80px)] lg:min-h-[calc(100vh-90px)] flex items-center overflow-hidden border-b border-[#EAE6DF] select-none transition-colors duration-500 ${slide.bgClass}`}
-    >
-      {/* Photo Showcase - Shifted towards the right side */}
+    <section className="relative w-full min-h-[calc(100vh-80px)] lg:min-h-[calc(100vh-90px)] flex items-center overflow-hidden border-b border-[#EAE6DF] bg-[#FAF8F5]">
+      {/* Photo Showcase */}
       <div className="absolute inset-y-0 right-0 w-full md:w-[60%] lg:w-[55%] z-0 overflow-hidden">
-        {HERO_SLIDES.map((s, idx) => (
-          <div
-            key={s.id}
-            className={`absolute inset-0 transition-opacity duration-700 ease-in-out ${
-              idx === currentSlide ? "opacity-100 scale-100" : "opacity-0 pointer-events-none scale-105"
-            }`}
-          >
-            <Image
-              src={s.image}
-              alt={s.title}
-              fill
-              priority={idx === 0}
-              unoptimized
-              sizes="(max-width: 768px) 100vw, 55vw"
-              className="object-cover object-right md:object-[90%_center]"
-            />
-          </div>
-        ))}
-
-        {/* Soft edge blend from solid left background into right photo */}
+        <Image
+          src="/images/hero/hero-single-seedpencil.jpg"
+          alt="Eco-Friendly Plantable Stationery"
+          fill
+          priority
+          unoptimized
+          sizes="(max-width: 768px) 100vw, 55vw"
+          className="object-cover object-right md:object-[90%_center]"
+        />
         <div className="hidden md:block absolute inset-y-0 left-0 w-48 lg:w-72 bg-gradient-to-r from-[#FAF8F5] via-[#FAF8F5]/85 to-transparent z-[1]" />
-        {/* Mobile ambient veil for text readability */}
         <div className="absolute inset-0 bg-[#FAF8F5]/85 backdrop-blur-[1px] md:hidden z-[1]" />
       </div>
 
-      {/* Content Container (Overlaying on top of the left canvas) */}
+      {/* Content */}
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28 lg:py-32 w-full">
-        <div key={slide.id} className="max-w-xl lg:max-w-2xl space-y-6 animate-fade-up">
-          {/* Tagline / Minimal Badge */}
-          <div className={`inline-flex items-center gap-2 px-3 py-1 border text-[11px] uppercase tracking-[0.14em] font-semibold rounded-md shadow-xs ${slide.pillClass}`}>
-            <span className={`w-1.5 h-1.5 rounded-sm ${slide.dotClass}`} />
-            <span>{slide.tagline}</span>
+        <div className="max-w-xl lg:max-w-2xl space-y-6">
+          <div className="inline-flex items-center gap-2 px-3 py-1 bg-white border border-[#EDD9BE] text-[#7A5D38] text-[11px] uppercase tracking-[0.14em] font-semibold rounded-md shadow-xs">
+            <span className="w-1.5 h-1.5 rounded-sm bg-[#B38E5D]" />
+            <span>Zero Waste • Plantable Organic Seeds</span>
           </div>
 
-          {/* Headline */}
           <h1 className="font-serif text-3xl sm:text-5xl lg:text-[54px] font-bold tracking-tight text-[#141416] leading-[1.08]">
-            {slide.title}
+            Eco-Friendly Plantable Stationery
           </h1>
 
-          {/* Subheadline */}
-          <p className="text-sm sm:text-base text-[#57534E] leading-relaxed max-w-lg font-normal">
-            {slide.subtitle}
+          <p className="text-sm sm:text-base text-[#57534E] leading-relaxed max-w-lg">
+            Biodegradable wooden seed pencils you can plant when you&apos;re done writing.
           </p>
 
-          {/* Action CTAs */}
           <div className="pt-2 flex flex-wrap gap-3.5 items-center">
             <Link
-              href={slide.ctaPrimary.link}
-              className={`group px-7 py-3.5 text-white text-xs font-semibold tracking-wider uppercase transition-all duration-200 shadow-md hover:shadow-luxury flex items-center gap-2 rounded-lg ${slide.ctaClass}`}
+              href="/shop/eco-friendly-range"
+              className="group px-7 py-3.5 bg-[#B38E5D] hover:bg-[#967448] text-white text-xs font-semibold tracking-wider uppercase transition-colors shadow-sm flex items-center gap-2 rounded-lg"
             >
-              <span>{slide.ctaPrimary.text}</span>
+              <span>Explore Green Range</span>
               <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
             </Link>
             <Link
-              href={slide.ctaSecondary.link}
-              className="px-6 py-3.5 bg-white/80 backdrop-blur-sm border border-[#EAE6DF] text-[#18181B] hover:border-[#B38E5D] hover:text-[#967448] text-xs font-semibold tracking-wider uppercase transition-all duration-200 rounded-lg shadow-xs"
+              href="/about"
+              className="px-6 py-3.5 bg-white/80 backdrop-blur-sm border border-[#EAE6DF] text-[#141416] hover:border-[#B38E5D] hover:text-[#967448] text-xs font-semibold tracking-wider uppercase transition-colors rounded-lg"
             >
-              {slide.ctaSecondary.text}
+              Our Story
             </Link>
           </div>
         </div>
       </div>
-
-      {/* Floating Bottom Slider Controls */}
-      <div className="absolute bottom-8 right-6 lg:right-24 z-20 flex items-center gap-2.5 bg-white/95 backdrop-blur-md px-3 py-1.5 rounded-lg border border-[#EAE6DF] shadow-soft">
-        <button
-          type="button"
-          onClick={prevSlide}
-          aria-label="Previous slide"
-          className="p-1 text-[#57534E] hover:text-[#B38E5D] transition-colors rounded-lg"
-        >
-          <ChevronLeft className="w-3.5 h-3.5" />
-        </button>
-        <span className="text-[11px] font-mono text-[#8A8780] font-medium tabular-nums">
-          0{currentSlide + 1} / 0{HERO_SLIDES.length}
-        </span>
-        <div className="flex items-center gap-1.5 px-1">
-          {HERO_SLIDES.map((s, idx) => (
-            <button
-              key={s.id}
-              type="button"
-              onClick={() => setCurrentSlide(idx)}
-              aria-label={`Slide ${idx + 1}`}
-              className={`h-1.5 rounded-full transition-all duration-300 cursor-pointer ${
-                idx === currentSlide ? "w-5 bg-[#B38E5D]" : "w-1.5 bg-[#D4D2CD] hover:bg-[#9A9890]"
-              }`}
-            />
-          ))}
-        </div>
-        <button
-          type="button"
-          onClick={nextSlide}
-          aria-label="Next slide"
-          className="p-1 text-[#57534E] hover:text-[#B38E5D] transition-colors rounded-lg"
-        >
-          <ChevronRight className="w-3.5 h-3.5" />
-        </button>
-        <span className="w-px h-3.5 bg-[#EAE6DF]" aria-hidden="true" />
-        <button
-          type="button"
-          onClick={() => setIsPaused((p) => !p)}
-          aria-label={isPaused ? "Play slideshow" : "Pause slideshow"}
-          className="p-1 text-[#57534E] hover:text-[#B38E5D] transition-colors rounded-lg"
-        >
-          {isPaused ? <Play className="w-3 h-3" /> : <Pause className="w-3 h-3" />}
-        </button>
-      </div>
-
-      {/* Subtle 6s Slide Progress Indicator */}
-      {!isPaused && !isHovered && (
-        <div
-          key={`progress-${currentSlide}`}
-          className={`absolute bottom-0 inset-x-0 h-[3px] z-20 animate-hero-progress pointer-events-none ${slide.progressClass}`}
-        />
-      )}
     </section>
   );
 }
