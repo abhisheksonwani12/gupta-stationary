@@ -98,7 +98,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
           </div>
           <Link
             href="/shop"
-            className="px-6 py-2.5 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#0F766E] transition-colors"
+            className="px-6 py-2.5 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#0F766E] transition-colors rounded-lg"
           >
             Explore Related Products
           </Link>

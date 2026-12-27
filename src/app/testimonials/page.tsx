@@ -90,7 +90,7 @@ export default function TestimonialsPage() {
 
               <button
                 onClick={() => setIsModalOpen(true)}
-                className="mt-6 w-full py-3 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#0F766E] transition-colors"
+                className="mt-6 w-full py-3 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#0F766E] transition-colors rounded-lg"
               >
                 Write a Review (Get 10% Off)
               </button>
@@ -320,7 +320,7 @@ export default function TestimonialsPage() {
 
                 <button
                   type="submit"
-                  className="w-full py-3.5 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#0F766E] transition-colors"
+                  className="w-full py-3.5 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#0F766E] transition-colors rounded-lg"
                 >
                   Submit Verified Review
                 </button>

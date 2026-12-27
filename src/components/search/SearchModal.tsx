@@ -93,7 +93,7 @@ export default function SearchModal({ isOpen, onClose }: SearchModalProps) {
                   <button
                     key={term}
                     onClick={() => setQuery(term)}
-                    className="px-3.5 py-1.5 bg-[#FAF8F5] border border-[#EAE6DF] text-xs font-medium hover:border-black transition-colors"
+                    className="px-3.5 py-1.5 bg-[#FAF8F5] border border-[#EAE6DF] text-xs font-medium hover:border-black transition-colors rounded-lg"
                   >
                     {term}
                   </button>
@@ -110,7 +110,7 @@ export default function SearchModal({ isOpen, onClose }: SearchModalProps) {
                   key={product.id}
                   href={`/product/${product.slug}`}
                   onClick={onClose}
-                  className="flex items-center gap-4 py-3 group hover:bg-[#FAF8F5] px-3 transition-colors border border-transparent hover:border-[#EAE6DF]"
+                  className="flex items-center gap-4 py-3 group hover:bg-[#FAF8F5] px-3 transition-colors border border-transparent hover:border-[#EAE6DF] rounded-lg"
                 >
                   <div className="relative w-16 h-16 bg-gray-100 flex-shrink-0 overflow-hidden border border-[#EAE6DF]">
                     <img

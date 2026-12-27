@@ -64,13 +64,13 @@ export default function ProductDetailPage({ params }: ProductPageProps) {
           <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3">
             <Link
               href="/shop"
-              className="w-full sm:w-auto px-6 py-3 bg-[#141416] text-white text-xs font-bold uppercase tracking-widest hover:bg-[#0F766E] transition-colors"
+              className="w-full sm:w-auto px-6 py-3 bg-[#141416] text-white text-xs font-bold uppercase tracking-widest hover:bg-[#0F766E] transition-colors rounded-lg"
             >
               Browse Active Catalog
             </Link>
             <Link
               href="/"
-              className="w-full sm:w-auto px-6 py-3 bg-white border border-[#EAE6DF] text-[#141416] text-xs font-bold uppercase tracking-widest hover:border-black transition-colors"
+              className="w-full sm:w-auto px-6 py-3 bg-white border border-[#EAE6DF] text-[#141416] text-xs font-bold uppercase tracking-widest hover:border-black transition-colors rounded-lg"
             >
               Back to Home
             </Link>
@@ -161,8 +161,8 @@ export default function ProductDetailPage({ params }: ProductPageProps) {
 
               {(product.isBestseller || product.isEcoFriendly) && (
                 <span
-                  className={`absolute top-4 left-4 text-[11px] font-semibold uppercase tracking-wider px-2.5 py-1 rounded-md text-white ${
-                    product.isBestseller ? "bg-teal-700" : "bg-emerald-700"
+                  className={`absolute top-4 left-4 text-[11px] font-semibold uppercase tracking-wider px-2.5 py-1 rounded-lg text-white ${
+                    product.isBestseller ? "bg-[#0F766E]" : "bg-emerald-700"
                   }`}
                 >
                   {product.isBestseller ? "Bestseller" : "Eco-Friendly"}
@@ -258,7 +258,7 @@ export default function ProductDetailPage({ params }: ProductPageProps) {
                     <button
                       key={c.name}
                       onClick={() => setSelectedColor(c.name)}
-                      className={`px-3 py-1.5 rounded-md border text-xs font-medium flex items-center gap-2 transition-colors ${
+                      className={`px-3 py-1.5 rounded-lg border text-xs font-medium flex items-center gap-2 transition-colors ${
                         selectedColor === c.name
                           ? "border-teal-700 bg-teal-50/50 text-[#141416]"
                           : "border-[#EAE6DF] bg-white text-[#57534E] hover:border-gray-400"
@@ -305,10 +305,10 @@ export default function ProductDetailPage({ params }: ProductPageProps) {
                 <button
                   disabled={isOutOfStock}
                   onClick={() => addToCart(product, quantity, selectedColor)}
-                  className={`flex-1 py-3 px-5 rounded-md text-white text-xs font-semibold uppercase tracking-wider flex items-center justify-center gap-2 transition-colors ${
+                  className={`flex-1 py-3 px-5 rounded-lg text-white text-xs font-semibold uppercase tracking-wider flex items-center justify-center gap-2 transition-colors ${
                     isOutOfStock
                       ? "bg-gray-400 cursor-not-allowed"
-                      : "bg-teal-700 hover:bg-teal-800"
+                      : "bg-[#0F766E] hover:bg-[#115E59]"
                   }`}
                 >
                   <ShoppingBag className="w-4 h-4" />
@@ -318,7 +318,7 @@ export default function ProductDetailPage({ params }: ProductPageProps) {
                 <button
                   onClick={() => toggleWishlist(product)}
                   aria-label="Save to Wishlist"
-                  className={`px-3.5 rounded-md border flex items-center justify-center transition-colors shrink-0 ${
+                  className={`px-3.5 rounded-lg border flex items-center justify-center transition-colors shrink-0 ${
                     isFavorited
                       ? "border-rose-300 bg-rose-50 text-rose-600"
                       : "border-[#EAE6DF] bg-white text-[#57534E] hover:border-[#141416]"
@@ -440,7 +440,7 @@ export default function ProductDetailPage({ params }: ProductPageProps) {
 
                   <button
                     onClick={() => alert("Review submission form is active. Verified customers will receive a 10% coupon!")}
-                    className="px-6 py-3 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#0F766E] transition-colors"
+                    className="px-6 py-3 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#0F766E] transition-colors rounded-lg"
                   >
                     Write a Review
                   </button>

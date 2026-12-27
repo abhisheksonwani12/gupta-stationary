@@ -172,7 +172,7 @@ function AccountDashboardContent() {
                 <button
                   key={tab.id}
                   onClick={() => setActiveTab(tab.id)}
-                  className={`w-full flex items-center justify-between p-3 rounded-none transition-colors ${
+                  className={`w-full flex items-center justify-between p-3 rounded-lg transition-colors ${
                     activeTab === tab.id
                       ? "bg-[#141416] text-white"
                       : "text-gray-700 hover:bg-[#FAF8F5]"
@@ -224,7 +224,7 @@ function AccountDashboardContent() {
                       </p>
                       <Link
                         href="/shop"
-                        className="inline-block mt-2 px-6 py-2.5 bg-[#141416] hover:bg-[#0F766E] text-white font-bold uppercase tracking-wider text-[11px] transition-colors"
+                        className="inline-block mt-2 px-6 py-2.5 bg-[#141416] hover:bg-[#0F766E] text-white font-bold uppercase tracking-wider text-[11px] transition-colors rounded-lg"
                       >
                         Explore Stationery Catalog →
                       </Link>
@@ -271,14 +271,14 @@ function AccountDashboardContent() {
                           <div className="flex gap-2">
                             <Link
                               href={`/track-order?id=${o.id}`}
-                              className="px-3 py-1.5 border border-[#141416] text-[#141416] hover:bg-[#141416] hover:text-white text-[11px] font-bold uppercase tracking-wider transition-colors flex items-center gap-1.5"
+                              className="px-3 py-1.5 border border-[#141416] text-[#141416] hover:bg-[#141416] hover:text-white text-[11px] font-bold uppercase tracking-wider transition-colors flex items-center gap-1.5 rounded-lg"
                             >
                               <Truck className="w-3.5 h-3.5" />
                               <span>Track</span>
                             </Link>
                             <button
                               onClick={() => setSelectedOrderForInvoice(o)}
-                              className="px-3 py-1.5 bg-[#141416] text-white text-[11px] font-bold uppercase tracking-wider hover:bg-[#0F766E] transition-colors flex items-center gap-1.5"
+                              className="px-3 py-1.5 bg-[#141416] text-white text-[11px] font-bold uppercase tracking-wider hover:bg-[#0F766E] transition-colors flex items-center gap-1.5 rounded-lg"
                             >
                               <Printer className="w-3.5 h-3.5" />
                               <span>Invoice</span>
@@ -326,7 +326,7 @@ function AccountDashboardContent() {
                         <div className="flex items-center gap-2">
                           <button
                             onClick={() => addToCart(p, 1)}
-                            className="px-3 py-2 bg-[#141416] text-white text-[11px] font-bold uppercase tracking-wider hover:bg-[#0F766E]"
+                            className="px-3 py-2 bg-[#141416] text-white text-[11px] font-bold uppercase tracking-wider hover:bg-[#0F766E] rounded-lg"
                           >
                             Add to Bag
                           </button>
@@ -366,7 +366,7 @@ function AccountDashboardContent() {
                       <div className="flex justify-between items-center">
                         <span className="font-bold text-gray-900">{a.label}</span>
                         {a.isDefault ? (
-                          <span className="text-[10px] bg-black text-white px-2 py-0.5 uppercase">
+                          <span className="text-[10px] bg-[#0F766E] text-white px-2 py-0.5 uppercase">
                             Default
                           </span>
                         ) : (
@@ -546,7 +546,7 @@ function AccountDashboardContent() {
                 </button>
                 <button
                   type="submit"
-                  className="px-5 py-2 bg-[#141416] text-white font-bold text-xs uppercase"
+                  className="px-5 py-2 bg-[#141416] text-white font-bold text-xs uppercase rounded-lg"
                 >
                   Save Address
                 </button>

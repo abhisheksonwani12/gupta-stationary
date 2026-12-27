@@ -81,9 +81,9 @@ export default function BulkSavingsBanner() {
                     key={b.id}
                     type="button"
                     onClick={() => setSelectedItem(b.id)}
-                    className={`px-3 py-1.5 rounded-md text-xs font-medium transition-colors ${
+                    className={`px-3 py-1.5 rounded-lg text-xs font-medium transition-colors ${
                       selectedItem === b.id
-                        ? "bg-teal-700 text-white shadow-xs"
+                        ? "bg-[#0F766E] text-white shadow-xs"
                         : "text-[#57534E] hover:text-[#18181B]"
                     }`}
                   >
@@ -104,7 +104,7 @@ export default function BulkSavingsBanner() {
                     onClick={() => setQuantity(t.qty)}
                     className={`text-left border rounded-lg px-3.5 py-2.5 transition-all ${
                       active
-                        ? "bg-teal-700 text-white border-teal-800 shadow-sm"
+                        ? "bg-[#0F766E] text-white border-teal-800 shadow-sm"
                         : "bg-white/75 border-[#EAE6DF] hover:border-teal-300 text-[#18181B]"
                     }`}
                   >
@@ -157,7 +157,7 @@ export default function BulkSavingsBanner() {
             <div className="flex flex-wrap gap-3 pt-1">
               <Link
                 href="/bulk-orders"
-                className="flex-1 min-w-[200px] justify-center px-6 py-3 bg-teal-700 text-white text-xs font-semibold uppercase tracking-wider hover:bg-teal-800 transition-colors flex items-center gap-2 rounded-md shadow-sm"
+                className="flex-1 min-w-[200px] justify-center px-6 py-3 bg-[#0F766E] text-white text-xs font-semibold uppercase tracking-wider hover:bg-[#115E59] transition-colors flex items-center gap-2 rounded-lg shadow-sm"
               >
                 <span>Request Bulk Quote</span>
                 <ArrowRight className="w-4 h-4" />
@@ -166,7 +166,7 @@ export default function BulkSavingsBanner() {
                 href={`https://wa.me/918839715995?text=${whatsappText}`}
                 target="_blank"
                 rel="noreferrer"
-                className="px-5 py-3 bg-emerald-600 text-white text-xs font-semibold uppercase tracking-wider hover:bg-emerald-700 transition-colors flex items-center justify-center gap-2 rounded-md shadow-sm"
+                className="px-5 py-3 bg-emerald-600 text-white text-xs font-semibold uppercase tracking-wider hover:bg-emerald-700 transition-colors flex items-center justify-center gap-2 rounded-lg shadow-sm"
               >
                 <MessageSquare className="w-4 h-4" />
                 <span>WhatsApp Quote</span>

@@ -174,7 +174,7 @@ function TrackOrderContent() {
           <button
             type="submit"
             disabled={isSearching}
-            className="px-6 py-2.5 bg-[#141416] hover:bg-[#0F766E] text-white text-xs font-bold uppercase tracking-wider transition-colors shrink-0 disabled:opacity-50"
+            className="px-6 py-2.5 bg-[#141416] hover:bg-[#0F766E] text-white text-xs font-bold uppercase tracking-wider transition-colors shrink-0 disabled:opacity-50 rounded-lg"
           >
             {isSearching ? "Searching..." : "Track Shipment"}
           </button>

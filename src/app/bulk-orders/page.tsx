@@ -62,7 +62,7 @@ export default function BulkOrdersPage() {
             <div className="pt-4 flex flex-wrap gap-4 items-center">
               <a
                 href="#quote-form"
-                className="px-8 py-4 bg-[#0F766E] text-white text-xs font-bold uppercase tracking-luxury hover:bg-white hover:text-black transition-colors"
+                className="px-8 py-4 bg-[#0F766E] text-white text-xs font-bold uppercase tracking-luxury hover:bg-white hover:text-black transition-colors rounded-lg"
               >
                 Request Custom Quote
               </a>
@@ -70,7 +70,7 @@ export default function BulkOrdersPage() {
                 href="https://wa.me/918839715995?text=Hello%20Instant%20Stationery,%20I%20want%20to%20place%20a%20bulk%20order"
                 target="_blank"
                 rel="noreferrer"
-                className="px-6 py-4 bg-[#25D366] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#1ebd5a] transition-colors flex items-center gap-2"
+                className="px-6 py-4 bg-[#25D366] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#1ebd5a] transition-colors flex items-center gap-2 rounded-lg"
               >
                 <MessageSquare className="w-4 h-4" />
                 <span>WhatsApp: 8839715995</span>
@@ -317,7 +317,7 @@ export default function BulkOrdersPage() {
                   </p>
                   <button
                     onClick={() => setFormSubmitted(false)}
-                    className="mt-4 px-6 py-2.5 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury"
+                    className="mt-4 px-6 py-2.5 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury rounded-lg"
                   >
                     Submit Another Inquiry
                   </button>
@@ -471,7 +471,7 @@ export default function BulkOrdersPage() {
 
                   <button
                     type="submit"
-                    className="w-full py-4 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#0F766E] transition-colors flex items-center justify-center gap-2 shadow-md"
+                    className="w-full py-4 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#0F766E] transition-colors flex items-center justify-center gap-2 shadow-md rounded-lg"
                   >
                     <Send className="w-4 h-4" />
                     <span>Submit Bulk Quote Request</span>

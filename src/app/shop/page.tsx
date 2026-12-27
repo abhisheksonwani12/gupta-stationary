@@ -137,9 +137,9 @@ function ShopContent() {
                 <button
                   key={pill.slug}
                   onClick={() => setSelectedCategory(pill.slug)}
-                  className={`px-3.5 py-1.5 text-xs font-medium rounded-md transition-colors whitespace-nowrap ${
+                  className={`px-3.5 py-1.5 text-xs font-medium rounded-lg transition-colors whitespace-nowrap ${
                     isActive
-                      ? "bg-teal-700 text-white shadow-xs"
+                      ? "bg-[#0F766E] text-white shadow-xs"
                       : "bg-white text-[#57534E] hover:text-teal-800 border border-[#EAE6DF]"
                   }`}
                 >
@@ -300,7 +300,7 @@ function ShopContent() {
                 </p>
                 <button
                   onClick={resetFilters}
-                  className="px-5 py-2.5 bg-[#18181B] hover:bg-[#0F766E] text-white text-xs font-semibold uppercase tracking-wider transition-colors rounded-sm"
+                  className="px-5 py-2.5 bg-[#18181B] hover:bg-[#0F766E] text-white text-xs font-semibold uppercase tracking-wider transition-colors rounded-lg"
                 >
                   Reset Filters
                 </button>
@@ -342,7 +342,7 @@ function ShopContent() {
                     setMobileFilterOpen(false);
                   }}
                   className={`w-full text-left py-2 px-3 text-xs rounded ${
-                    selectedCategory === "all" ? "bg-black text-white font-medium" : "bg-gray-50"
+                    selectedCategory === "all" ? "bg-[#0F766E] text-white font-medium" : "bg-gray-50"
                   }`}
                 >
                   All Categories ({liveProducts.length})
@@ -355,7 +355,7 @@ function ShopContent() {
                       setMobileFilterOpen(false);
                     }}
                     className={`w-full text-left py-2 px-3 text-xs rounded ${
-                      selectedCategory === cat.slug ? "bg-black text-white font-medium" : "bg-gray-50"
+                      selectedCategory === cat.slug ? "bg-[#0F766E] text-white font-medium" : "bg-gray-50"
                     }`}
                   >
                     {cat.name} ({cat.itemCount})

@@ -36,9 +36,9 @@ export default function BestsellersCarousel() {
           <div className="flex items-center gap-2 overflow-x-auto pb-1">
             <button
               onClick={() => setActiveTab("bestsellers")}
-              className={`px-4 py-1.5 text-xs font-semibold rounded-md transition-colors whitespace-nowrap ${
+              className={`px-4 py-1.5 text-xs font-semibold rounded-lg transition-colors whitespace-nowrap ${
                 activeTab === "bestsellers"
-                  ? "bg-teal-700 text-white shadow-sm"
+                  ? "bg-[#0F766E] text-white shadow-sm"
                   : "bg-white text-[#57534E] hover:text-teal-800 border border-[#EAE6DF] hover:border-teal-200"
               }`}
             >
@@ -46,20 +46,20 @@ export default function BestsellersCarousel() {
             </button>
             <button
               onClick={() => setActiveTab("eco")}
-              className={`px-4 py-1.5 text-xs font-semibold rounded-md transition-colors whitespace-nowrap ${
+              className={`px-4 py-1.5 text-xs font-semibold rounded-lg transition-colors whitespace-nowrap ${
                 activeTab === "eco"
-                  ? "bg-emerald-600 text-white shadow-sm"
-                  : "bg-white text-[#57534E] hover:text-emerald-700 border border-[#EAE6DF] hover:border-emerald-200"
+                  ? "bg-[#0F766E] text-white shadow-sm"
+                  : "bg-white text-[#57534E] hover:text-[#0F766E] border border-[#EAE6DF] hover:border-[#0F766E]/40"
               }`}
             >
               Eco-Friendly
             </button>
             <button
               onClick={() => setActiveTab("all")}
-              className={`px-4 py-1.5 text-xs font-semibold rounded-md transition-colors whitespace-nowrap ${
+              className={`px-4 py-1.5 text-xs font-semibold rounded-lg transition-colors whitespace-nowrap ${
                 activeTab === "all"
-                  ? "bg-amber-600 text-white shadow-sm"
-                  : "bg-white text-[#57534E] hover:text-amber-700 border border-[#EAE6DF] hover:border-amber-200"
+                  ? "bg-[#0F766E] text-white shadow-sm"
+                  : "bg-white text-[#57534E] hover:text-[#0F766E] border border-[#EAE6DF] hover:border-[#0F766E]/40"
               }`}
             >
               All Essentials
@@ -78,7 +78,7 @@ export default function BestsellersCarousel() {
         <div className="mt-12 text-center">
           <Link
             href="/shop"
-            className="inline-flex items-center gap-2 px-7 py-3.5 bg-teal-700 hover:bg-teal-800 text-white text-xs font-semibold uppercase tracking-wider transition-colors rounded-md shadow-sm"
+            className="inline-flex items-center gap-2 px-7 py-3.5 bg-[#0F766E] hover:bg-[#115E59] text-white text-xs font-semibold uppercase tracking-wider transition-colors rounded-lg shadow-sm"
           >
             <span>Browse Full {liveList.length} Products Catalog</span>
             <ArrowRight className="w-3.5 h-3.5" />

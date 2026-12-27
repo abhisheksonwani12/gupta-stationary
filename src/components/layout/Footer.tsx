@@ -201,7 +201,7 @@ export default function Footer() {
                   />
                   <button
                     type="submit"
-                    className="bg-teal-700 text-white px-3.5 py-2.5 hover:bg-teal-800 transition-colors flex items-center justify-center"
+                    className="bg-[#0F766E] text-white px-3.5 py-2.5 hover:bg-[#115E59] transition-colors flex items-center justify-center rounded-lg"
                     aria-label="Subscribe"
                   >
                     <Send className="w-3.5 h-3.5" />

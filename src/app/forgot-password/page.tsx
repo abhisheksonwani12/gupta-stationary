@@ -68,7 +68,7 @@ export default function ForgotPasswordPage() {
             </p>
             <Link
               href="/login"
-              className="inline-block mt-3 px-6 py-2.5 bg-[#141416] text-white text-xs font-bold uppercase tracking-wider hover:bg-[#0F766E] transition-colors"
+              className="inline-block mt-3 px-6 py-2.5 bg-[#141416] text-white text-xs font-bold uppercase tracking-wider hover:bg-[#0F766E] transition-colors rounded-lg"
             >
               Return to Sign In
             </Link>
@@ -121,7 +121,7 @@ export default function ForgotPasswordPage() {
             <button
               type="submit"
               disabled={loading}
-              className="w-full py-3.5 bg-[#141416] hover:bg-[#0F766E] text-white font-bold uppercase tracking-widest text-xs transition-colors shadow-sm disabled:opacity-50"
+              className="w-full py-3.5 bg-[#141416] hover:bg-[#0F766E] text-white font-bold uppercase tracking-widest text-xs transition-colors shadow-sm disabled:opacity-50 rounded-lg"
             >
               {loading ? "Sending..." : "Send Reset Code / Link"}
             </button>

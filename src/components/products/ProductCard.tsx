@@ -97,7 +97,7 @@ export default function ProductCard({ product }: ProductCardProps) {
             </span>
           )}
           {!isOutOfStock && discountPercent > 0 && (
-            <span className="text-[10px] font-bold tracking-wide uppercase px-2 py-0.5 rounded-sm bg-rose-500 text-white shadow-xs">
+            <span className="text-[10px] font-bold tracking-wide uppercase px-2 py-0.5 rounded-lg bg-rose-500 text-white shadow-xs">
               {discountPercent}% OFF
             </span>
           )}
@@ -163,7 +163,7 @@ export default function ProductCard({ product }: ProductCardProps) {
             <button
               onClick={handleQuickAdd}
               disabled={justAdded}
-              className={`w-full py-2.5 px-4 text-xs font-semibold tracking-wider uppercase transition-all duration-200 flex items-center justify-center gap-2 rounded-sm shadow-md ${
+              className={`w-full py-2.5 px-4 text-xs font-semibold tracking-wider uppercase transition-all duration-200 flex items-center justify-center gap-2 rounded-lg shadow-md ${
                 justAdded
                   ? "bg-emerald-600 text-white"
                   : "bg-teal-700 text-white hover:bg-teal-800"
@@ -362,7 +362,7 @@ export default function ProductCard({ product }: ProductCardProps) {
                           setQuickViewOpen(false);
                           setTimeout(() => setJustAdded(false), 1200);
                         }}
-                        className="flex-1 py-2.5 px-4 bg-[#18181B] hover:bg-[#0F766E] text-white text-xs font-semibold uppercase tracking-wider rounded-md transition-colors flex items-center justify-center gap-2"
+                        className="flex-1 py-2.5 px-4 bg-[#18181B] hover:bg-[#0F766E] text-white text-xs font-semibold uppercase tracking-wider rounded-lg transition-colors flex items-center justify-center gap-2"
                       >
                         <ShoppingBag className="w-3.5 h-3.5" />
                         <span>Add to Cart</span>

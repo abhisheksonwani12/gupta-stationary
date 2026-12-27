@@ -254,13 +254,13 @@ export default function AboutPage() {
           <div className="flex gap-4">
             <Link
               href="/contact"
-              className="px-6 py-3.5 bg-white text-black text-xs font-bold uppercase tracking-luxury hover:bg-[#0F766E] hover:text-white transition-colors"
+              className="px-6 py-3.5 bg-white text-black text-xs font-bold uppercase tracking-luxury hover:bg-[#0F766E] hover:text-white transition-colors rounded-lg"
             >
               Get Store Directions
             </Link>
             <Link
               href="/shop"
-              className="px-6 py-3.5 bg-transparent border border-white text-white text-xs font-bold uppercase tracking-luxury hover:bg-white hover:text-black transition-colors"
+              className="px-6 py-3.5 bg-transparent border border-white text-white text-xs font-bold uppercase tracking-luxury hover:bg-white hover:text-black transition-colors rounded-lg"
             >
               Shop Online
             </Link>

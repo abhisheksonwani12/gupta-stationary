@@ -170,14 +170,14 @@ function OrderSuccessContent() {
           <div className="flex flex-wrap gap-3 pt-2">
             <button
               onClick={handlePrint}
-              className="flex-1 py-3.5 bg-white border border-[#141416] text-[#141416] text-xs font-bold uppercase tracking-luxury hover:bg-gray-100 transition-colors flex items-center justify-center gap-2"
+              className="flex-1 py-3.5 bg-white border border-[#141416] text-[#141416] text-xs font-bold uppercase tracking-luxury hover:bg-gray-100 transition-colors flex items-center justify-center gap-2 rounded-lg"
             >
               <Download className="w-4 h-4" />
               <span>Print Tax Invoice (PDF)</span>
             </button>
             <Link
               href={order ? `/track-order?id=${order.id}` : "/track-order"}
-              className="flex-1 py-3.5 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#0F766E] transition-colors flex items-center justify-center gap-2 text-center"
+              className="flex-1 py-3.5 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#0F766E] transition-colors flex items-center justify-center gap-2 text-center rounded-lg"
             >
               <Package className="w-4 h-4" />
               <span>Track Live Delivery Status</span>

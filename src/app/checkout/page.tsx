@@ -154,7 +154,7 @@ export default function CheckoutPage() {
         </p>
         <Link
           href="/shop"
-          className="px-6 py-3 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#0F766E] transition-colors"
+          className="px-6 py-3 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#0F766E] transition-colors rounded-lg"
         >
           Return to Shop
         </Link>
@@ -458,7 +458,7 @@ export default function CheckoutPage() {
                   <button
                     type="submit"
                     disabled={isSubmitting}
-                    className="w-full py-4 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#0F766E] transition-colors flex items-center justify-center gap-2 shadow-lg disabled:opacity-50 active:scale-[0.99]"
+                    className="w-full py-4 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#0F766E] transition-colors flex items-center justify-center gap-2 shadow-lg disabled:opacity-50 active:scale-[0.99] rounded-lg"
                   >
                     <Lock className="w-4 h-4" />
                     <span>
@@ -602,7 +602,7 @@ export default function CheckoutPage() {
                 type="button"
                 onClick={handleSimulatedPaymentSuccess}
                 disabled={paymentProcessing}
-                className="w-full py-3.5 bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold uppercase tracking-wider transition-all flex items-center justify-center gap-2 shadow disabled:opacity-50"
+                className="w-full py-3.5 bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold uppercase tracking-wider transition-all flex items-center justify-center gap-2 shadow disabled:opacity-50 rounded-lg"
               >
                 {paymentProcessing ? (
                   <>

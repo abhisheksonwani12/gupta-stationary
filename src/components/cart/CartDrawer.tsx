@@ -102,7 +102,7 @@ export default function CartDrawer() {
                 </p>
                 <button
                   onClick={() => setIsCartOpen(false)}
-                  className="px-6 py-3 bg-[#141416] text-white text-xs font-semibold tracking-luxury uppercase hover:bg-[#333333] transition-colors"
+                  className="px-6 py-3 bg-[#141416] text-white text-xs font-semibold tracking-luxury uppercase hover:bg-[#333333] transition-colors rounded-lg"
                 >
                   Explore Catalog
                 </button>
@@ -219,14 +219,14 @@ export default function CartDrawer() {
                 <Link
                   href="/cart"
                   onClick={() => setIsCartOpen(false)}
-                  className="w-full py-3 bg-white border border-[#141416] text-[#141416] text-center text-xs font-semibold tracking-luxury uppercase hover:bg-gray-100 transition-colors"
+                  className="w-full py-3 bg-white border border-[#141416] text-[#141416] text-center text-xs font-semibold tracking-luxury uppercase hover:bg-gray-100 transition-colors rounded-lg"
                 >
                   View Bag
                 </Link>
                 <Link
                   href="/checkout"
                   onClick={() => setIsCartOpen(false)}
-                  className="w-full py-3 bg-[#141416] text-white text-center text-xs font-semibold tracking-luxury uppercase hover:bg-[#333333] transition-colors flex items-center justify-center gap-1"
+                  className="w-full py-3 bg-[#141416] text-white text-center text-xs font-semibold tracking-luxury uppercase hover:bg-[#333333] transition-colors flex items-center justify-center gap-1 rounded-lg"
                 >
                   <span>Checkout</span>
                   <ArrowRight className="w-3.5 h-3.5" />

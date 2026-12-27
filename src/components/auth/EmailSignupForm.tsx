@@ -239,7 +239,7 @@ export default function EmailSignupForm({ redirectTo, onSuccess }: EmailSignupFo
       <button
         type="submit"
         disabled={loading}
-        className="w-full py-3.5 bg-[#141416] hover:bg-[#0F766E] text-white text-xs font-bold uppercase tracking-widest transition-colors flex items-center justify-center gap-2 shadow-sm disabled:opacity-50"
+        className="w-full py-3.5 bg-[#141416] hover:bg-[#0F766E] text-white text-xs font-bold uppercase tracking-widest transition-colors flex items-center justify-center gap-2 shadow-sm disabled:opacity-50 rounded-lg"
       >
         <span>{loading ? "Creating Account..." : "Create Account & Get 100 Reward Points"}</span>
         <ArrowRight className="w-4 h-4" />

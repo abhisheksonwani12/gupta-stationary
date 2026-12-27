@@ -65,7 +65,7 @@ export default function FAQPage() {
                 selectedCategory === cat
                   ? "bg-[#141416] text-white"
                   : "bg-[#FAF8F5] border border-[#EAE6DF] text-gray-700 hover:bg-gray-200"
-              }`}
+              } rounded-lg`}
             >
               {cat}
             </button>
@@ -128,7 +128,7 @@ export default function FAQPage() {
           <div className="flex gap-3">
             <a
               href="tel:8839715995"
-              className="px-5 py-3 bg-[#0F766E] text-white text-xs font-bold uppercase tracking-wider hover:bg-white hover:text-black transition-colors"
+              className="px-5 py-3 bg-[#0F766E] text-white text-xs font-bold uppercase tracking-wider hover:bg-white hover:text-black transition-colors rounded-lg"
             >
               Call: 8839715995
             </a>
@@ -136,7 +136,7 @@ export default function FAQPage() {
               href="https://wa.me/918839715995"
               target="_blank"
               rel="noreferrer"
-              className="px-5 py-3 bg-[#25D366] text-white text-xs font-bold uppercase tracking-wider hover:bg-[#1ebd5a] transition-colors"
+              className="px-5 py-3 bg-[#25D366] text-white text-xs font-bold uppercase tracking-wider hover:bg-[#1ebd5a] transition-colors rounded-lg"
             >
               WhatsApp Us
             </a>

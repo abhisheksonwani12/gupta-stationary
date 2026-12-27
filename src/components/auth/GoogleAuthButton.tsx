@@ -40,7 +40,7 @@ export default function GoogleAuthButton({
         type="button"
         onClick={handleGoogleClick}
         disabled={loading}
-        className="w-full flex items-center justify-center gap-3 py-3.5 px-4 bg-white hover:bg-gray-50 text-gray-800 font-semibold text-xs border border-[#D5D0C7] hover:border-[#141416] transition-all duration-200 shadow-xs hover:shadow-sm group disabled:opacity-60"
+        className="w-full flex items-center justify-center gap-3 py-3.5 px-4 bg-white hover:bg-gray-50 text-gray-800 font-semibold text-xs border border-[#D5D0C7] hover:border-[#141416] transition-all duration-200 shadow-xs hover:shadow-sm group disabled:opacity-60 rounded-lg"
       >
         {/* Official Multicolor Google SVG Icon */}
         <svg className="w-4 h-4 shrink-0" viewBox="0 0 24 24">

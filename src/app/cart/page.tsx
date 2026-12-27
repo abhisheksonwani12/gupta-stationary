@@ -64,7 +64,7 @@ export default function CartPage() {
         </p>
         <Link
           href="/shop"
-          className="px-8 py-4 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#0F766E] transition-colors shadow-lg"
+          className="px-8 py-4 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#0F766E] transition-colors shadow-lg rounded-lg"
         >
           Explore Catalog Now
         </Link>
@@ -266,7 +266,7 @@ export default function CartPage() {
                   />
                   <button
                     type="submit"
-                    className="px-4 py-2 bg-[#141416] text-white text-xs font-bold uppercase tracking-wider hover:bg-[#0F766E] transition-colors flex-shrink-0"
+                    className="px-4 py-2 bg-[#141416] text-white text-xs font-bold uppercase tracking-wider hover:bg-[#0F766E] transition-colors flex-shrink-0 rounded-lg"
                   >
                     Apply
                   </button>
@@ -277,7 +277,7 @@ export default function CartPage() {
               <div className="pt-2">
                 <Link
                   href="/checkout"
-                  className="w-full py-4 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#0F766E] transition-colors flex items-center justify-center gap-2 shadow-lg block text-center"
+                  className="w-full py-4 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#0F766E] transition-colors flex items-center justify-center gap-2 shadow-lg block text-center rounded-lg"
                 >
                   <span>Proceed to Checkout</span>
                   <ArrowRight className="w-4 h-4" />

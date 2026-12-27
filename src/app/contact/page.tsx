@@ -143,7 +143,7 @@ export default function ContactPage() {
                 </p>
                 <button
                   onClick={() => setFormSubmitted(false)}
-                  className="mt-2 px-6 py-2 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury"
+                  className="mt-2 px-6 py-2 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury rounded-lg"
                 >
                   Send Another Message
                 </button>
@@ -229,7 +229,7 @@ export default function ContactPage() {
 
                 <button
                   type="submit"
-                  className="w-full py-4 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#0F766E] transition-colors flex items-center justify-center gap-2"
+                  className="w-full py-4 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#0F766E] transition-colors flex items-center justify-center gap-2 rounded-lg"
                 >
                   <Send className="w-4 h-4" />
                   <span>Send Message</span>

@@ -19,8 +19,8 @@ const HERO_SLIDES = [
     bgClass: "bg-[#F0FDFA]",
     pillClass: "bg-white border-teal-200 text-teal-800",
     dotClass: "bg-teal-600",
-    ctaClass: "bg-teal-700 hover:bg-teal-800",
-    progressClass: "bg-teal-700",
+    ctaClass: "bg-[#0F766E] hover:bg-[#115E59]",
+    progressClass: "bg-[#0F766E]",
   },
   {
     id: 2,
@@ -35,8 +35,8 @@ const HERO_SLIDES = [
     bgClass: "bg-[#FFFBEB]",
     pillClass: "bg-white border-amber-200 text-amber-800",
     dotClass: "bg-amber-600",
-    ctaClass: "bg-amber-600 hover:bg-amber-700",
-    progressClass: "bg-amber-600",
+    ctaClass: "bg-[#0F766E] hover:bg-[#115E59]",
+    progressClass: "bg-[#0F766E]",
   },
   {
     id: 3,
@@ -51,8 +51,8 @@ const HERO_SLIDES = [
     bgClass: "bg-[#ECFDF5]",
     pillClass: "bg-white border-emerald-200 text-emerald-800",
     dotClass: "bg-emerald-600",
-    ctaClass: "bg-emerald-700 hover:bg-emerald-800",
-    progressClass: "bg-emerald-700",
+    ctaClass: "bg-[#0F766E] hover:bg-[#115E59]",
+    progressClass: "bg-[#0F766E]",
   },
 ];
 
@@ -147,14 +147,14 @@ export default function HeroSlider() {
           <div className="pt-2 flex flex-wrap gap-3.5 items-center">
             <Link
               href={slide.ctaPrimary.link}
-              className={`group px-7 py-3.5 text-white text-xs font-semibold tracking-wider uppercase transition-all duration-200 shadow-md hover:shadow-luxury flex items-center gap-2 rounded-md ${slide.ctaClass}`}
+              className={`group px-7 py-3.5 text-white text-xs font-semibold tracking-wider uppercase transition-all duration-200 shadow-md hover:shadow-luxury flex items-center gap-2 rounded-lg ${slide.ctaClass}`}
             >
               <span>{slide.ctaPrimary.text}</span>
               <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
             </Link>
             <Link
               href={slide.ctaSecondary.link}
-              className="px-6 py-3.5 bg-white/80 backdrop-blur-sm border border-[#EAE6DF] text-[#18181B] hover:border-teal-600 hover:text-teal-700 text-xs font-semibold tracking-wider uppercase transition-all duration-200 rounded-md shadow-xs"
+              className="px-6 py-3.5 bg-white/80 backdrop-blur-sm border border-[#EAE6DF] text-[#18181B] hover:border-teal-600 hover:text-teal-700 text-xs font-semibold tracking-wider uppercase transition-all duration-200 rounded-lg shadow-xs"
             >
               {slide.ctaSecondary.text}
             </Link>

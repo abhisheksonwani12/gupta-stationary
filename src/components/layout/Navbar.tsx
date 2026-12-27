@@ -196,7 +196,7 @@ export default function Navbar() {
                     onClick={() => setIsUserMenuOpen(!isUserMenuOpen)}
                     className="flex items-center gap-1.5 p-1 hover:bg-[#FAF8F5] rounded transition-colors text-xs font-bold"
                   >
-                    <div className="w-7 h-7 rounded-full bg-[#141416] text-white flex items-center justify-center text-[10px] font-mono font-bold">
+                    <div className="w-7 h-7 rounded-full bg-[#0F766E] text-white flex items-center justify-center text-[10px] font-mono font-bold">
                       {user.name.slice(0, 2).toUpperCase()}
                     </div>
                     <ChevronDown className="w-3 h-3 text-gray-400" />
@@ -284,7 +284,7 @@ export default function Navbar() {
               {/* Cart Drawer Trigger */}
               <button
                 onClick={() => setIsCartOpen(true)}
-                className="relative py-1.5 px-3 bg-[#18181B] hover:bg-[#0F766E] text-white rounded-sm transition-colors flex items-center gap-2"
+                className="relative py-1.5 px-3 bg-[#18181B] hover:bg-[#0F766E] text-white rounded-lg transition-colors flex items-center gap-2"
                 aria-label="Shopping Bag"
               >
                 <ShoppingBag className="w-3.5 h-3.5" />
