@@ -136,12 +136,11 @@ export default function CartDrawer() {
                       </button>
                     </div>
 
-                    <div className="text-xs text-gray-500 mt-0.5 flex items-center gap-2">
-                      <span>Item Code: {item.product.sku}</span>
-                      {item.selectedColor && (
-                        <span>• Color: {item.selectedColor}</span>
-                      )}
-                    </div>
+                    {item.selectedColor && (
+                      <div className="text-xs text-gray-500 mt-0.5">
+                        Color: {item.selectedColor}
+                      </div>
+                    )}
 
                     {item.discountPercentage > 0 && (
                       <div className="mt-1">

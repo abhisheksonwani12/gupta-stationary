@@ -434,7 +434,7 @@ export default function BulkOrdersPage() {
                       required
                       value={formData.productList}
                       onChange={(e) => setFormData({ ...formData, productList: e.target.value })}
-                      placeholder="List the products, SKUs, and quantities you need..."
+                      placeholder="List the products and quantities you need..."
                       className="w-full bg-white border border-[#E8E3DA] p-3 text-xs focus:outline-none focus:border-black font-mono"
                     />
                   </div>

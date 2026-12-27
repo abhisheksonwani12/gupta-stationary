@@ -141,10 +141,11 @@ export default function CartPage() {
                       >
                         {item.product.name}
                       </Link>
-                      <div className="text-xs text-gray-500 mt-0.5">
-                        <span>Item Code: {item.product.sku}</span>
-                        {item.selectedColor && <span> • Color: {item.selectedColor}</span>}
-                      </div>
+                      {item.selectedColor && (
+                        <div className="text-xs text-gray-500 mt-0.5">
+                          Color: {item.selectedColor}
+                        </div>
+                      )}
                       {item.discountPercentage > 0 && (
                         <div className="text-[10px] bg-emerald-100 text-emerald-800 font-bold px-1.5 py-0.5 mt-1 inline-block">
                           {item.discountPercentage}% Wholesale Tier Discount Active

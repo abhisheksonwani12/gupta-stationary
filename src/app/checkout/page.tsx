@@ -365,7 +365,7 @@ export default function CheckoutPage() {
                 <div className="space-y-2.5">
                   {[
                     { id: "upi", title: "UPI (Google Pay, PhonePe, Paytm, BHIM QR)", desc: "Instant QR Code or Virtual Payment Address" },
-                    { id: "card", title: "Credit / Debit Card (Visa, Mastercard, RuPay)", desc: "256-bit encrypted card processing" },
+                    { id: "card", title: "Credit / Debit Card (Visa, Mastercard, RuPay)", desc: "Secure card checkout" },
                     { id: "netbanking", title: "Net Banking (All Major Indian Banks)", desc: "Direct bank transfer authorization" },
                     { id: "cod", title: "Cash On Delivery (COD)", desc: "Pay cash or UPI on doorstep in Raipur" },
                   ].map((p) => (
@@ -472,7 +472,7 @@ export default function CheckoutPage() {
                 </div>
 
                 <div className="text-[10px] text-gray-500 text-center space-y-1">
-                  <div>256-bit Encrypted Checkout</div>
+                  <div>Secure checkout</div>
                   <div>Live Order Tracking & GST Tax Invoice Generated</div>
                 </div>
               </div>

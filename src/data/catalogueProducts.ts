@@ -256,8 +256,8 @@ export const CATALOGUE_PRODUCTS: Product[] = CATALOGUE_SEEDS.map((item, idx) => 
     isNew: Boolean(item.isNew),
     sku: `GS-CAT-${String(idx + 1).padStart(3, "0")}`,
     images: [img],
-    shortDescription: `${item.name} (${item.brand}) — authentic ${item.subCategory.toLowerCase()} available for retail and bulk orders in Raipur.`,
-    description: `Genuine ${item.name} from ${item.brand}. Categorized under ${item.subCategory} and stocked at Instant Stationary, Raipur for fast same-day dispatch and institutional wholesale pricing.`,
+    shortDescription: `${item.brand} ${item.subCategory.toLowerCase()} available for retail and bulk orders.`,
+    description: `${item.name} by ${item.brand}. Available for individual purchase and wholesale bulk orders.`,
     highlights: [
       `Authentic ${item.brand} ${item.subCategory}`,
       "Fresh retail and institutional stock",

@@ -345,7 +345,7 @@ export default function ProductDetailPage({ params }: ProductPageProps) {
 
             {/* Quiet Meta / Share Line */}
             <div className="flex items-center justify-between text-xs text-[#78716C] border-t border-[#F0ECE4] pt-4">
-              <span>Genuine stock · 7-day returns · SKU {product.sku}</span>
+              <span>Genuine stock · 7-day returns</span>
               <button onClick={handleShare} className="inline-flex items-center gap-1 hover:text-[#141416] shrink-0">
                 <Share2 className="w-3.5 h-3.5" />
                 <span>Share</span>
@@ -361,45 +361,25 @@ export default function ProductDetailPage({ params }: ProductPageProps) {
           </div>
         </div>
 
-        {/* Detailed Tabs: Specifications, Why Choose, FAQs, Reviews */}
-        <div className="mt-20 border-t border-[#E8E3DA] pt-12">
-          <div className="flex items-center gap-4 sm:gap-8 border-b border-[#E8E3DA] overflow-x-auto pb-3">
+        {/* Minimal Tabs: Details & Reviews */}
+        <div className="mt-16 border-t border-[#EAE6DF] pt-10">
+          <div className="flex items-center gap-6 border-b border-[#EAE6DF] overflow-x-auto pb-3">
             <button
               onClick={() => setActiveTab("specs")}
-              className={`text-xs font-bold uppercase tracking-luxury pb-2 transition-colors whitespace-nowrap ${
+              className={`text-xs font-semibold uppercase tracking-wider pb-2 transition-colors whitespace-nowrap ${
                 activeTab === "specs"
-                  ? "border-b-2 border-black text-black"
-                  : "text-gray-400 hover:text-black"
+                  ? "border-b-2 border-teal-700 text-[#141416]"
+                  : "text-[#8A8780] hover:text-[#141416]"
               }`}
             >
-              Specifications & Details
-            </button>
-            <button
-              onClick={() => setActiveTab("why")}
-              className={`text-xs font-bold uppercase tracking-luxury pb-2 transition-colors whitespace-nowrap ${
-                activeTab === "why"
-                  ? "border-b-2 border-black text-black"
-                  : "text-gray-400 hover:text-black"
-              }`}
-            >
-              Why Choose Instant&apos;s
-            </button>
-            <button
-              onClick={() => setActiveTab("faqs")}
-              className={`text-xs font-bold uppercase tracking-luxury pb-2 transition-colors whitespace-nowrap ${
-                activeTab === "faqs"
-                  ? "border-b-2 border-black text-black"
-                  : "text-gray-400 hover:text-black"
-              }`}
-            >
-              Product FAQs
+              Details &amp; Specs
             </button>
             <button
               onClick={() => setActiveTab("reviews")}
-              className={`text-xs font-bold uppercase tracking-luxury pb-2 transition-colors whitespace-nowrap ${
+              className={`text-xs font-semibold uppercase tracking-wider pb-2 transition-colors whitespace-nowrap ${
                 activeTab === "reviews"
-                  ? "border-b-2 border-black text-black"
-                  : "text-gray-400 hover:text-black"
+                  ? "border-b-2 border-teal-700 text-[#141416]"
+                  : "text-[#8A8780] hover:text-[#141416]"
               }`}
             >
               Reviews ({product.reviewCount})
@@ -409,90 +389,37 @@ export default function ProductDetailPage({ params }: ProductPageProps) {
           <div className="py-8">
             {/* Tab 1: Specs */}
             {activeTab === "specs" && (
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div className="space-y-4">
-                  <h3 className="text-sm font-bold uppercase tracking-wider text-gray-900">
-                    Product Highlights
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
+                <div className="space-y-3">
+                  <h3 className="text-xs font-semibold uppercase tracking-wider text-[#57534E]">
+                    Highlights
                   </h3>
-                  <ul className="space-y-2 text-xs text-gray-700">
+                  <ul className="space-y-2 text-sm text-[#57534E]">
                     {product.highlights.map((h, i) => (
                       <li key={i} className="flex items-start gap-2">
-                        <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
+                        <CheckCircle2 className="w-4 h-4 text-teal-700 flex-shrink-0 mt-0.5" />
                         <span>{h}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
 
-                <div className="space-y-4">
-                  <h3 className="text-sm font-bold uppercase tracking-wider text-gray-900">
-                    Technical Specifications
+                <div className="space-y-3">
+                  <h3 className="text-xs font-semibold uppercase tracking-wider text-[#57534E]">
+                    Specifications
                   </h3>
-                  <table className="w-full text-xs text-left border border-[#E8E3DA]">
-                    <tbody className="divide-y divide-[#E8E3DA]">
+                  <table className="w-full text-sm text-left border border-[#EAE6DF] rounded-lg overflow-hidden">
+                    <tbody className="divide-y divide-[#EAE6DF]">
                       {Object.entries(product.specifications).map(([key, val]) => (
                         <tr key={key} className="bg-white even:bg-[#FAF8F5]">
-                          <td className="p-3 font-bold text-gray-700 w-1/3 border-r border-[#E8E3DA]">
+                          <td className="p-3 font-medium text-[#57534E] w-2/5 border-r border-[#EAE6DF]">
                             {key}
                           </td>
-                          <td className="p-3 text-gray-900">{val}</td>
+                          <td className="p-3 text-[#141416]">{val}</td>
                         </tr>
                       ))}
                     </tbody>
                   </table>
-                </div>
-              </div>
-            )}
-
-            {/* Tab 2: Why Choose */}
-            {activeTab === "why" && (
-              <div className="bg-[#FAF8F5] border border-[#E8E3DA] p-6 sm:p-8 space-y-4 max-w-3xl">
-                <h3 className="font-serif text-lg font-bold text-gray-900 uppercase">
-                  Instant Stationary Advantage
-                </h3>
-                <div className="space-y-3 text-xs text-gray-700 leading-relaxed">
-                  <div className="p-3 bg-red-50 border-l-4 border-red-500 text-red-900">
-                    <strong>Skip overpriced imports:</strong> Instant Stationary offers equivalent Swiss-tip and Japanese-ink quality at a fraction of retail brand prices.
-                  </div>
-                  <div className="p-3 bg-emerald-50 border-l-4 border-emerald-500 text-emerald-900">
-                    <strong>Direct Manufacturer Pricing:</strong> By supplying directly from our Raipur warehouse, you get honest pricing with no distributor markups.
-                  </div>
-                  <div className="p-3 bg-sky-50 border-l-4 border-sky-500 text-sky-900">
-                    <strong>Eco-Friendly &amp; Refillable:</strong> Designed for longevity. Buy once, refill easily, and cut plastic waste.
-                  </div>
-                </div>
-              </div>
-            )}
-
-            {/* Tab 3: FAQs */}
-            {activeTab === "faqs" && (
-              <div className="space-y-4 max-w-3xl">
-                <div className="p-4 bg-white border border-[#E8E3DA] space-y-1">
-                  <h4 className="text-xs font-bold text-gray-900 flex items-center gap-2">
-                    <HelpCircle className="w-4 h-4 text-[#B38E5D]" />
-                    Is this product refillable?
-                  </h4>
-                  <p className="text-xs text-gray-600 pl-6">
-                    Yes! Spare refills and cartridges are readily available at ₹5 each.
-                  </p>
-                </div>
-                <div className="p-4 bg-white border border-[#E8E3DA] space-y-1">
-                  <h4 className="text-xs font-bold text-gray-900 flex items-center gap-2">
-                    <HelpCircle className="w-4 h-4 text-[#B38E5D]" />
-                    Are bulk discounts applicable for mixed school/office orders?
-                  </h4>
-                  <p className="text-xs text-gray-600 pl-6">
-                    Yes! You can mix pens, notebooks, and paper products to reach total order quantities and receive wholesale pricing.
-                  </p>
-                </div>
-                <div className="p-4 bg-white border border-[#E8E3DA] space-y-1">
-                  <h4 className="text-xs font-bold text-gray-900 flex items-center gap-2">
-                    <HelpCircle className="w-4 h-4 text-[#B38E5D]" />
-                    What if I receive a defective item?
-                  </h4>
-                  <p className="text-xs text-gray-600 pl-6">
-                    We offer a 100% no-questions-asked replacement within 24 hours in Raipur.
-                  </p>
                 </div>
               </div>
             )}

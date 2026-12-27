@@ -121,8 +121,8 @@ export default function SearchModal({ isOpen, onClose }: SearchModalProps) {
                   </div>
                   <div className="flex-1 min-w-0">
                     <div className="flex items-center gap-2">
-                      <span className="text-[11px] uppercase tracking-wider text-[#B38E5D] font-semibold">
-                        {product.sku}
+                      <span className="text-[11px] uppercase tracking-wider text-teal-700 font-medium">
+                        {product.subCategory || (typeof product.category === "string" ? product.category.replace(/-/g, " ") : "Stationery")}
                       </span>
                       {product.isEcoFriendly && (
                         <span className="text-[10px] bg-emerald-100 text-emerald-800 px-1.5 py-0.5 font-medium">
