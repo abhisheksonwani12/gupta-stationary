@@ -256,8 +256,20 @@ export default function Footer() {
         </div>
 
         {/* Copyright */}
-        <div className="mt-6 text-center text-[11px] text-[#78716C]">
-          © {new Date().getFullYear()} Instant Stationary. All Rights Reserved. Founded by Harsh Gupta. Proudly Serving Raipur Since 1990.
+        <div className="mt-6 text-center text-[11px] text-[#78716C] space-y-1">
+          <div>
+            © {new Date().getFullYear()} Instant Stationary. All Rights Reserved. Founded by Harsh Gupta. Proudly Serving Raipur Since 1990.
+          </div>
+          <div className="text-[10px]">
+            Protected by reCAPTCHA ·{" "}
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noreferrer" className="underline hover:text-teal-700">
+              Privacy
+            </a>{" "}
+            ·{" "}
+            <a href="https://policies.google.com/terms" target="_blank" rel="noreferrer" className="underline hover:text-teal-700">
+              Terms
+            </a>
+          </div>
         </div>
       </div>
     </footer>

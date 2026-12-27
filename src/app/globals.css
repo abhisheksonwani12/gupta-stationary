@@ -66,6 +66,11 @@ body {
   text-transform: uppercase;
 }
 
+/* Hide floating reCAPTCHA badge; required attribution is shown in Footer */
+.grecaptcha-badge {
+  visibility: hidden !important;
+}
+
 @keyframes fadeUp {
   from {
     opacity: 0;
