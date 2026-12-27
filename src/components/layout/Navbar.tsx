@@ -78,7 +78,7 @@ export default function Navbar() {
 
             {/* Brand Logo */}
             <Link href="/" className="flex items-center shrink-0 py-1 group">
-              <span className="text-xl sm:text-[22px] font-bold tracking-[-0.03em] text-[#18181B] group-hover:text-[#967448] transition-colors leading-none">
+              <span className="font-serif text-xl sm:text-[23px] font-semibold tracking-[-0.02em] text-[#141416] group-hover:text-[#B38E5D] transition-colors leading-none">
                 Instant Stationary
               </span>
             </Link>

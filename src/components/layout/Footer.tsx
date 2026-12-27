@@ -45,7 +45,7 @@ export default function Footer() {
           <div className="lg:col-span-2 space-y-4">
             <div className="space-y-2">
               <Link href="/" className="inline-block group">
-                <span className="text-2xl sm:text-3xl font-bold tracking-[-0.03em] text-[#141416] leading-none group-hover:text-[#967448] transition-colors">
+                <span className="font-serif text-2xl sm:text-3xl font-semibold tracking-[-0.02em] text-[#141416] leading-none group-hover:text-[#B38E5D] transition-colors">
                   Instant Stationary
                 </span>
               </Link>
