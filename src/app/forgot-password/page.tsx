@@ -68,7 +68,7 @@ export default function ForgotPasswordPage() {
             </p>
             <Link
               href="/login"
-              className="inline-block mt-3 px-6 py-2.5 bg-[#141416] text-white text-xs font-bold uppercase tracking-wider hover:bg-[#0F766E] transition-colors rounded-lg"
+              className="inline-block mt-3 px-6 py-2.5 bg-[#0F766E] text-white text-xs font-semibold uppercase tracking-wider hover:bg-[#115E59] transition-colors rounded-lg"
             >
               Return to Sign In
             </Link>
@@ -88,7 +88,7 @@ export default function ForgotPasswordPage() {
                 type="button"
                 onClick={() => setMethod("phone")}
                 className={`py-1.5 font-bold uppercase text-[10px] tracking-wider rounded ${
-                  method === "phone" ? "bg-[#141416] text-white" : "text-gray-600"
+                  method === "phone" ? "bg-[#0F766E] text-white" : "text-gray-600"
                 }`}
               >
                 SMS / WhatsApp
@@ -97,7 +97,7 @@ export default function ForgotPasswordPage() {
                 type="button"
                 onClick={() => setMethod("email")}
                 className={`py-1.5 font-bold uppercase text-[10px] tracking-wider rounded ${
-                  method === "email" ? "bg-[#141416] text-white" : "text-gray-600"
+                  method === "email" ? "bg-[#0F766E] text-white" : "text-gray-600"
                 }`}
               >
                 Email Address
@@ -114,14 +114,14 @@ export default function ForgotPasswordPage() {
                 value={inputValue}
                 onChange={(e) => setInputValue(e.target.value)}
                 placeholder={method === "phone" ? "9827100000" : "name@domain.com"}
-                className="w-full p-3 bg-[#FAF8F5] border border-[#EAE6DF] text-gray-900 focus:outline-none focus:border-black font-medium"
+                className="w-full p-3 bg-[#FAF8F5] border border-[#EAE6DF] rounded-lg text-gray-900 focus:outline-none focus:border-[#0F766E] font-medium"
               />
             </div>
 
             <button
               type="submit"
               disabled={loading}
-              className="w-full py-3.5 bg-[#141416] hover:bg-[#0F766E] text-white font-bold uppercase tracking-widest text-xs transition-colors shadow-sm disabled:opacity-50 rounded-lg"
+              className="w-full py-3.5 bg-[#0F766E] hover:bg-[#115E59] text-white font-bold uppercase tracking-widest text-xs transition-colors shadow-sm disabled:opacity-50 rounded-lg"
             >
               {loading ? "Sending..." : "Send Reset Code / Link"}
             </button>

@@ -127,7 +127,7 @@ export default function Footer() {
 
           {/* Column 3: Customer Service & Bulk */}
           <div className="space-y-3">
-            <h4 className="text-xs font-bold uppercase tracking-luxury text-amber-700">
+            <h4 className="text-xs font-bold uppercase tracking-luxury text-[#0F766E]">
               Wholesale & Support
             </h4>
             <ul className="space-y-2 text-xs text-[#57534E]">
@@ -167,7 +167,7 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/track-order" className="hover:text-amber-800 transition-colors text-amber-700 font-semibold">
+                <Link href="/track-order" className="hover:text-amber-800 transition-colors text-[#0F766E] font-semibold">
                   Track Your Order
                 </Link>
               </li>
@@ -176,7 +176,7 @@ export default function Footer() {
 
           {/* Column 4: Newsletter & Exclusive Offers */}
           <div className="space-y-3">
-            <h4 className="text-xs font-bold uppercase tracking-luxury text-rose-700">
+            <h4 className="text-xs font-bold uppercase tracking-luxury text-[#0F766E]">
               Stay Updated
             </h4>
             <p className="text-xs text-[#57534E]">

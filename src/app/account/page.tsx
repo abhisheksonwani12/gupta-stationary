@@ -174,7 +174,7 @@ function AccountDashboardContent() {
                   onClick={() => setActiveTab(tab.id)}
                   className={`w-full flex items-center justify-between p-3 rounded-lg transition-colors ${
                     activeTab === tab.id
-                      ? "bg-[#141416] text-white"
+                      ? "bg-[#0F766E] text-white"
                       : "text-gray-700 hover:bg-[#FAF8F5]"
                   }`}
                 >
@@ -224,7 +224,7 @@ function AccountDashboardContent() {
                       </p>
                       <Link
                         href="/shop"
-                        className="inline-block mt-2 px-6 py-2.5 bg-[#141416] hover:bg-[#0F766E] text-white font-bold uppercase tracking-wider text-[11px] transition-colors rounded-lg"
+                        className="inline-block mt-2 px-6 py-2.5 bg-[#0F766E] hover:bg-[#115E59] text-white font-bold uppercase tracking-wider text-[11px] transition-colors rounded-lg"
                       >
                         Explore Stationery Catalog →
                       </Link>
@@ -278,7 +278,7 @@ function AccountDashboardContent() {
                             </Link>
                             <button
                               onClick={() => setSelectedOrderForInvoice(o)}
-                              className="px-3 py-1.5 bg-[#141416] text-white text-[11px] font-bold uppercase tracking-wider hover:bg-[#0F766E] transition-colors flex items-center gap-1.5 rounded-lg"
+                              className="px-3 py-1.5 bg-[#0F766E] text-white text-[11px] font-semibold uppercase tracking-wider hover:bg-[#115E59] transition-colors flex items-center gap-1.5 rounded-lg"
                             >
                               <Printer className="w-3.5 h-3.5" />
                               <span>Invoice</span>
@@ -326,7 +326,7 @@ function AccountDashboardContent() {
                         <div className="flex items-center gap-2">
                           <button
                             onClick={() => addToCart(p, 1)}
-                            className="px-3 py-2 bg-[#141416] text-white text-[11px] font-bold uppercase tracking-wider hover:bg-[#0F766E] rounded-lg"
+                            className="px-3 py-2 bg-[#0F766E] text-white text-[11px] font-semibold uppercase tracking-wider hover:bg-[#115E59] rounded-lg"
                           >
                             Add to Bag
                           </button>
@@ -546,7 +546,7 @@ function AccountDashboardContent() {
                 </button>
                 <button
                   type="submit"
-                  className="px-5 py-2 bg-[#141416] text-white font-bold text-xs uppercase rounded-lg"
+                  className="px-5 py-2 bg-[#0F766E] text-white font-semibold text-xs uppercase hover:bg-[#115E59] rounded-lg"
                 >
                   Save Address
                 </button>

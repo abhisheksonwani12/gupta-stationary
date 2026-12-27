@@ -64,7 +64,7 @@ export default function ProductDetailPage({ params }: ProductPageProps) {
           <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3">
             <Link
               href="/shop"
-              className="w-full sm:w-auto px-6 py-3 bg-[#141416] text-white text-xs font-bold uppercase tracking-widest hover:bg-[#0F766E] transition-colors rounded-lg"
+              className="w-full sm:w-auto px-6 py-3 bg-[#0F766E] text-white text-xs font-semibold uppercase tracking-wider hover:bg-[#115E59] transition-colors rounded-lg"
             >
               Browse Active Catalog
             </Link>
@@ -138,7 +138,7 @@ export default function ProductDetailPage({ params }: ProductPageProps) {
               Catalog
             </Link>
             <ChevronRight className="w-3 h-3 text-gray-400 flex-shrink-0" />
-            <Link href={product.category ? `/shop/${product.category}` : "/shop"} className="hover:text-black truncate">
+            <Link href={product.category ? `/shop/${product.category}` : "/shop"} className="hover:text-[#0F766E] truncate capitalize">
               {product.category ? product.category.replace(/-/g, " ") : "Catalog"}
             </Link>
             <ChevronRight className="w-3 h-3 text-gray-400 flex-shrink-0" />
@@ -321,7 +321,7 @@ export default function ProductDetailPage({ params }: ProductPageProps) {
                   className={`px-3.5 rounded-lg border flex items-center justify-center transition-colors shrink-0 ${
                     isFavorited
                       ? "border-rose-300 bg-rose-50 text-rose-600"
-                      : "border-[#EAE6DF] bg-white text-[#57534E] hover:border-[#141416]"
+                      : "border-[#EAE6DF] bg-white text-[#57534E] hover:border-[#0F766E]"
                   }`}
                 >
                   <Heart className={`w-4 h-4 ${isFavorited ? "fill-rose-600" : ""}`} />
@@ -440,7 +440,7 @@ export default function ProductDetailPage({ params }: ProductPageProps) {
 
                   <button
                     onClick={() => alert("Review submission form is active. Verified customers will receive a 10% coupon!")}
-                    className="px-6 py-3 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#0F766E] transition-colors rounded-lg"
+                    className="px-6 py-3 bg-[#0F766E] text-white text-xs font-semibold uppercase tracking-wider hover:bg-[#115E59] transition-colors rounded-lg"
                   >
                     Write a Review
                   </button>

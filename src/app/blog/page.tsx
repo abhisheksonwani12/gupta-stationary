@@ -56,7 +56,7 @@ export default function BlogIndexPage() {
               <div className="pt-2">
                 <Link
                   href={`/blog/${BLOGS[0].slug}`}
-                  className="inline-flex items-center gap-2 px-6 py-3 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#0F766E] transition-colors rounded-lg"
+                  className="inline-flex items-center gap-2 px-6 py-3 bg-[#0F766E] text-white text-xs font-semibold uppercase tracking-wider hover:bg-[#115E59] transition-colors rounded-lg"
                 >
                   <span>Read Full Article</span>
                   <ArrowRight className="w-4 h-4" />

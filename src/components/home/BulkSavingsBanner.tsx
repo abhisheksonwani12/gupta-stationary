@@ -166,7 +166,7 @@ export default function BulkSavingsBanner() {
                 href={`https://wa.me/918839715995?text=${whatsappText}`}
                 target="_blank"
                 rel="noreferrer"
-                className="px-5 py-3 bg-emerald-600 text-white text-xs font-semibold uppercase tracking-wider hover:bg-emerald-700 transition-colors flex items-center justify-center gap-2 rounded-lg shadow-sm"
+                className="px-5 py-3 bg-white border border-[#EAE6DF] text-[#141416] text-xs font-semibold uppercase tracking-wider hover:border-[#0F766E] hover:text-[#0F766E] transition-colors flex items-center justify-center gap-2 rounded-lg"
               >
                 <MessageSquare className="w-4 h-4" />
                 <span>WhatsApp Quote</span>

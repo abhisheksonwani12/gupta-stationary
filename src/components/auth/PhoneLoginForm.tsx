@@ -201,7 +201,7 @@ export default function PhoneLoginForm({
                 value={fullName}
                 onChange={(e) => setFullName(e.target.value)}
                 placeholder="e.g. Rahul Verma"
-                className="w-full p-3 bg-[#FAF8F5] border border-[#EAE6DF] rounded-md text-gray-900 focus:outline-none focus:border-black font-medium"
+                className="w-full p-3 bg-[#FAF8F5] border border-[#EAE6DF] rounded-md text-gray-900 focus:outline-none focus:border-[#0F766E] font-medium"
               />
             </div>
           )}
@@ -222,7 +222,7 @@ export default function PhoneLoginForm({
                 value={phone}
                 onChange={(e) => setPhone(e.target.value.replace(/[^0-9]/g, ""))}
                 placeholder="9827100000"
-                className="w-full p-3 bg-white border border-[#EAE6DF] rounded-r-md text-gray-900 font-semibold tracking-wider text-sm focus:outline-none focus:border-black"
+                className="w-full p-3 bg-white border border-[#EAE6DF] rounded-r-md text-gray-900 font-semibold tracking-wider text-sm focus:outline-none focus:border-[#0F766E]"
               />
             </div>
             <p className="text-[11px] text-gray-500 mt-1.5">
@@ -233,7 +233,7 @@ export default function PhoneLoginForm({
           <button
             type="submit"
             disabled={loading || phone.replace(/[^0-9]/g, "").length < 10}
-            className="w-full py-3.5 bg-[#141416] hover:bg-[#0F766E] text-white text-xs font-semibold rounded-lg transition-colors flex items-center justify-center gap-2 shadow-xs disabled:opacity-50"
+            className="w-full py-3.5 bg-[#0F766E] hover:bg-[#115E59] text-white text-xs font-semibold rounded-lg transition-colors flex items-center justify-center gap-2 shadow-xs disabled:opacity-50"
           >
             <span>{loading ? "Sending Code..." : "Get Verification Code"}</span>
             <ArrowRight className="w-4 h-4" />
@@ -298,7 +298,7 @@ export default function PhoneLoginForm({
                     digit
                       ? "border-black bg-white text-gray-900 shadow-xs"
                       : "border-gray-300 bg-white text-gray-900 hover:border-gray-400"
-                  } focus:border-black focus:ring-1 focus:ring-black focus:outline-none`}
+                  } focus:border-[#0F766E] focus:ring-1 focus:ring-[#0F766E] focus:outline-none`}
                 />
               ))}
             </div>
@@ -336,7 +336,7 @@ export default function PhoneLoginForm({
           <button
             type="submit"
             disabled={loading || otpDigits.join("").length < 4}
-            className="w-full py-3.5 bg-[#141416] hover:bg-[#0F766E] text-white text-xs font-semibold rounded-lg transition-colors flex items-center justify-center gap-2 shadow-xs disabled:opacity-40 disabled:cursor-not-allowed mt-2"
+            className="w-full py-3.5 bg-[#0F766E] hover:bg-[#115E59] text-white text-xs font-semibold rounded-lg transition-colors flex items-center justify-center gap-2 shadow-xs disabled:opacity-40 disabled:cursor-not-allowed mt-2"
           >
             {loading ? (
               <>

@@ -143,7 +143,7 @@ export default function ContactPage() {
                 </p>
                 <button
                   onClick={() => setFormSubmitted(false)}
-                  className="mt-2 px-6 py-2 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury rounded-lg"
+                  className="mt-2 px-6 py-2 bg-[#0F766E] text-white text-xs font-semibold uppercase tracking-wider hover:bg-[#115E59] rounded-lg"
                 >
                   Send Another Message
                 </button>
@@ -161,7 +161,7 @@ export default function ContactPage() {
                       value={formData.name}
                       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                       placeholder="e.g. Rahul Verma"
-                      className="w-full bg-white border border-[#EAE6DF] p-3 focus:outline-none focus:border-black"
+                      className="w-full bg-white border border-[#EAE6DF] rounded-lg p-3 focus:outline-none focus:border-[#0F766E]"
                     />
                   </div>
                   <div>
@@ -174,7 +174,7 @@ export default function ContactPage() {
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                       placeholder="name@example.com"
-                      className="w-full bg-white border border-[#EAE6DF] p-3 focus:outline-none focus:border-black"
+                      className="w-full bg-white border border-[#EAE6DF] rounded-lg p-3 focus:outline-none focus:border-[#0F766E]"
                     />
                   </div>
                 </div>
@@ -190,7 +190,7 @@ export default function ContactPage() {
                       value={formData.phone}
                       onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                       placeholder="10-digit mobile"
-                      className="w-full bg-white border border-[#EAE6DF] p-3 focus:outline-none focus:border-black"
+                      className="w-full bg-white border border-[#EAE6DF] rounded-lg p-3 focus:outline-none focus:border-[#0F766E]"
                     />
                   </div>
 
@@ -201,7 +201,7 @@ export default function ContactPage() {
                     <select
                       value={formData.subject}
                       onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
-                      className="w-full bg-white border border-[#EAE6DF] p-3 focus:outline-none focus:border-black cursor-pointer"
+                      className="w-full bg-white border border-[#EAE6DF] rounded-lg p-3 focus:outline-none focus:border-[#0F766E] cursor-pointer"
                     >
                       <option value="general">General Inquiry</option>
                       <option value="bulk">Bulk Order & Wholesale</option>
@@ -223,13 +223,13 @@ export default function ContactPage() {
                     value={formData.message}
                     onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                     placeholder="Describe what you need or how we can assist you..."
-                    className="w-full bg-white border border-[#EAE6DF] p-3 focus:outline-none focus:border-black"
+                    className="w-full bg-white border border-[#EAE6DF] rounded-lg p-3 focus:outline-none focus:border-[#0F766E]"
                   />
                 </div>
 
                 <button
                   type="submit"
-                  className="w-full py-4 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#0F766E] transition-colors flex items-center justify-center gap-2 rounded-lg"
+                  className="w-full py-4 bg-[#0F766E] text-white text-xs font-semibold uppercase tracking-wider hover:bg-[#115E59] transition-colors flex items-center justify-center gap-2 rounded-lg"
                 >
                   <Send className="w-4 h-4" />
                   <span>Send Message</span>

@@ -48,7 +48,7 @@ export default function FAQPage() {
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Search questions (e.g. delivery time, wholesale discount, GST invoice)..."
-              className="w-full pl-12 pr-4 py-3.5 bg-white border border-[#EAE6DF] text-xs sm:text-sm focus:outline-none focus:border-black shadow-sm"
+              className="w-full pl-12 pr-4 py-3.5 bg-white border border-[#EAE6DF] text-xs sm:text-sm focus:outline-none focus:border-[#0F766E] shadow-sm"
             />
           </div>
         </div>
@@ -63,7 +63,7 @@ export default function FAQPage() {
               onClick={() => setSelectedCategory(cat)}
               className={`px-4 py-2 text-xs font-bold uppercase tracking-wider transition-colors whitespace-nowrap ${
                 selectedCategory === cat
-                  ? "bg-[#141416] text-white"
+                  ? "bg-[#0F766E] text-white"
                   : "bg-[#FAF8F5] border border-[#EAE6DF] text-gray-700 hover:bg-gray-200"
               } rounded-lg`}
             >

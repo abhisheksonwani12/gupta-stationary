@@ -129,7 +129,7 @@ export default function ReviewsSection() {
         <div className="text-center mt-8">
           <Link
             href="/testimonials"
-            className="text-xs font-bold uppercase tracking-luxury text-[#141416] hover:text-[#0F766E] transition-colors border-b border-black pb-1"
+            className="text-xs font-bold uppercase tracking-luxury text-[#0F766E] hover:text-[#115E59] transition-colors border-b border-[#0F766E]/40 pb-1"
           >
             Read All 2,847+ Customer Reviews & Ratings →
           </Link>

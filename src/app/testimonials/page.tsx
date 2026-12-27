@@ -90,7 +90,7 @@ export default function TestimonialsPage() {
 
               <button
                 onClick={() => setIsModalOpen(true)}
-                className="mt-6 w-full py-3 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#0F766E] transition-colors rounded-lg"
+                className="mt-6 w-full py-3 bg-[#0F766E] text-white text-xs font-semibold uppercase tracking-wider hover:bg-[#115E59] transition-colors rounded-lg"
               >
                 Write a Review (Get 10% Off)
               </button>
@@ -279,7 +279,7 @@ export default function TestimonialsPage() {
                       value={formData.name}
                       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                       placeholder="Anmol Sharma"
-                      className="w-full p-2.5 border border-[#EAE6DF] focus:outline-none focus:border-black"
+                      className="w-full p-2.5 border border-[#EAE6DF] focus:outline-none focus:border-[#0F766E]"
                     />
                   </div>
                   <div>
@@ -289,7 +289,7 @@ export default function TestimonialsPage() {
                       value={formData.role}
                       onChange={(e) => setFormData({ ...formData, role: e.target.value })}
                       placeholder="School Teacher, Raipur"
-                      className="w-full p-2.5 border border-[#EAE6DF] focus:outline-none focus:border-black"
+                      className="w-full p-2.5 border border-[#EAE6DF] focus:outline-none focus:border-[#0F766E]"
                     />
                   </div>
                 </div>
@@ -302,7 +302,7 @@ export default function TestimonialsPage() {
                     value={formData.title}
                     onChange={(e) => setFormData({ ...formData, title: e.target.value })}
                     placeholder="Best quality stationery at amazing prices!"
-                    className="w-full p-2.5 border border-[#EAE6DF] focus:outline-none focus:border-black"
+                    className="w-full p-2.5 border border-[#EAE6DF] focus:outline-none focus:border-[#0F766E]"
                   />
                 </div>
 
@@ -314,13 +314,13 @@ export default function TestimonialsPage() {
                     value={formData.comment}
                     onChange={(e) => setFormData({ ...formData, comment: e.target.value })}
                     placeholder="Describe your experience with Instant Stationary products, delivery speed, and customer service..."
-                    className="w-full p-2.5 border border-[#EAE6DF] focus:outline-none focus:border-black"
+                    className="w-full p-2.5 border border-[#EAE6DF] focus:outline-none focus:border-[#0F766E]"
                   />
                 </div>
 
                 <button
                   type="submit"
-                  className="w-full py-3.5 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#0F766E] transition-colors rounded-lg"
+                  className="w-full py-3.5 bg-[#0F766E] text-white text-xs font-semibold uppercase tracking-wider hover:bg-[#115E59] transition-colors rounded-lg"
                 >
                   Submit Verified Review
                 </button>

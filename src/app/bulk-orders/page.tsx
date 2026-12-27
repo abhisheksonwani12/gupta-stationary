@@ -317,7 +317,7 @@ export default function BulkOrdersPage() {
                   </p>
                   <button
                     onClick={() => setFormSubmitted(false)}
-                    className="mt-4 px-6 py-2.5 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury rounded-lg"
+                    className="mt-4 px-6 py-2.5 bg-[#0F766E] text-white text-xs font-semibold uppercase tracking-wider hover:bg-[#115E59] rounded-lg"
                   >
                     Submit Another Inquiry
                   </button>
@@ -335,7 +335,7 @@ export default function BulkOrdersPage() {
                         value={formData.companyName}
                         onChange={(e) => setFormData({ ...formData, companyName: e.target.value })}
                         placeholder="e.g. Delhi Public School / TechVision"
-                        className="w-full bg-white border border-[#EAE6DF] p-3 text-xs focus:outline-none focus:border-black"
+                        className="w-full bg-white border border-[#EAE6DF] rounded-lg p-3 text-xs focus:outline-none focus:border-[#0F766E]"
                       />
                     </div>
                     <div>
@@ -348,7 +348,7 @@ export default function BulkOrdersPage() {
                         value={formData.contactPerson}
                         onChange={(e) => setFormData({ ...formData, contactPerson: e.target.value })}
                         placeholder="Your full name"
-                        className="w-full bg-white border border-[#EAE6DF] p-3 text-xs focus:outline-none focus:border-black"
+                        className="w-full bg-white border border-[#EAE6DF] rounded-lg p-3 text-xs focus:outline-none focus:border-[#0F766E]"
                       />
                     </div>
                   </div>
@@ -364,7 +364,7 @@ export default function BulkOrdersPage() {
                         value={formData.phone}
                         onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                         placeholder="10-digit mobile"
-                        className="w-full bg-white border border-[#EAE6DF] p-3 text-xs focus:outline-none focus:border-black"
+                        className="w-full bg-white border border-[#EAE6DF] rounded-lg p-3 text-xs focus:outline-none focus:border-[#0F766E]"
                       />
                     </div>
                     <div>
@@ -377,7 +377,7 @@ export default function BulkOrdersPage() {
                         value={formData.email}
                         onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                         placeholder="name@organization.com"
-                        className="w-full bg-white border border-[#EAE6DF] p-3 text-xs focus:outline-none focus:border-black"
+                        className="w-full bg-white border border-[#EAE6DF] rounded-lg p-3 text-xs focus:outline-none focus:border-[#0F766E]"
                       />
                     </div>
                     <div>
@@ -389,7 +389,7 @@ export default function BulkOrdersPage() {
                         value={formData.gstNumber}
                         onChange={(e) => setFormData({ ...formData, gstNumber: e.target.value })}
                         placeholder="22AAAAA0000A1Z5"
-                        className="w-full bg-white border border-[#EAE6DF] p-3 text-xs focus:outline-none focus:border-black"
+                        className="w-full bg-white border border-[#EAE6DF] rounded-lg p-3 text-xs focus:outline-none focus:border-[#0F766E]"
                       />
                     </div>
                   </div>
@@ -402,7 +402,7 @@ export default function BulkOrdersPage() {
                       <select
                         value={formData.businessType}
                         onChange={(e) => setFormData({ ...formData, businessType: e.target.value })}
-                        className="w-full bg-white border border-[#EAE6DF] p-3 text-xs focus:outline-none focus:border-black cursor-pointer"
+                        className="w-full bg-white border border-[#EAE6DF] rounded-lg p-3 text-xs focus:outline-none focus:border-[#0F766E] cursor-pointer"
                       >
                         <option value="school">School / Educational Institution</option>
                         <option value="corporate">Corporate Office / Business</option>
@@ -420,7 +420,7 @@ export default function BulkOrdersPage() {
                         type="date"
                         value={formData.deliveryDate}
                         onChange={(e) => setFormData({ ...formData, deliveryDate: e.target.value })}
-                        className="w-full bg-white border border-[#EAE6DF] p-3 text-xs focus:outline-none focus:border-black"
+                        className="w-full bg-white border border-[#EAE6DF] rounded-lg p-3 text-xs focus:outline-none focus:border-[#0F766E]"
                       />
                     </div>
                   </div>
@@ -435,7 +435,7 @@ export default function BulkOrdersPage() {
                       value={formData.productList}
                       onChange={(e) => setFormData({ ...formData, productList: e.target.value })}
                       placeholder="List the products and quantities you need..."
-                      className="w-full bg-white border border-[#EAE6DF] p-3 text-xs focus:outline-none focus:border-black font-mono"
+                      className="w-full bg-white border border-[#EAE6DF] rounded-lg p-3 text-xs focus:outline-none focus:border-[#0F766E] font-mono"
                     />
                   </div>
 
@@ -449,7 +449,7 @@ export default function BulkOrdersPage() {
                         value={formData.deliveryLocation}
                         onChange={(e) => setFormData({ ...formData, deliveryLocation: e.target.value })}
                         placeholder="City / Area in Raipur or CG"
-                        className="w-full bg-white border border-[#EAE6DF] p-3 text-xs focus:outline-none focus:border-black"
+                        className="w-full bg-white border border-[#EAE6DF] rounded-lg p-3 text-xs focus:outline-none focus:border-[#0F766E]"
                       />
                     </div>
                     <div>
@@ -459,7 +459,7 @@ export default function BulkOrdersPage() {
                       <select
                         value={formData.paymentPreference}
                         onChange={(e) => setFormData({ ...formData, paymentPreference: e.target.value })}
-                        className="w-full bg-white border border-[#EAE6DF] p-3 text-xs focus:outline-none focus:border-black"
+                        className="w-full bg-white border border-[#EAE6DF] rounded-lg p-3 text-xs focus:outline-none focus:border-[#0F766E]"
                       >
                         <option value="upi">UPI / Online Transfer</option>
                         <option value="bank">NEFT / RTGS Bank Transfer</option>
@@ -471,7 +471,7 @@ export default function BulkOrdersPage() {
 
                   <button
                     type="submit"
-                    className="w-full py-4 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#0F766E] transition-colors flex items-center justify-center gap-2 shadow-md rounded-lg"
+                    className="w-full py-4 bg-[#0F766E] text-white text-xs font-semibold uppercase tracking-wider hover:bg-[#115E59] transition-colors flex items-center justify-center gap-2 shadow-md rounded-lg"
                   >
                     <Send className="w-4 h-4" />
                     <span>Submit Bulk Quote Request</span>

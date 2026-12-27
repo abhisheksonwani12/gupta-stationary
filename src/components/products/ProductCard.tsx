@@ -362,7 +362,7 @@ export default function ProductCard({ product }: ProductCardProps) {
                           setQuickViewOpen(false);
                           setTimeout(() => setJustAdded(false), 1200);
                         }}
-                        className="flex-1 py-2.5 px-4 bg-[#18181B] hover:bg-[#0F766E] text-white text-xs font-semibold uppercase tracking-wider rounded-lg transition-colors flex items-center justify-center gap-2"
+                        className="flex-1 py-2.5 px-4 bg-[#0F766E] hover:bg-[#115E59] text-white text-xs font-semibold uppercase tracking-wider rounded-lg transition-colors flex items-center justify-center gap-2"
                       >
                         <ShoppingBag className="w-3.5 h-3.5" />
                         <span>Add to Cart</span>

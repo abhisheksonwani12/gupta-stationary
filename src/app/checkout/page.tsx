@@ -154,7 +154,7 @@ export default function CheckoutPage() {
         </p>
         <Link
           href="/shop"
-          className="px-6 py-3 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#0F766E] transition-colors rounded-lg"
+          className="px-6 py-3 bg-[#0F766E] text-white text-xs font-semibold uppercase tracking-wider hover:bg-[#115E59] transition-colors rounded-lg"
         >
           Return to Shop
         </Link>
@@ -207,7 +207,7 @@ export default function CheckoutPage() {
                       required
                       value={formData.name}
                       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                      className="w-full bg-white border border-[#EAE6DF] p-2.5 focus:outline-none focus:border-black font-medium"
+                      className="w-full bg-white border border-[#EAE6DF] p-2.5 focus:outline-none focus:border-[#0F766E] font-medium"
                     />
                   </div>
                   <div>
@@ -217,7 +217,7 @@ export default function CheckoutPage() {
                       required
                       value={formData.phone}
                       onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                      className="w-full bg-white border border-[#EAE6DF] p-2.5 focus:outline-none focus:border-black font-medium"
+                      className="w-full bg-white border border-[#EAE6DF] p-2.5 focus:outline-none focus:border-[#0F766E] font-medium"
                     />
                   </div>
                   <div className="sm:col-span-2">
@@ -227,7 +227,7 @@ export default function CheckoutPage() {
                       required
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                      className="w-full bg-white border border-[#EAE6DF] p-2.5 focus:outline-none focus:border-black font-medium"
+                      className="w-full bg-white border border-[#EAE6DF] p-2.5 focus:outline-none focus:border-[#0F766E] font-medium"
                     />
                   </div>
                   <div className="sm:col-span-2">
@@ -237,7 +237,7 @@ export default function CheckoutPage() {
                       required
                       value={formData.address}
                       onChange={(e) => setFormData({ ...formData, address: e.target.value })}
-                      className="w-full bg-white border border-[#EAE6DF] p-2.5 focus:outline-none focus:border-black font-medium"
+                      className="w-full bg-white border border-[#EAE6DF] p-2.5 focus:outline-none focus:border-[#0F766E] font-medium"
                     />
                   </div>
                   <div>
@@ -247,7 +247,7 @@ export default function CheckoutPage() {
                       required
                       value={formData.city}
                       onChange={(e) => setFormData({ ...formData, city: e.target.value })}
-                      className="w-full bg-white border border-[#EAE6DF] p-2.5 focus:outline-none focus:border-black font-medium"
+                      className="w-full bg-white border border-[#EAE6DF] p-2.5 focus:outline-none focus:border-[#0F766E] font-medium"
                     />
                   </div>
                   <div>
@@ -257,7 +257,7 @@ export default function CheckoutPage() {
                       required
                       value={formData.pincode}
                       onChange={(e) => setFormData({ ...formData, pincode: e.target.value })}
-                      className="w-full bg-white border border-[#EAE6DF] p-2.5 focus:outline-none focus:border-black font-medium"
+                      className="w-full bg-white border border-[#EAE6DF] p-2.5 focus:outline-none focus:border-[#0F766E] font-medium"
                     />
                   </div>
                 </div>
@@ -458,7 +458,7 @@ export default function CheckoutPage() {
                   <button
                     type="submit"
                     disabled={isSubmitting}
-                    className="w-full py-4 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#0F766E] transition-colors flex items-center justify-center gap-2 shadow-lg disabled:opacity-50 active:scale-[0.99] rounded-lg"
+                    className="w-full py-4 bg-[#0F766E] text-white text-xs font-semibold uppercase tracking-wider hover:bg-[#115E59] transition-colors flex items-center justify-center gap-2 shadow-lg disabled:opacity-50 active:scale-[0.99] rounded-lg"
                   >
                     <Lock className="w-4 h-4" />
                     <span>
@@ -533,7 +533,7 @@ export default function CheckoutPage() {
                     placeholder="e.g. mobile@okhdfcbank"
                     value={mockUpiId}
                     onChange={(e) => setMockUpiId(e.target.value)}
-                    className="w-full text-xs p-2.5 border border-[#EAE6DF] bg-[#FAF8F5] focus:bg-white focus:outline-none focus:border-black font-mono"
+                    className="w-full text-xs p-2.5 border border-[#EAE6DF] bg-[#FAF8F5] focus:bg-white focus:outline-none focus:border-[#0F766E] font-mono"
                   />
                 </div>
               </div>

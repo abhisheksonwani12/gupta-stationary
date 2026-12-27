@@ -177,7 +177,7 @@ function OrderSuccessContent() {
             </button>
             <Link
               href={order ? `/track-order?id=${order.id}` : "/track-order"}
-              className="flex-1 py-3.5 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#0F766E] transition-colors flex items-center justify-center gap-2 text-center rounded-lg"
+              className="flex-1 py-3.5 bg-[#0F766E] text-white text-xs font-semibold uppercase tracking-wider hover:bg-[#115E59] transition-colors flex items-center justify-center gap-2 text-center rounded-lg"
             >
               <Package className="w-4 h-4" />
               <span>Track Live Delivery Status</span>

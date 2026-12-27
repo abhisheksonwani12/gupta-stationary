@@ -173,7 +173,7 @@ function ShopContent() {
             <select
               value={sortBy}
               onChange={(e) => setSortBy(e.target.value)}
-              className="bg-[#FBFBFA] border border-[#EAE6DF] px-3 py-1.5 text-xs font-medium text-[#18181B] rounded focus:outline-none focus:border-[#18181B] cursor-pointer"
+              className="bg-[#FBFBFA] border border-[#EAE6DF] px-3 py-1.5 text-xs font-medium text-[#18181B] rounded focus:outline-none focus:border-[#0F766E] cursor-pointer"
             >
               <option value="bestselling">Best Selling</option>
               <option value="price-low">Price: Low to High</option>
@@ -213,7 +213,7 @@ function ShopContent() {
                   onClick={() => setSelectedCategory("all")}
                   className={`w-full text-left py-1.5 px-2.5 text-xs flex justify-between rounded transition-colors ${
                     selectedCategory === "all"
-                      ? "bg-[#18181B] text-white font-medium"
+                      ? "bg-[#0F766E] text-white font-medium"
                       : "text-[#57534E] hover:bg-[#FBFBFA]"
                   }`}
                 >
@@ -226,7 +226,7 @@ function ShopContent() {
                     onClick={() => setSelectedCategory(cat.slug)}
                     className={`w-full text-left py-1.5 px-2.5 text-xs flex justify-between rounded transition-colors ${
                       selectedCategory === cat.slug
-                        ? "bg-[#18181B] text-white font-medium"
+                        ? "bg-[#0F766E] text-white font-medium"
                         : "text-[#57534E] hover:bg-[#FBFBFA]"
                     }`}
                   >
@@ -300,7 +300,7 @@ function ShopContent() {
                 </p>
                 <button
                   onClick={resetFilters}
-                  className="px-5 py-2.5 bg-[#18181B] hover:bg-[#0F766E] text-white text-xs font-semibold uppercase tracking-wider transition-colors rounded-lg"
+                  className="px-5 py-2.5 bg-[#0F766E] hover:bg-[#115E59] text-white text-xs font-semibold uppercase tracking-wider transition-colors rounded-lg"
                 >
                   Reset Filters
                 </button>

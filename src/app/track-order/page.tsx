@@ -168,13 +168,13 @@ function TrackOrderContent() {
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder="Enter Order ID (e.g., ORD-2026-0812) or Phone Number"
-              className="w-full pl-9 pr-3 py-2.5 text-xs bg-[#FAF8F5] border border-transparent focus:border-black focus:bg-white focus:outline-none transition-colors font-medium"
+              className="w-full pl-9 pr-3 py-2.5 text-xs bg-[#FAF8F5] border border-transparent focus:border-[#0F766E] focus:bg-white focus:outline-none transition-colors font-medium"
             />
           </div>
           <button
             type="submit"
             disabled={isSearching}
-            className="px-6 py-2.5 bg-[#141416] hover:bg-[#0F766E] text-white text-xs font-bold uppercase tracking-wider transition-colors shrink-0 disabled:opacity-50 rounded-lg"
+            className="px-6 py-2.5 bg-[#0F766E] hover:bg-[#115E59] text-white text-xs font-bold uppercase tracking-wider transition-colors shrink-0 disabled:opacity-50 rounded-lg"
           >
             {isSearching ? "Searching..." : "Track Shipment"}
           </button>
@@ -247,7 +247,7 @@ function TrackOrderContent() {
                             isCompleted
                               ? "bg-[#0F766E] text-white shadow"
                               : isCurrent
-                              ? "bg-[#141416] text-white ring-4 ring-[#0F766E]/30"
+                              ? "bg-[#0F766E] text-white ring-4 ring-[#0F766E]/30"
                               : "bg-gray-100 text-gray-400 border border-gray-300"
                           }`}
                         >

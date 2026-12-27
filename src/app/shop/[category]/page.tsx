@@ -115,7 +115,7 @@ export default function CategoryPage({ params }: CategoryPageProps) {
                   onClick={() => setSelectedSub("all")}
                   className={`px-3 py-1 text-xs rounded-lg border transition-colors ${
                     selectedSub === "all"
-                      ? "bg-[#18181B] text-white border-[#18181B]"
+                      ? "bg-[#0F766E] text-white border-[#18181B]"
                       : "bg-[#F7F5F0] text-[#706E6B] border-[#EAE6DF] hover:border-gray-400"
                   }`}
                 >
@@ -131,7 +131,7 @@ export default function CategoryPage({ params }: CategoryPageProps) {
                       onClick={() => setSelectedSub(sub)}
                       className={`px-3 py-1 text-xs rounded-lg border transition-colors ${
                         selectedSub.toLowerCase() === sub.toLowerCase()
-                          ? "bg-[#18181B] text-white border-[#18181B]"
+                          ? "bg-[#0F766E] text-white border-[#18181B]"
                           : "bg-[#F7F5F0] text-[#706E6B] border-[#EAE6DF] hover:border-gray-400"
                       }`}
                     >
@@ -168,7 +168,7 @@ export default function CategoryPage({ params }: CategoryPageProps) {
                 aria-label="Sort products by"
                 value={sortBy}
                 onChange={(e) => setSortBy(e.target.value)}
-                className="appearance-none bg-[#F7F5F0] border border-[#EAE6DF] text-xs text-[#18181B] pl-2.5 pr-7 py-1 rounded-sm focus:outline-none focus:border-[#18181B] cursor-pointer"
+                className="appearance-none bg-[#F7F5F0] border border-[#EAE6DF] text-xs text-[#18181B] pl-2.5 pr-7 py-1 rounded-sm focus:outline-none focus:border-[#0F766E] cursor-pointer"
               >
                 <option value="featured">Featured</option>
                 <option value="price-asc">Price: Low to High</option>

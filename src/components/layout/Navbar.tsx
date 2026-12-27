@@ -183,7 +183,7 @@ export default function Navbar() {
               {/* Search Button */}
               <button
                 onClick={() => setIsSearchOpen(true)}
-                className="p-2 text-gray-700 hover:text-teal-700 hover:bg-[#FAF8F5] rounded-md transition-colors"
+                className="p-2 text-gray-700 hover:text-[#0F766E] hover:bg-[#FAF8F5] rounded-lg transition-colors"
                 aria-label="Search"
               >
                 <Search className="w-5 h-5" />
@@ -204,7 +204,7 @@ export default function Navbar() {
                 ) : (
                   <Link
                     href="/login"
-                    className="p-2 text-gray-700 hover:text-teal-700 hover:bg-[#FAF8F5] rounded-md transition-colors flex items-center gap-1.5 text-xs font-semibold"
+                    className="p-2 text-gray-700 hover:text-[#0F766E] hover:bg-[#FAF8F5] rounded-lg transition-colors flex items-center gap-1.5 text-xs font-semibold"
                     aria-label="User Login"
                   >
                     <User className="w-5 h-5" />
@@ -270,7 +270,7 @@ export default function Navbar() {
               {/* Wishlist */}
               <Link
                 href="/account?tab=wishlist"
-                className="relative p-2 text-gray-700 hover:text-teal-700 hover:bg-[#FAF8F5] rounded-md transition-colors"
+                className="relative p-2 text-gray-700 hover:text-[#0F766E] hover:bg-[#FAF8F5] rounded-lg transition-colors"
                 aria-label="Wishlist"
               >
                 <Heart className="w-5 h-5" />
@@ -284,7 +284,7 @@ export default function Navbar() {
               {/* Cart Drawer Trigger */}
               <button
                 onClick={() => setIsCartOpen(true)}
-                className="relative py-1.5 px-3 bg-[#18181B] hover:bg-[#0F766E] text-white rounded-lg transition-colors flex items-center gap-2"
+                className="relative py-1.5 px-3 bg-[#0F766E] hover:bg-[#115E59] text-white rounded-lg transition-colors flex items-center gap-2"
                 aria-label="Shopping Bag"
               >
                 <ShoppingBag className="w-3.5 h-3.5" />

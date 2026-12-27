@@ -11,7 +11,7 @@ export default function CuratedLookbook() {
           {/* Corporate & Office */}
           <Link
             href="/shop/office-stationery"
-            className="group bg-[#F0FDFA] border border-teal-100 rounded-xl p-7 sm:p-8 flex flex-col justify-between gap-6 hover:border-teal-300 transition-colors"
+            className="group bg-[#FAF8F5] border border-[#EAE6DF] rounded-xl p-7 sm:p-8 flex flex-col justify-between gap-6 hover:border-[#0F766E]/50 transition-colors"
           >
             <div className="space-y-2.5">
               <span className="text-[11px] uppercase font-semibold tracking-wider text-teal-800">
@@ -28,7 +28,7 @@ export default function CuratedLookbook() {
                 <ArrowRight className="w-3.5 h-3.5" />
               </span>
             </div>
-            <div className="h-52 rounded-lg overflow-hidden border border-teal-100 bg-white">
+            <div className="h-52 rounded-lg overflow-hidden border border-[#EAE6DF] bg-white">
               <img
                 src="/images/products/office-supplies.jpg"
                 alt="Corporate Office Supplies"
@@ -41,10 +41,10 @@ export default function CuratedLookbook() {
           {/* Academic & Student */}
           <Link
             href="/shop/notebooks-notepads"
-            className="group bg-[#FFFBEB] border border-amber-100 rounded-xl p-7 sm:p-8 flex flex-col justify-between gap-6 hover:border-amber-300 transition-colors"
+            className="group bg-[#FAF8F5] border border-[#EAE6DF] rounded-xl p-7 sm:p-8 flex flex-col justify-between gap-6 hover:border-[#0F766E]/50 transition-colors"
           >
             <div className="space-y-2.5">
-              <span className="text-[11px] uppercase font-semibold tracking-wider text-amber-800">
+              <span className="text-[11px] uppercase font-semibold tracking-wider text-[#0F766E]">
                 Schools &amp; Students
               </span>
               <h3 className="font-serif text-xl sm:text-2xl font-bold text-[#141416]">
@@ -53,12 +53,12 @@ export default function CuratedLookbook() {
               <p className="text-sm text-[#57534E] leading-relaxed">
                 Longbooks, spiral notebooks, smooth gel pens, and registers at bulk rates.
               </p>
-              <span className="inline-flex items-center gap-1.5 pt-1 text-xs font-semibold text-amber-800 group-hover:underline">
+              <span className="inline-flex items-center gap-1.5 pt-1 text-xs font-semibold text-[#0F766E] group-hover:underline">
                 <span>Explore Student Supplies</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </span>
             </div>
-            <div className="h-52 rounded-lg overflow-hidden border border-amber-100 bg-white">
+            <div className="h-52 rounded-lg overflow-hidden border border-[#EAE6DF] bg-white">
               <img
                 src="/images/products/classmate-longbook.jpg"
                 alt="Student Notebooks"

@@ -168,7 +168,7 @@ export default function HeroSlider() {
           type="button"
           onClick={prevSlide}
           aria-label="Previous slide"
-          className="p-1 text-[#57534E] hover:text-[#18181B] transition-colors rounded"
+          className="p-1 text-[#57534E] hover:text-[#0F766E] transition-colors rounded-lg"
         >
           <ChevronLeft className="w-3.5 h-3.5" />
         </button>
@@ -183,7 +183,7 @@ export default function HeroSlider() {
               onClick={() => setCurrentSlide(idx)}
               aria-label={`Slide ${idx + 1}`}
               className={`h-1.5 rounded-full transition-all duration-300 cursor-pointer ${
-                idx === currentSlide ? "w-5 bg-[#18181B]" : "w-1.5 bg-[#D4D2CD] hover:bg-[#9A9890]"
+                idx === currentSlide ? "w-5 bg-[#0F766E]" : "w-1.5 bg-[#D4D2CD] hover:bg-[#9A9890]"
               }`}
             />
           ))}
@@ -192,7 +192,7 @@ export default function HeroSlider() {
           type="button"
           onClick={nextSlide}
           aria-label="Next slide"
-          className="p-1 text-[#57534E] hover:text-[#18181B] transition-colors rounded"
+          className="p-1 text-[#57534E] hover:text-[#0F766E] transition-colors rounded-lg"
         >
           <ChevronRight className="w-3.5 h-3.5" />
         </button>
@@ -201,7 +201,7 @@ export default function HeroSlider() {
           type="button"
           onClick={() => setIsPaused((p) => !p)}
           aria-label={isPaused ? "Play slideshow" : "Pause slideshow"}
-          className="p-1 text-[#57534E] hover:text-[#18181B] transition-colors rounded"
+          className="p-1 text-[#57534E] hover:text-[#0F766E] transition-colors rounded-lg"
         >
           {isPaused ? <Play className="w-3 h-3" /> : <Pause className="w-3 h-3" />}
         </button>
