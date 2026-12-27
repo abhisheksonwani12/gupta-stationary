@@ -15,6 +15,7 @@ interface CatalogueSeed {
   image?: string;
   isNew?: boolean;
   isEcoFriendly?: boolean;
+  colors?: { name: string; hex: string }[];
 }
 
 const DEFAULT_IMAGE_BY_CATEGORY: Record<CatalogueSeed["category"], string> = {
@@ -126,9 +127,20 @@ const CATALOGUE_SEEDS: CatalogueSeed[] = [
   { name: "PU Leather Cover Notebook (A5)", brand: "Instant Stationary", subCategory: "Notebook", category: "notebooks-notepads", price: 249, image: "/images/products/executive-diary-planner-365-pages.jpg" },
   { name: "2027 Planner Diary", brand: "Instant Stationary", subCategory: "Diary / Planner", category: "notebooks-notepads", price: 320, isNew: true, image: "/images/products/executive-diary-planner-365-pages.jpg" },
   { name: "Daily Planner / Schedule Diary", brand: "Instant Stationary", subCategory: "Diary / Planner", category: "notebooks-notepads", price: 260, image: "/images/products/executive-diary-planner-365-pages.jpg" },
-  { name: "2027 Executive Diary – Blue", brand: "Executive", subCategory: "Diaries & Planners", category: "notebooks-notepads", price: 349, isNew: true, image: "/images/products/executive-diary-planner-365-pages.jpg" },
-  { name: "2027 Executive Diary – Black", brand: "Executive", subCategory: "Diaries & Planners", category: "notebooks-notepads", price: 349, isNew: true, image: "/images/products/executive-diary-planner-365-pages.jpg" },
-  { name: "2027 Executive Diary – Grey", brand: "Executive", subCategory: "Diaries & Planners", category: "notebooks-notepads", price: 349, isNew: true, image: "/images/products/executive-diary-planner-365-pages.jpg" },
+  {
+    name: "2027 Executive Diary",
+    brand: "Executive",
+    subCategory: "Diaries & Planners",
+    category: "notebooks-notepads",
+    price: 349,
+    isNew: true,
+    image: "/images/products/executive-diary-planner-365-pages.jpg",
+    colors: [
+      { name: "Blue", hex: "#1D4ED8" },
+      { name: "Black", hex: "#18181B" },
+      { name: "Grey", hex: "#6B7280" },
+    ],
+  },
   { name: "ACE A5 Premium Notebook Series", brand: "ACE", subCategory: "Notebooks & Diaries", category: "notebooks-notepads", price: 229, isNew: true },
   { name: "Luxor Converge Premium Notebook Series", brand: "Luxor", subCategory: "Notebook", category: "notebooks-notepads", price: 240 },
   { name: "Luxor Premium Notebook – 4 Subject", brand: "Luxor", subCategory: "Multi-subject Notebook", category: "notebooks-notepads", price: 280 },
@@ -151,8 +163,17 @@ const CATALOGUE_SEEDS: CatalogueSeed[] = [
   { name: "Paper Rolls", brand: "Various", subCategory: "Paper / Craft Material", category: "copier-paper", price: 120 },
 
   // 6. Scissors, Cutting Tools & Art/Craft Accessories
-  { name: "Munix Green Scissors", brand: "Munix", subCategory: "Scissors", category: "office-stationery", price: 95 },
-  { name: "Munix Orange Scissors", brand: "Munix", subCategory: "Scissors", category: "office-stationery", price: 95 },
+  {
+    name: "Munix Scissors",
+    brand: "Munix",
+    subCategory: "Scissors",
+    category: "office-stationery",
+    price: 95,
+    colors: [
+      { name: "Green", hex: "#15803D" },
+      { name: "Orange", hex: "#EA580C" },
+    ],
+  },
   { name: "Munix Kids Scissors", brand: "Munix", subCategory: "Kids' Scissors", category: "office-stationery", price: 65 },
   { name: "Munix Small Scissors", brand: "Munix", subCategory: "Scissors", category: "office-stationery", price: 75 },
   { name: "Munix Large Scissors", brand: "Munix", subCategory: "Scissors", category: "office-stationery", price: 135 },
@@ -254,5 +275,6 @@ export const CATALOGUE_PRODUCTS: Product[] = CATALOGUE_SEEDS.map((item, idx) => 
       { minQty: 10, maxQty: 49, discountPercent: 12, pricePerUnit: Math.max(1, Math.round(item.price * 0.88)) },
       { minQty: 50, discountPercent: 22, pricePerUnit: Math.max(1, Math.round(item.price * 0.78)) },
     ],
+    ...(item.colors ? { colors: item.colors } : {}),
   };
 });

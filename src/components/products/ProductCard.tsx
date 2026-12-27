@@ -196,10 +196,25 @@ export default function ProductCard({ product }: ProductCardProps) {
           {/* Product Title */}
           <Link
             href={`/product/${product.slug}`}
-            className="block text-[13px] sm:text-sm font-medium text-[#18181B] group-hover:text-[#967448] transition-colors line-clamp-2 min-h-[2.5rem] leading-snug"
+            className="block text-[13px] sm:text-sm font-medium text-[#18181B] group-hover:text-teal-700 transition-colors line-clamp-2 min-h-[2.5rem] leading-snug"
           >
             {product.name}
           </Link>
+
+          {/* Subtle Color Swatches */}
+          {product.colors && product.colors.length > 1 && (
+            <div className="flex items-center gap-1.5 mt-2" aria-label={`Available in ${product.colors.length} colors`}>
+              {product.colors.map((c) => (
+                <span
+                  key={c.name}
+                  title={c.name}
+                  className="w-3.5 h-3.5 rounded-full border border-black/15 shadow-xs shrink-0"
+                  style={{ backgroundColor: c.hex }}
+                />
+              ))}
+              <span className="text-[10px] text-[#78716C] ml-0.5">{product.colors.length} colors</span>
+            </div>
+          )}
         </div>
 
         {/* Pricing Area */}

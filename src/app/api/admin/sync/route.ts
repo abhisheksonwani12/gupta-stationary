@@ -110,6 +110,7 @@ export async function GET() {
         highlights: p.highlights || init.highlights || [],
         specifications: p.specifications || init.specifications || {},
         bulkPricing: Array.isArray(p.bulk_pricing) && p.bulk_pricing.length > 0 ? p.bulk_pricing : init.bulkPricing || [],
+        colors: Array.isArray(p.colors) && p.colors.length > 0 ? p.colors : init.colors || [],
       };
     });
 
