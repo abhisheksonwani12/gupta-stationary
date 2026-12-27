@@ -76,13 +76,13 @@ export default function CategoryShowcase() {
                     alt={category.name}
                     loading="lazy"
                     onError={handleImageError}
-                    className="w-full h-full object-contain drop-shadow-[0_6px_12px_rgba(0,0,0,0.06)] transition-transform duration-500 ease-out group-hover:scale-105"
+                    className="w-full h-full object-contain"
                   />
                 </div>
 
                 <div className="mt-3 px-0.5 flex items-center justify-between gap-2">
                   <div className="min-w-0">
-                    <h3 className="text-xs sm:text-sm font-semibold text-[#18181B] group-hover:text-teal-700 transition-colors truncate">
+                    <h3 className="text-xs sm:text-[13px] font-semibold text-[#18181B] group-hover:text-teal-700 transition-colors leading-snug">
                       {category.name}
                     </h3>
                     <span className="text-[11px] text-[#8A8780]">

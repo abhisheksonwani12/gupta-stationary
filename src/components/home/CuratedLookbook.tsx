@@ -60,7 +60,7 @@ export default function CuratedLookbook() {
                 src="/images/products/office-supplies.jpg"
                 alt="Corporate Office Supplies"
                 loading="lazy"
-                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                className="w-full h-full object-cover"
               />
             </div>
           </div>
@@ -107,7 +107,7 @@ export default function CuratedLookbook() {
                 src="/images/products/classmate-longbook.jpg"
                 alt="Student Notebooks"
                 loading="lazy"
-                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                className="w-full h-full object-cover"
               />
             </div>
           </div>

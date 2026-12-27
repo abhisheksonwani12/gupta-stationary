@@ -521,13 +521,13 @@ export default function ProductDetailPage({ params }: ProductPageProps) {
                 </h3>
                 <div className="space-y-3 text-xs text-gray-700 leading-relaxed">
                   <div className="p-3 bg-red-50 border-l-4 border-red-500 text-red-900">
-                    <strong>❌ Don&apos;t waste money on overpriced imported stationery:</strong> Instant Stationary offers equivalent Swiss-tip and Japanese-ink quality at 1/3rd the cost of retail brands.
+                    <strong>Skip overpriced imports:</strong> Instant Stationary offers equivalent Swiss-tip and Japanese-ink quality at a fraction of retail brand prices.
                   </div>
                   <div className="p-3 bg-emerald-50 border-l-4 border-emerald-500 text-emerald-900">
-                    <strong>✅ Direct Manufacturer Pricing:</strong> By supplying directly from our Raipur warehouse, you get honest pricing with no distributor markups.
+                    <strong>Direct Manufacturer Pricing:</strong> By supplying directly from our Raipur warehouse, you get honest pricing with no distributor markups.
                   </div>
-                  <div className="p-3 bg-blue-50 border-l-4 border-blue-500 text-blue-900">
-                    <strong>✅ Eco-Friendly & Refillable:</strong> Designed for longevity. Buy once, refill easily, and cut plastic waste.
+                  <div className="p-3 bg-sky-50 border-l-4 border-sky-500 text-sky-900">
+                    <strong>Eco-Friendly &amp; Refillable:</strong> Designed for longevity. Buy once, refill easily, and cut plastic waste.
                   </div>
                 </div>
               </div>

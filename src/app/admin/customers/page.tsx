@@ -224,7 +224,7 @@ export default function AdminCustomersPage() {
                       <span
                         className={`px-2 py-0.5 text-[10px] font-bold uppercase rounded ${
                           cust.role === "wholesale"
-                            ? "bg-purple-100 text-purple-800 border border-purple-200"
+                            ? "bg-teal-100 text-teal-800 border border-teal-200"
                             : "bg-blue-50 text-blue-800 border border-blue-200"
                         }`}
                       >

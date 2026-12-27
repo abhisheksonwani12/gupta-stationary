@@ -181,7 +181,7 @@ export default function Navbar() {
               {/* Search Button */}
               <button
                 onClick={() => setIsSearchOpen(true)}
-                className="p-2 text-gray-700 hover:text-[#B38E5D] hover:bg-[#FAF8F5] rounded-full transition-colors"
+                className="p-2 text-gray-700 hover:text-teal-700 hover:bg-[#FAF8F5] rounded-md transition-colors"
                 aria-label="Search"
               >
                 <Search className="w-5 h-5" />
@@ -202,7 +202,7 @@ export default function Navbar() {
                 ) : (
                   <Link
                     href="/login"
-                    className="p-2 text-gray-700 hover:text-[#B38E5D] hover:bg-[#FAF8F5] rounded-full transition-colors flex items-center gap-1.5 text-xs font-semibold"
+                    className="p-2 text-gray-700 hover:text-teal-700 hover:bg-[#FAF8F5] rounded-md transition-colors flex items-center gap-1.5 text-xs font-semibold"
                     aria-label="User Login"
                   >
                     <User className="w-5 h-5" />
@@ -268,7 +268,7 @@ export default function Navbar() {
               {/* Wishlist */}
               <Link
                 href="/account?tab=wishlist"
-                className="relative p-2 text-gray-700 hover:text-[#B38E5D] hover:bg-[#FAF8F5] rounded-full transition-colors"
+                className="relative p-2 text-gray-700 hover:text-teal-700 hover:bg-[#FAF8F5] rounded-md transition-colors"
                 aria-label="Wishlist"
               >
                 <Heart className="w-5 h-5" />

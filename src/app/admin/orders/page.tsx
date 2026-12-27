@@ -73,7 +73,7 @@ export default function AdminOrdersPage() {
             { id: "all", label: "All Orders", count: statusCounts.all },
             { id: "processing", label: "Processing (To Pack)", count: statusCounts.processing, color: "text-amber-800" },
             { id: "dispatched", label: "Dispatched", count: statusCounts.dispatched, color: "text-blue-800" },
-            { id: "in_transit", label: "In Transit / Out for Delivery", count: statusCounts.in_transit, color: "text-purple-800" },
+            { id: "in_transit", label: "In Transit / Out for Delivery", count: statusCounts.in_transit, color: "text-teal-800" },
             { id: "delivered", label: "Delivered", count: statusCounts.delivered, color: "text-emerald-800" },
             { id: "cancelled", label: "Cancelled", count: statusCounts.cancelled, color: "text-red-800" },
           ].map((tab) => (
@@ -88,7 +88,7 @@ export default function AdminOrdersPage() {
             >
               <span>{tab.label}</span>
               <span
-                className={`text-[10px] px-1.5 py-0.2 rounded-full ${
+                className={`text-[10px] px-1.5 py-0.5 rounded ${
                   statusFilter === tab.id ? "bg-white/20 text-white" : "bg-gray-100 text-gray-600"
                 }`}
               >

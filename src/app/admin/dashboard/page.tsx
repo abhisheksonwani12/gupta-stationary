@@ -131,14 +131,14 @@ export default function AdminDashboardPage() {
           <div className="bg-white border border-[#E8E3DA] p-5 shadow-soft space-y-2">
             <div className="flex items-center justify-between text-xs text-gray-500 uppercase tracking-wider">
               <span>B2B Wholesale Pipeline</span>
-              <div className="w-7 h-7 rounded bg-purple-50 text-purple-700 flex items-center justify-center">
+              <div className="w-7 h-7 rounded bg-teal-50 text-teal-700 flex items-center justify-center">
                 <Building2 className="w-4 h-4" />
               </div>
             </div>
             <div className="text-2xl sm:text-3xl font-serif font-bold text-gray-900">
               {formatPrice(totalQuotesValue)}
             </div>
-            <div className="flex items-center gap-1 text-[11px] text-purple-700 font-semibold">
+            <div className="flex items-center gap-1 text-[11px] text-teal-700 font-semibold">
               <span>{quotes.length} active institutional leads</span>
             </div>
           </div>

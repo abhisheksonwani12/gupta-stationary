@@ -30,7 +30,7 @@ export default function BulkSavingsBanner() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           {/* Left Callout */}
           <div className="lg:col-span-7 space-y-6">
-            <span className="text-[11px] uppercase tracking-[0.2em] font-semibold text-amber-800 bg-white/90 px-3 py-1 rounded-full inline-block border border-amber-200 shadow-xs">
+            <span className="text-[11px] uppercase tracking-[0.16em] font-semibold text-amber-800 bg-white/90 px-3 py-1 rounded-md inline-block border border-amber-200 shadow-xs">
               Institutional & Corporate Wholesale
             </span>
 
@@ -95,7 +95,7 @@ export default function BulkSavingsBanner() {
                       key={b.id}
                       type="button"
                       onClick={() => setSelectedItem(b.id)}
-                      className={`px-2.5 py-1 rounded-full text-[11px] font-medium transition-colors ${
+                      className={`px-2.5 py-1 rounded-md text-[11px] font-medium transition-colors ${
                         selectedItem === b.id
                           ? "bg-amber-600 text-white shadow-xs"
                           : "bg-amber-50 text-amber-900 hover:bg-amber-100 border border-amber-200"

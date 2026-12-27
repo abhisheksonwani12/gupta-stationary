@@ -137,10 +137,10 @@ function ShopContent() {
                 <button
                   key={pill.slug}
                   onClick={() => setSelectedCategory(pill.slug)}
-                  className={`px-3.5 py-1.5 text-xs font-medium rounded-full transition-all whitespace-nowrap ${
+                  className={`px-3.5 py-1.5 text-xs font-medium rounded-md transition-colors whitespace-nowrap ${
                     isActive
-                      ? "bg-[#18181B] text-white shadow-xs"
-                      : "bg-white text-[#57534E] hover:text-black border border-[#EAE6DF]"
+                      ? "bg-teal-700 text-white shadow-xs"
+                      : "bg-white text-[#57534E] hover:text-teal-800 border border-[#EAE6DF]"
                   }`}
                 >
                   {pill.label}

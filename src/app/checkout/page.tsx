@@ -472,7 +472,7 @@ export default function CheckoutPage() {
                 </div>
 
                 <div className="text-[10px] text-gray-500 text-center space-y-1">
-                  <div>🔒 Instant 256-bit Encrypted Checkout</div>
+                  <div>256-bit Encrypted Checkout</div>
                   <div>Live Order Tracking & GST Tax Invoice Generated</div>
                 </div>
               </div>

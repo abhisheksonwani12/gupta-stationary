@@ -113,7 +113,7 @@ export default function CategoryPage({ params }: CategoryPageProps) {
               <div className="flex flex-wrap gap-1.5 items-center">
                 <button
                   onClick={() => setSelectedSub("all")}
-                  className={`px-3 py-1 text-xs rounded-full border transition-colors ${
+                  className={`px-3 py-1 text-xs rounded-md border transition-colors ${
                     selectedSub === "all"
                       ? "bg-[#18181B] text-white border-[#18181B]"
                       : "bg-[#F7F5F0] text-[#706E6B] border-[#EAE6DF] hover:border-gray-400"
@@ -129,7 +129,7 @@ export default function CategoryPage({ params }: CategoryPageProps) {
                     <button
                       key={sub}
                       onClick={() => setSelectedSub(sub)}
-                      className={`px-3 py-1 text-xs rounded-full border transition-colors ${
+                      className={`px-3 py-1 text-xs rounded-md border transition-colors ${
                         selectedSub.toLowerCase() === sub.toLowerCase()
                           ? "bg-[#18181B] text-white border-[#18181B]"
                           : "bg-[#F7F5F0] text-[#706E6B] border-[#EAE6DF] hover:border-gray-400"

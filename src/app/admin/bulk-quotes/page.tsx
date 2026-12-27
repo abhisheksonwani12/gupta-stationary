@@ -159,7 +159,7 @@ export default function AdminBulkQuotesPage() {
                           q.status === "received"
                             ? "bg-blue-50 text-blue-800 border-blue-300"
                             : q.status === "quoted"
-                            ? "bg-purple-50 text-purple-800 border-purple-300"
+                            ? "bg-teal-50 text-teal-800 border-teal-300"
                             : q.status === "fulfilled"
                             ? "bg-emerald-50 text-emerald-800 border-emerald-300"
                             : "bg-gray-50 text-gray-700 border-gray-300"

@@ -41,7 +41,7 @@ export default function BestsellersCarousel() {
           <div className="flex items-center gap-2 overflow-x-auto pb-1">
             <button
               onClick={() => setActiveTab("bestsellers")}
-              className={`px-4 py-1.5 text-xs font-semibold rounded-full transition-all whitespace-nowrap ${
+              className={`px-4 py-1.5 text-xs font-semibold rounded-md transition-colors whitespace-nowrap ${
                 activeTab === "bestsellers"
                   ? "bg-teal-700 text-white shadow-sm"
                   : "bg-white text-[#57534E] hover:text-teal-800 border border-[#EAE6DF] hover:border-teal-200"
@@ -51,7 +51,7 @@ export default function BestsellersCarousel() {
             </button>
             <button
               onClick={() => setActiveTab("eco")}
-              className={`px-4 py-1.5 text-xs font-semibold rounded-full transition-all whitespace-nowrap ${
+              className={`px-4 py-1.5 text-xs font-semibold rounded-md transition-colors whitespace-nowrap ${
                 activeTab === "eco"
                   ? "bg-emerald-600 text-white shadow-sm"
                   : "bg-white text-[#57534E] hover:text-emerald-700 border border-[#EAE6DF] hover:border-emerald-200"
@@ -61,7 +61,7 @@ export default function BestsellersCarousel() {
             </button>
             <button
               onClick={() => setActiveTab("all")}
-              className={`px-4 py-1.5 text-xs font-semibold rounded-full transition-all whitespace-nowrap ${
+              className={`px-4 py-1.5 text-xs font-semibold rounded-md transition-colors whitespace-nowrap ${
                 activeTab === "all"
                   ? "bg-amber-600 text-white shadow-sm"
                   : "bg-white text-[#57534E] hover:text-amber-700 border border-[#EAE6DF] hover:border-amber-200"
