@@ -29,7 +29,7 @@ export default function AuthCard({
   const [method, setMethod] = useState<"phone" | "email">(initialMethod);
 
   return (
-    <div className="bg-white border border-[#EAE6DF] rounded-md p-6 sm:p-8 shadow-xs space-y-6 max-w-md w-full">
+    <div className="bg-white/75 backdrop-blur-xl border border-white/80 rounded-xl p-6 sm:p-8 shadow-luxury space-y-6 max-w-md w-full">
       {/* Heading */}
       <div className="text-center space-y-1">
         <h2 className="text-xl sm:text-2xl font-serif text-[#18181B] tracking-tight">

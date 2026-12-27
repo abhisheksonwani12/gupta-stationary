@@ -59,8 +59,10 @@ export default function Navbar() {
       <AnnouncementBar />
 
       <header
-        className={`sticky top-0 z-40 bg-white/95 backdrop-blur-md transition-all duration-300 border-b ${
-          isScrolled ? "border-[#E8E3DA] shadow-soft py-2" : "border-[#E8E3DA] py-3"
+        className={`sticky top-0 z-40 transition-all duration-300 border-b ${
+          isScrolled
+            ? "bg-white/75 backdrop-blur-xl border-[#E8E3DA]/80 shadow-soft py-2"
+            : "bg-white/85 backdrop-blur-md border-[#E8E3DA] py-3"
         }`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

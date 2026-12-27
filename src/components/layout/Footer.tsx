@@ -99,7 +99,7 @@ export default function Footer() {
               </p>
             </div>
             <p className="text-xs text-[#57534E] leading-relaxed max-w-sm">
-              Raipur&apos;s premier supplier of premium writing instruments, eco-friendly journals, office supplies, and school stationery. Lowest prices guaranteed for retail and bulk orders.
+              Stationery, writing instruments, journals, and office supplies for retail and bulk buyers across Raipur and pan-India.
             </p>
 
             <div className="space-y-2.5 pt-2 text-xs text-[#44403C]">

@@ -50,7 +50,7 @@ export default function ReviewsSection() {
         <div
           onMouseEnter={() => setIsHovered(true)}
           onMouseLeave={() => setIsHovered(false)}
-          className="bg-[#FAF8F5] border border-[#EAE6DF] rounded-xl p-8 sm:p-12 relative max-w-4xl mx-auto mb-16 shadow-soft"
+          className="bg-white/70 backdrop-blur-xl border border-[#EAE6DF]/80 rounded-2xl p-8 sm:p-12 relative max-w-4xl mx-auto mb-16 shadow-luxury"
         >
           <Quote className="absolute top-6 right-6 w-12 h-12 text-[#E8E3DA]" />
 

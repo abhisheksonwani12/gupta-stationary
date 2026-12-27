@@ -4,9 +4,15 @@ import { createClient } from "@supabase/supabase-js";
 const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL || "";
 const serviceRoleKey = process.env.SUPABASE_SERVICE_ROLE_KEY || "";
 
-const supabaseAdmin = createClient(supabaseUrl, serviceRoleKey);
-
 export async function POST(request: Request) {
+  if (!supabaseUrl || !serviceRoleKey) {
+    return NextResponse.json(
+      { success: false, message: "Authentication service is not configured." },
+      { status: 500 }
+    );
+  }
+  const supabaseAdmin = createClient(supabaseUrl, serviceRoleKey);
+
   try {
     const body = await request.json();
     const { email, password, data } = body;
@@ -18,12 +24,15 @@ export async function POST(request: Request) {
       );
     }
 
+    const safeRole = data?.role === "wholesale_partner" ? "wholesale_partner" : "customer";
+    const safeMeta = data ? { ...data, role: safeRole } : { role: safeRole };
+
     // 1. Create confirmed user directly via Admin API to prevent email rate limit errors
     const { data: created, error } = await supabaseAdmin.auth.admin.createUser({
       email: email.trim(),
       password,
       email_confirm: true,
-      user_metadata: data || {},
+      user_metadata: safeMeta,
     });
 
     if (error) {
@@ -43,11 +52,11 @@ export async function POST(request: Request) {
           phone: data.phone || "",
           company_name: data.company_name || null,
           gst_number: data.gst_number || null,
-          role: data.role || "customer",
-          is_wholesale_verified: data.role === "wholesale_partner",
-          loyalty_points: data.role === "wholesale_partner" ? 150 : 100,
+          role: safeRole,
+          is_wholesale_verified: safeRole === "wholesale_partner",
+          loyalty_points: safeRole === "wholesale_partner" ? 150 : 100,
         });
-      } catch (profileErr) {
+      } catch {
         // Trigger might have already handled it
       }
     }

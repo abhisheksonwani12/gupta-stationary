@@ -2,13 +2,19 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
-import { ArrowRight, MessageSquare, Calculator } from "lucide-react";
+import { ArrowRight, MessageSquare, Calculator, FileText, Truck, CheckCircle2 } from "lucide-react";
 import ScrollReveal from "@/components/ui/ScrollReveal";
 
 const BULK_ITEMS = [
   { id: "pens", label: "Executive Pens", basePrice: 25 },
   { id: "notebooks", label: "Longbooks", basePrice: 80 },
   { id: "paper", label: "A4 Reams", basePrice: 290 },
+] as const;
+
+const TIERS = [
+  { label: "10–49", off: "18%", qty: 25, match: (q: number) => q < 100 },
+  { label: "100–499", off: "44%", qty: 150, match: (q: number) => q >= 100 && q < 500 },
+  { label: "500+", off: "58%", qty: 500, match: (q: number) => q >= 500 },
 ] as const;
 
 export default function BulkSavingsBanner() {
@@ -24,201 +30,147 @@ export default function BulkSavingsBanner() {
   );
 
   return (
-    <section className="py-16 sm:py-20 bg-[#FFF7ED] text-[#18181B] border-y border-amber-200/80 relative overflow-hidden">
-
+    <section className="py-16 sm:py-24 bg-gradient-to-br from-[#F0FDFA] via-[#FFFBEB] to-[#FFF7ED] text-[#18181B] border-y border-[#E8E3DA] relative overflow-hidden">
       <ScrollReveal className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-          {/* Left Callout */}
-          <div className="lg:col-span-7 space-y-6">
-            <span className="text-[11px] uppercase tracking-[0.16em] font-semibold text-amber-800 bg-white/90 px-3 py-1 rounded-md inline-block border border-amber-200 shadow-xs">
-              Institutional & Corporate Wholesale
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          {/* Left: Concise Value Proposition & Compact Process */}
+          <div className="lg:col-span-5 space-y-6">
+            <span className="text-[11px] uppercase tracking-[0.16em] font-semibold text-teal-800 bg-white/75 backdrop-blur-md px-3 py-1 rounded-md inline-block border border-teal-200/80 shadow-xs">
+              Institutional Wholesale
             </span>
 
-            <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-[#141416] leading-[1.12]">
-              Wholesale & Bulk Orders — <br className="hidden sm:block" />
-              <span className="text-amber-700">Up to 60% Off</span>
+            <h2 className="font-serif text-3xl sm:text-4xl lg:text-[42px] font-bold tracking-tight text-[#141416] leading-[1.1]">
+              Wholesale &amp; Bulk Orders —{" "}
+              <span className="text-teal-700">Up to 60% Off</span>
             </h2>
 
-            <p className="text-xs sm:text-sm text-[#57534E] leading-relaxed max-w-xl">
-              Serving schools, coaching centers, corporate offices, and local retailers across Raipur since 1990. Whether you need 50 pens or 50,000 notebooks, Instant Stationary offers guaranteed stock, custom quotes in 2 hours, and same-day delivery.
+            <p className="text-sm text-[#57534E] leading-relaxed">
+              Volume pricing with GST invoices and credit terms for schools, offices, and retailers.
             </p>
 
-            <div className="grid grid-cols-2 sm:grid-cols-3 gap-3.5 pt-2">
-              <button
-                type="button"
-                onClick={() => setQuantity(25)}
-                className={`text-left border rounded-xl p-3.5 transition-all ${
-                  quantity < 100
-                    ? "bg-amber-600 text-white border-amber-700 shadow-md"
-                    : "bg-white/90 border-amber-200/80 hover:border-amber-400 text-[#18181B]"
-                }`}
-              >
-                <div className={`text-base sm:text-lg font-bold tabular-nums ${quantity < 100 ? "text-white" : "text-amber-700"}`}>10 - 49 Units</div>
-                <div className={`text-xs mt-0.5 ${quantity < 100 ? "text-amber-100" : "text-[#57534E]"}`}>15% - 20% OFF</div>
-              </button>
-              <button
-                type="button"
-                onClick={() => setQuantity(150)}
-                className={`text-left border rounded-xl p-3.5 transition-all ${
-                  quantity >= 100 && quantity < 500
-                    ? "bg-amber-600 text-white border-amber-700 shadow-md"
-                    : "bg-white/90 border-amber-200/80 hover:border-amber-400 text-[#18181B]"
-                }`}
-              >
-                <div className={`text-base sm:text-lg font-bold tabular-nums ${quantity >= 100 && quantity < 500 ? "text-white" : "text-amber-700"}`}>100 - 499 Units</div>
-                <div className={`text-xs mt-0.5 ${quantity >= 100 && quantity < 500 ? "text-amber-100" : "text-[#57534E]"}`}>40% - 47% OFF</div>
-              </button>
-              <button
-                type="button"
-                onClick={() => setQuantity(500)}
-                className={`text-left border rounded-xl p-3.5 transition-all col-span-2 sm:col-span-1 ${
-                  quantity >= 500
-                    ? "bg-amber-600 text-white border-amber-700 shadow-md"
-                    : "bg-white/90 border-amber-200/80 hover:border-amber-400 text-[#18181B]"
-                }`}
-              >
-                <div className={`text-base sm:text-lg font-bold tabular-nums ${quantity >= 500 ? "text-white" : "text-amber-700"}`}>500+ Units</div>
-                <div className={`text-xs mt-0.5 ${quantity >= 500 ? "text-amber-100" : "text-[#57534E]"}`}>55% - 60% OFF</div>
-              </button>
+            {/* Compact 3-Step Flow */}
+            <div className="grid grid-cols-3 gap-3 pt-2">
+              <div className="bg-white/65 backdrop-blur-md border border-white/80 rounded-lg p-3 shadow-xs">
+                <FileText className="w-4 h-4 text-teal-700 mb-1.5" />
+                <div className="text-xs font-semibold text-[#18181B]">1. Select</div>
+                <div className="text-[11px] text-[#78716C]">Pick items &amp; qty</div>
+              </div>
+              <div className="bg-white/65 backdrop-blur-md border border-white/80 rounded-lg p-3 shadow-xs">
+                <CheckCircle2 className="w-4 h-4 text-amber-600 mb-1.5" />
+                <div className="text-xs font-semibold text-[#18181B]">2. Quote</div>
+                <div className="text-[11px] text-[#78716C]">Exact rate in 2h</div>
+              </div>
+              <div className="bg-white/65 backdrop-blur-md border border-white/80 rounded-lg p-3 shadow-xs">
+                <Truck className="w-4 h-4 text-emerald-700 mb-1.5" />
+                <div className="text-xs font-semibold text-[#18181B]">3. Dispatch</div>
+                <div className="text-[11px] text-[#78716C]">Same-day local</div>
+              </div>
             </div>
+          </div>
 
-            {/* Interactive Live Savings Estimator */}
-            <div className="bg-white/95 border border-amber-200 rounded-xl p-4 sm:p-5 space-y-4 shadow-soft">
-              <div className="flex flex-wrap items-center justify-between gap-2">
-                <div className="flex items-center gap-2 text-xs font-semibold text-amber-800 uppercase tracking-wider">
-                  <Calculator className="w-4 h-4 text-amber-600" />
-                  <span>Live Savings Estimator</span>
-                </div>
-                <div className="flex items-center gap-1.5">
-                  {BULK_ITEMS.map((b) => (
-                    <button
-                      key={b.id}
-                      type="button"
-                      onClick={() => setSelectedItem(b.id)}
-                      className={`px-2.5 py-1 rounded-md text-[11px] font-medium transition-colors ${
-                        selectedItem === b.id
-                          ? "bg-amber-600 text-white shadow-xs"
-                          : "bg-amber-50 text-amber-900 hover:bg-amber-100 border border-amber-200"
-                      }`}
-                    >
-                      {b.label}
-                    </button>
-                  ))}
-                </div>
+          {/* Right: Frosted Glass Interactive Bulk Calculator */}
+          <div className="lg:col-span-7 bg-white/70 backdrop-blur-xl border border-white/90 rounded-2xl p-6 sm:p-8 shadow-luxury space-y-6">
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <div className="flex items-center gap-2 text-xs font-semibold text-[#18181B] uppercase tracking-wider">
+                <Calculator className="w-4 h-4 text-teal-700" />
+                <span>Bulk Savings Estimator</span>
               </div>
-
-              <div className="space-y-2">
-                <div className="flex items-center justify-between text-xs">
-                  <label htmlFor="bulk-qty-slider" className="text-[#57534E] font-medium">
-                    Order Quantity
-                  </label>
-                  <span className="font-mono font-bold text-[#18181B] tabular-nums">{quantity} units</span>
-                </div>
-                <input
-                  id="bulk-qty-slider"
-                  type="range"
-                  min={10}
-                  max={1000}
-                  step={10}
-                  value={quantity}
-                  onChange={(e) => setQuantity(Number(e.target.value))}
-                  className="w-full accent-amber-600 cursor-pointer"
-                />
-              </div>
-
-              <div className="grid grid-cols-3 gap-3 pt-2 border-t border-amber-100 text-xs tabular-nums">
-                <div>
-                  <span className="text-[#78716C] block text-[11px]">Discount</span>
-                  <span className="text-sm font-bold text-amber-700">{Math.round(discountRate * 100)}% OFF</span>
-                </div>
-                <div>
-                  <span className="text-[#78716C] block text-[11px]">Est. Unit Price</span>
-                  <span className="text-sm font-bold text-[#18181B]">₹{discountedUnit}</span>
-                </div>
-                <div>
-                  <span className="text-[#78716C] block text-[11px]">You Save</span>
-                  <span className="text-sm font-bold text-emerald-700">₹{totalSavings.toLocaleString("en-IN")}</span>
-                </div>
+              <div className="flex items-center gap-1.5 bg-[#FAF8F5]/80 p-1 rounded-lg border border-[#EAE6DF]">
+                {BULK_ITEMS.map((b) => (
+                  <button
+                    key={b.id}
+                    type="button"
+                    onClick={() => setSelectedItem(b.id)}
+                    className={`px-3 py-1.5 rounded-md text-xs font-medium transition-colors ${
+                      selectedItem === b.id
+                        ? "bg-teal-700 text-white shadow-xs"
+                        : "text-[#57534E] hover:text-[#18181B]"
+                    }`}
+                  >
+                    {b.label}
+                  </button>
+                ))}
               </div>
             </div>
 
-            <div className="flex flex-wrap gap-3.5 pt-1">
+            {/* Tier Presets */}
+            <div className="grid grid-cols-3 gap-2.5">
+              {TIERS.map((t) => {
+                const active = t.match(quantity);
+                return (
+                  <button
+                    key={t.label}
+                    type="button"
+                    onClick={() => setQuantity(t.qty)}
+                    className={`text-left border rounded-lg px-3.5 py-2.5 transition-all ${
+                      active
+                        ? "bg-teal-700 text-white border-teal-800 shadow-sm"
+                        : "bg-white/75 border-[#EAE6DF] hover:border-teal-300 text-[#18181B]"
+                    }`}
+                  >
+                    <div className="text-sm font-bold tabular-nums">{t.label} units</div>
+                    <div className={`text-[11px] ${active ? "text-teal-100" : "text-teal-700 font-semibold"}`}>
+                      {t.off} off
+                    </div>
+                  </button>
+                );
+              })}
+            </div>
+
+            {/* Quantity Slider */}
+            <div className="space-y-2">
+              <div className="flex items-center justify-between text-xs">
+                <label htmlFor="bulk-qty-slider" className="text-[#57534E] font-medium">
+                  Order Quantity
+                </label>
+                <span className="font-mono font-bold text-[#18181B] tabular-nums">{quantity} units</span>
+              </div>
+              <input
+                id="bulk-qty-slider"
+                type="range"
+                min={10}
+                max={1000}
+                step={10}
+                value={quantity}
+                onChange={(e) => setQuantity(Number(e.target.value))}
+                className="w-full accent-teal-700 cursor-pointer"
+              />
+            </div>
+
+            {/* Live Stat Tiles */}
+            <div className="grid grid-cols-3 gap-3 tabular-nums">
+              <div className="bg-white/80 border border-[#EAE6DF] rounded-xl p-3.5">
+                <span className="text-[#78716C] block text-[11px]">Discount</span>
+                <span className="text-lg font-bold text-teal-700">{Math.round(discountRate * 100)}%</span>
+              </div>
+              <div className="bg-white/80 border border-[#EAE6DF] rounded-xl p-3.5">
+                <span className="text-[#78716C] block text-[11px]">Unit Price</span>
+                <span className="text-lg font-bold text-[#18181B]">₹{discountedUnit}</span>
+              </div>
+              <div className="bg-emerald-50/85 border border-emerald-200/80 rounded-xl p-3.5">
+                <span className="text-emerald-800 block text-[11px]">You Save</span>
+                <span className="text-lg font-bold text-emerald-700">₹{totalSavings.toLocaleString("en-IN")}</span>
+              </div>
+            </div>
+
+            {/* Actions */}
+            <div className="flex flex-wrap gap-3 pt-1">
               <Link
                 href="/bulk-orders"
-                className="px-7 py-3.5 bg-amber-600 text-white text-xs font-semibold uppercase tracking-wider hover:bg-amber-700 transition-colors flex items-center gap-2 rounded-md shadow-md"
+                className="flex-1 min-w-[200px] justify-center px-6 py-3 bg-teal-700 text-white text-xs font-semibold uppercase tracking-wider hover:bg-teal-800 transition-colors flex items-center gap-2 rounded-md shadow-sm"
               >
-                <span>Request Custom Bulk Quote</span>
+                <span>Request Bulk Quote</span>
                 <ArrowRight className="w-4 h-4" />
               </Link>
               <a
                 href={`https://wa.me/918839715995?text=${whatsappText}`}
                 target="_blank"
                 rel="noreferrer"
-                className="px-6 py-3.5 bg-emerald-600 text-white text-xs font-semibold uppercase tracking-wider hover:bg-emerald-700 transition-colors flex items-center gap-2 rounded-md shadow-sm"
+                className="px-5 py-3 bg-emerald-600 text-white text-xs font-semibold uppercase tracking-wider hover:bg-emerald-700 transition-colors flex items-center justify-center gap-2 rounded-md shadow-sm"
               >
                 <MessageSquare className="w-4 h-4" />
                 <span>WhatsApp Quote</span>
               </a>
-            </div>
-          </div>
-
-          {/* Right Summary Box */}
-          <div className="lg:col-span-5 bg-white/95 border border-amber-200 rounded-xl p-6 sm:p-8 space-y-5 shadow-luxury">
-            <h3 className="text-sm font-bold uppercase tracking-wider text-[#141416] border-b border-amber-100 pb-3">
-              Simple 5-Step Bulk Order Process
-            </h3>
-
-            <div className="space-y-4 text-xs text-[#57534E]">
-              <div className="flex items-start gap-3">
-                <span className="w-6 h-6 rounded-full bg-amber-100 text-amber-800 border border-amber-200 font-bold flex items-center justify-center flex-shrink-0 text-xs">
-                  1
-                </span>
-                <div>
-                  <strong className="text-[#18181B]">Browse Our Catalog:</strong> Select items and quantities you need.
-                </div>
-              </div>
-
-              <div className="flex items-start gap-3">
-                <span className="w-6 h-6 rounded-full bg-sky-100 text-sky-800 border border-sky-200 font-bold flex items-center justify-center flex-shrink-0 text-xs">
-                  2
-                </span>
-                <div>
-                  <strong className="text-[#18181B]">Request Quote:</strong> Fill online form or message us on WhatsApp.
-                </div>
-              </div>
-
-              <div className="flex items-start gap-3">
-                <span className="w-6 h-6 rounded-full bg-rose-100 text-rose-800 border border-rose-200 font-bold flex items-center justify-center flex-shrink-0 text-xs">
-                  3
-                </span>
-                <div>
-                  <strong className="text-[#18181B]">Get Custom Pricing:</strong> Receive exact quote within 2 hours.
-                </div>
-              </div>
-
-              <div className="flex items-start gap-3">
-                <span className="w-6 h-6 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200 font-bold flex items-center justify-center flex-shrink-0 text-xs">
-                  4
-                </span>
-                <div>
-                  <strong className="text-[#18181B]">Confirm Order & Invoice:</strong> Receive GST tax invoice.
-                </div>
-              </div>
-
-              <div className="flex items-start gap-3">
-                <span className="w-6 h-6 rounded-full bg-amber-100 text-amber-800 border border-amber-200 font-bold flex items-center justify-center flex-shrink-0 text-xs">
-                  5
-                </span>
-                <div>
-                  <strong className="text-[#18181B]">Same-Day Delivery:</strong> Delivered across Raipur within 24h.
-                </div>
-              </div>
-            </div>
-
-            <div className="pt-3 border-t border-amber-100 text-xs text-[#78716C] flex items-center justify-between font-medium">
-              <span>GST Compliant Invoicing</span>
-              <span>•</span>
-              <span>15-30 Days Credit Terms</span>
             </div>
           </div>
         </div>

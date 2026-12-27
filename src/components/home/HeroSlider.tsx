@@ -8,7 +8,7 @@ import { ArrowRight, ChevronLeft, ChevronRight, Pause, Play, Sparkles, CheckCirc
 const HERO_SLIDES = [
   {
     id: 1,
-    tagline: "Est. 1990 • 33+ Years of Excellence in Raipur",
+    tagline: "Est. 1990 • Raipur",
     title: "The Art of Fine Writing",
     subtitle:
       "Handcrafted executive pens, gold-nib fountain pens, and smooth writing instruments. Engineered for effortless flow and lasting prestige.",
