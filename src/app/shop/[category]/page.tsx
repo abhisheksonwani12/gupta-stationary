@@ -67,7 +67,7 @@ export default function CategoryPage({ params }: CategoryPageProps) {
           <div className="pt-2">
             <Link
               href="/shop"
-              className="inline-block px-6 py-2.5 bg-[#18181B] text-white text-xs font-medium uppercase tracking-wider hover:bg-[#0F766E] transition-colors rounded-lg"
+              className="inline-block px-6 py-2.5 bg-[#18181B] text-white text-xs font-medium uppercase tracking-wider hover:bg-[#B38E5D] transition-colors rounded-lg"
             >
               Browse All Collections
             </Link>
@@ -115,7 +115,7 @@ export default function CategoryPage({ params }: CategoryPageProps) {
                   onClick={() => setSelectedSub("all")}
                   className={`px-3 py-1 text-xs rounded-lg border transition-colors ${
                     selectedSub === "all"
-                      ? "bg-[#0F766E] text-white border-[#18181B]"
+                      ? "bg-[#B38E5D] text-white border-[#18181B]"
                       : "bg-[#F7F5F0] text-[#706E6B] border-[#EAE6DF] hover:border-gray-400"
                   }`}
                 >
@@ -131,7 +131,7 @@ export default function CategoryPage({ params }: CategoryPageProps) {
                       onClick={() => setSelectedSub(sub)}
                       className={`px-3 py-1 text-xs rounded-lg border transition-colors ${
                         selectedSub.toLowerCase() === sub.toLowerCase()
-                          ? "bg-[#0F766E] text-white border-[#18181B]"
+                          ? "bg-[#B38E5D] text-white border-[#18181B]"
                           : "bg-[#F7F5F0] text-[#706E6B] border-[#EAE6DF] hover:border-gray-400"
                       }`}
                     >
@@ -168,7 +168,7 @@ export default function CategoryPage({ params }: CategoryPageProps) {
                 aria-label="Sort products by"
                 value={sortBy}
                 onChange={(e) => setSortBy(e.target.value)}
-                className="appearance-none bg-[#F7F5F0] border border-[#EAE6DF] text-xs text-[#18181B] pl-2.5 pr-7 py-1 rounded-sm focus:outline-none focus:border-[#0F766E] cursor-pointer"
+                className="appearance-none bg-[#F7F5F0] border border-[#EAE6DF] text-xs text-[#18181B] pl-2.5 pr-7 py-1 rounded-sm focus:outline-none focus:border-[#B38E5D] cursor-pointer"
               >
                 <option value="featured">Featured</option>
                 <option value="price-asc">Price: Low to High</option>
@@ -192,7 +192,7 @@ export default function CategoryPage({ params }: CategoryPageProps) {
             <p className="text-sm text-gray-700">No products found matching this filter.</p>
             <button
               onClick={() => setSelectedSub("all")}
-              className="mt-3 px-4 py-2 bg-[#18181B] text-white text-xs font-medium uppercase tracking-wider hover:bg-[#0F766E] transition-colors rounded-lg"
+              className="mt-3 px-4 py-2 bg-[#18181B] text-white text-xs font-medium uppercase tracking-wider hover:bg-[#B38E5D] transition-colors rounded-lg"
             >
               Reset Filters
             </button>

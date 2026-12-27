@@ -30,7 +30,7 @@ export default function FAQPage() {
       {/* Header Banner */}
       <div className="bg-[#FAF8F5] border-b border-[#EAE6DF] py-14 sm:py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center max-w-3xl">
-          <span className="text-xs uppercase tracking-[0.25em] font-bold text-[#0F766E]">
+          <span className="text-xs uppercase tracking-[0.25em] font-bold text-[#B38E5D]">
             Help & Knowledge Base
           </span>
           <h1 className="font-serif text-3xl sm:text-5xl font-bold uppercase tracking-tight text-[#141416] mt-2">
@@ -48,7 +48,7 @@ export default function FAQPage() {
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Search questions (e.g. delivery time, wholesale discount, GST invoice)..."
-              className="w-full pl-12 pr-4 py-3.5 bg-white border border-[#EAE6DF] text-xs sm:text-sm focus:outline-none focus:border-[#0F766E] shadow-sm"
+              className="w-full pl-12 pr-4 py-3.5 bg-white border border-[#EAE6DF] text-xs sm:text-sm focus:outline-none focus:border-[#B38E5D] shadow-sm"
             />
           </div>
         </div>
@@ -63,7 +63,7 @@ export default function FAQPage() {
               onClick={() => setSelectedCategory(cat)}
               className={`px-4 py-2 text-xs font-bold uppercase tracking-wider transition-colors whitespace-nowrap ${
                 selectedCategory === cat
-                  ? "bg-[#0F766E] text-white"
+                  ? "bg-[#B38E5D] text-white"
                   : "bg-[#FAF8F5] border border-[#EAE6DF] text-gray-700 hover:bg-gray-200"
               } rounded-lg`}
             >
@@ -92,7 +92,7 @@ export default function FAQPage() {
                     className="w-full p-4 sm:p-5 text-left flex items-center justify-between gap-4 hover:bg-[#FAF8F5] transition-colors"
                   >
                     <div className="flex items-center gap-3">
-                      <HelpCircle className="w-4 h-4 text-[#0F766E] flex-shrink-0" />
+                      <HelpCircle className="w-4 h-4 text-[#B38E5D] flex-shrink-0" />
                       <span className="font-bold text-xs sm:text-sm text-gray-900">
                         {faq.question}
                       </span>
@@ -128,7 +128,7 @@ export default function FAQPage() {
           <div className="flex gap-3">
             <a
               href="tel:8839715995"
-              className="px-5 py-3 bg-[#0F766E] text-white text-xs font-bold uppercase tracking-wider hover:bg-white hover:text-black transition-colors rounded-lg"
+              className="px-5 py-3 bg-[#B38E5D] text-white text-xs font-bold uppercase tracking-wider hover:bg-white hover:text-black transition-colors rounded-lg"
             >
               Call: 8839715995
             </a>

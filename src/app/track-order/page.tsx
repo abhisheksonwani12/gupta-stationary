@@ -141,11 +141,11 @@ function TrackOrderContent() {
   const currentStep = activeOrder ? getStepIndex(activeOrder.orderStatus) : 1;
 
   return (
-    <div className="bg-[#FAF8F5] min-h-screen py-10 sm:py-16 selection:bg-[#0F766E] selection:text-white">
+    <div className="bg-[#FAF8F5] min-h-screen py-10 sm:py-16 selection:bg-[#B38E5D] selection:text-white">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
         {/* Header Title */}
         <div className="text-center space-y-2">
-          <span className="text-xs uppercase tracking-[0.25em] font-bold text-[#0F766E]">
+          <span className="text-xs uppercase tracking-[0.25em] font-bold text-[#B38E5D]">
             Live Logistics & Dispatch Tracking
           </span>
           <h1 className="font-serif text-3xl sm:text-4xl font-bold uppercase tracking-tight text-[#141416]">
@@ -168,13 +168,13 @@ function TrackOrderContent() {
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder="Enter Order ID (e.g., ORD-2026-0812) or Phone Number"
-              className="w-full pl-9 pr-3 py-2.5 text-xs bg-[#FAF8F5] border border-transparent focus:border-[#0F766E] focus:bg-white focus:outline-none transition-colors font-medium"
+              className="w-full pl-9 pr-3 py-2.5 text-xs bg-[#FAF8F5] border border-transparent focus:border-[#B38E5D] focus:bg-white focus:outline-none transition-colors font-medium"
             />
           </div>
           <button
             type="submit"
             disabled={isSearching}
-            className="px-6 py-2.5 bg-[#0F766E] hover:bg-[#115E59] text-white text-xs font-bold uppercase tracking-wider transition-colors shrink-0 disabled:opacity-50 rounded-lg"
+            className="px-6 py-2.5 bg-[#B38E5D] hover:bg-[#967448] text-white text-xs font-bold uppercase tracking-wider transition-colors shrink-0 disabled:opacity-50 rounded-lg"
           >
             {isSearching ? "Searching..." : "Track Shipment"}
           </button>
@@ -187,7 +187,7 @@ function TrackOrderContent() {
             <div className="p-6 bg-[#FAF8F5] border-b border-[#EAE6DF] flex flex-wrap items-center justify-between gap-4">
               <div>
                 <div className="flex items-center gap-2">
-                  <span className="text-[11px] font-bold uppercase tracking-wider text-[#0F766E]">
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-[#B38E5D]">
                     Instant Express Logistics
                   </span>
                   <span className="text-xs text-gray-400">•</span>
@@ -227,7 +227,7 @@ function TrackOrderContent() {
                 <div className="absolute top-4 left-6 right-6 h-0.5 bg-gray-200 -z-0 hidden sm:block" />
                 {/* Connecting active filled line */}
                 <div
-                  className="absolute top-4 left-6 h-0.5 bg-[#0F766E] transition-all duration-500 -z-0 hidden sm:block"
+                  className="absolute top-4 left-6 h-0.5 bg-[#B38E5D] transition-all duration-500 -z-0 hidden sm:block"
                   style={{
                     width: `${(currentStep / (steps.length - 1)) * 88}%`,
                   }}
@@ -245,9 +245,9 @@ function TrackOrderContent() {
                         <div
                           className={`w-8 h-8 rounded-full flex items-center justify-center font-bold text-xs transition-all ${
                             isCompleted
-                              ? "bg-[#0F766E] text-white shadow"
+                              ? "bg-[#B38E5D] text-white shadow"
                               : isCurrent
-                              ? "bg-[#0F766E] text-white ring-4 ring-[#0F766E]/30"
+                              ? "bg-[#B38E5D] text-white ring-4 ring-[#B38E5D]/30"
                               : "bg-gray-100 text-gray-400 border border-gray-300"
                           }`}
                         >
@@ -263,7 +263,7 @@ function TrackOrderContent() {
                               isCurrent
                                 ? "text-black"
                                 : isCompleted
-                                ? "text-[#0F766E]"
+                                ? "text-[#B38E5D]"
                                 : "text-gray-400"
                             }`}
                           >
@@ -283,7 +283,7 @@ function TrackOrderContent() {
               {/* Shipping Address */}
               <div className="space-y-2 bg-[#FAF8F5] p-4 border border-[#EAE6DF]">
                 <div className="flex items-center gap-2 font-bold text-gray-900 uppercase tracking-wider text-[11px]">
-                  <MapPin className="w-3.5 h-3.5 text-[#0F766E]" />
+                  <MapPin className="w-3.5 h-3.5 text-[#B38E5D]" />
                   <span>Destination Address</span>
                 </div>
                 <p className="text-gray-700 font-medium leading-relaxed">
@@ -297,7 +297,7 @@ function TrackOrderContent() {
               {/* Estimated Arrival / Assistance */}
               <div className="space-y-2 bg-[#FAF8F5] p-4 border border-[#EAE6DF]">
                 <div className="flex items-center gap-2 font-bold text-gray-900 uppercase tracking-wider text-[11px]">
-                  <Clock className="w-3.5 h-3.5 text-[#0F766E]" />
+                  <Clock className="w-3.5 h-3.5 text-[#B38E5D]" />
                   <span>Delivery Window</span>
                 </div>
                 <p className="text-gray-700">
@@ -314,7 +314,7 @@ function TrackOrderContent() {
                     href="https://wa.me/918839715995?text=Hello%20Instant%20Stationery,%20I%20want%20to%20check%20on%20my%20order"
                     target="_blank"
                     rel="noreferrer"
-                    className="text-[#0F766E] hover:underline font-bold inline-flex items-center gap-1"
+                    className="text-[#B38E5D] hover:underline font-bold inline-flex items-center gap-1"
                   >
                     <Phone className="w-3 h-3" />
                     <span>Need Rider Update? Chat with Dispatch (+91 8839715995)</span>
@@ -375,7 +375,7 @@ function TrackOrderContent() {
           </div>
         ) : (
           <div className="bg-white p-8 sm:p-12 text-center border border-[#EAE6DF] space-y-4">
-            <div className="w-12 h-12 rounded-full bg-[#FAF8F5] border border-[#EAE6DF] flex items-center justify-center mx-auto text-[#0F766E]">
+            <div className="w-12 h-12 rounded-full bg-[#FAF8F5] border border-[#EAE6DF] flex items-center justify-center mx-auto text-[#B38E5D]">
               <Package className="w-6 h-6" />
             </div>
             <div>
@@ -398,7 +398,7 @@ export default function TrackOrderPage() {
     <Suspense
       fallback={
         <div className="min-h-screen bg-[#FAF8F5] flex items-center justify-center">
-          <div className="w-8 h-8 border-2 border-[#0F766E] border-t-transparent rounded-full animate-spin" />
+          <div className="w-8 h-8 border-2 border-[#B38E5D] border-t-transparent rounded-full animate-spin" />
         </div>
       }
     >

@@ -69,14 +69,14 @@ export default function CartDrawer() {
               <div className="space-y-1.5">
                 <div className="flex items-center justify-between font-medium text-gray-800">
                   <span className="flex items-center gap-1.5">
-                    <Truck className="w-3.5 h-3.5 text-[#0F766E]" />
+                    <Truck className="w-3.5 h-3.5 text-[#B38E5D]" />
                     Add <strong className="text-black">{formatPrice(amountNeededForFreeShipping)}</strong> more for <strong className="text-emerald-800 font-bold">FREE Delivery</strong> in Raipur!
                   </span>
                   <span>{freeShippingProgress}%</span>
                 </div>
                 <div className="w-full bg-[#E5D8C6] h-1.5 rounded-full overflow-hidden">
                   <div
-                    className="bg-[#0F766E] h-full transition-all duration-500 rounded-full"
+                    className="bg-[#B38E5D] h-full transition-all duration-500 rounded-full"
                     style={{ width: `${freeShippingProgress}%` }}
                   />
                 </div>
@@ -100,12 +100,13 @@ export default function CartDrawer() {
                 <p className="text-xs text-gray-500 max-w-xs mb-6">
                   Discover our bestselling pens, notebooks, paper products, and eco-friendly essentials.
                 </p>
-                <button
+                <Link
+                  href="/shop"
                   onClick={() => setIsCartOpen(false)}
-                  className="px-6 py-3 bg-[#141416] text-white text-xs font-semibold tracking-luxury uppercase hover:bg-[#333333] transition-colors rounded-lg"
+                  className="px-6 py-3 bg-[#B38E5D] text-white text-xs font-semibold tracking-wider uppercase hover:bg-[#967448] transition-colors rounded-lg"
                 >
-                  Explore Catalog
-                </button>
+                  Explore Catalogue
+                </Link>
               </div>
             ) : (
               items.map((item) => (
@@ -123,7 +124,7 @@ export default function CartDrawer() {
                       <Link
                         href={`/product/${item.product.slug}`}
                         onClick={() => setIsCartOpen(false)}
-                        className="text-sm font-semibold text-gray-900 hover:text-[#0F766E] transition-colors line-clamp-1"
+                        className="text-sm font-semibold text-gray-900 hover:text-[#B38E5D] transition-colors line-clamp-1"
                       >
                         {item.product.name}
                       </Link>

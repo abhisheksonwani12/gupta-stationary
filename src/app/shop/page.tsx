@@ -139,8 +139,8 @@ function ShopContent() {
                   onClick={() => setSelectedCategory(pill.slug)}
                   className={`px-3.5 py-1.5 text-xs font-medium rounded-lg transition-colors whitespace-nowrap ${
                     isActive
-                      ? "bg-[#0F766E] text-white shadow-xs"
-                      : "bg-white text-[#57534E] hover:text-teal-800 border border-[#EAE6DF]"
+                      ? "bg-[#B38E5D] text-white shadow-xs"
+                      : "bg-white text-[#57534E] hover:text-[#7A5D38] border border-[#EAE6DF]"
                   }`}
                 >
                   {pill.label}
@@ -173,7 +173,7 @@ function ShopContent() {
             <select
               value={sortBy}
               onChange={(e) => setSortBy(e.target.value)}
-              className="bg-[#FBFBFA] border border-[#EAE6DF] px-3 py-1.5 text-xs font-medium text-[#18181B] rounded focus:outline-none focus:border-[#0F766E] cursor-pointer"
+              className="bg-[#FBFBFA] border border-[#EAE6DF] px-3 py-1.5 text-xs font-medium text-[#18181B] rounded focus:outline-none focus:border-[#B38E5D] cursor-pointer"
             >
               <option value="bestselling">Best Selling</option>
               <option value="price-low">Price: Low to High</option>
@@ -195,7 +195,7 @@ function ShopContent() {
               {hasActiveFilters && (
                 <button
                   onClick={resetFilters}
-                  className="flex items-center gap-1 text-[11px] text-[#0F766E] hover:underline font-medium"
+                  className="flex items-center gap-1 text-[11px] text-[#B38E5D] hover:underline font-medium"
                 >
                   <RotateCcw className="w-3 h-3" />
                   <span>Reset</span>
@@ -213,7 +213,7 @@ function ShopContent() {
                   onClick={() => setSelectedCategory("all")}
                   className={`w-full text-left py-1.5 px-2.5 text-xs flex justify-between rounded transition-colors ${
                     selectedCategory === "all"
-                      ? "bg-[#0F766E] text-white font-medium"
+                      ? "bg-[#B38E5D] text-white font-medium"
                       : "text-[#57534E] hover:bg-[#FBFBFA]"
                   }`}
                 >
@@ -226,7 +226,7 @@ function ShopContent() {
                     onClick={() => setSelectedCategory(cat.slug)}
                     className={`w-full text-left py-1.5 px-2.5 text-xs flex justify-between rounded transition-colors ${
                       selectedCategory === cat.slug
-                        ? "bg-[#0F766E] text-white font-medium"
+                        ? "bg-[#B38E5D] text-white font-medium"
                         : "text-[#57534E] hover:bg-[#FBFBFA]"
                     }`}
                   >
@@ -275,7 +275,7 @@ function ShopContent() {
 
             {/* Bulk Assistance Box */}
             <div className="p-4 bg-[#FBFBFA] border border-[#EAE6DF] rounded text-xs space-y-1.5">
-              <span className="text-[10px] uppercase font-semibold text-[#0F766E] tracking-wider block">
+              <span className="text-[10px] uppercase font-semibold text-[#B38E5D] tracking-wider block">
                 Wholesale Desk
               </span>
               <p className="text-[#57534E]">
@@ -283,7 +283,7 @@ function ShopContent() {
               </p>
               <Link
                 href="/bulk-orders"
-                className="inline-block pt-1 font-semibold text-[#18181B] hover:text-[#0F766E]"
+                className="inline-block pt-1 font-semibold text-[#18181B] hover:text-[#B38E5D]"
               >
                 Request Custom Quote →
               </Link>
@@ -300,7 +300,7 @@ function ShopContent() {
                 </p>
                 <button
                   onClick={resetFilters}
-                  className="px-5 py-2.5 bg-[#0F766E] hover:bg-[#115E59] text-white text-xs font-semibold uppercase tracking-wider transition-colors rounded-lg"
+                  className="px-5 py-2.5 bg-[#B38E5D] hover:bg-[#967448] text-white text-xs font-semibold uppercase tracking-wider transition-colors rounded-lg"
                 >
                   Reset Filters
                 </button>
@@ -342,7 +342,7 @@ function ShopContent() {
                     setMobileFilterOpen(false);
                   }}
                   className={`w-full text-left py-2 px-3 text-xs rounded ${
-                    selectedCategory === "all" ? "bg-[#0F766E] text-white font-medium" : "bg-gray-50"
+                    selectedCategory === "all" ? "bg-[#B38E5D] text-white font-medium" : "bg-gray-50"
                   }`}
                 >
                   All Categories ({liveProducts.length})
@@ -355,7 +355,7 @@ function ShopContent() {
                       setMobileFilterOpen(false);
                     }}
                     className={`w-full text-left py-2 px-3 text-xs rounded ${
-                      selectedCategory === cat.slug ? "bg-[#0F766E] text-white font-medium" : "bg-gray-50"
+                      selectedCategory === cat.slug ? "bg-[#B38E5D] text-white font-medium" : "bg-gray-50"
                     }`}
                   >
                     {cat.name} ({cat.itemCount})

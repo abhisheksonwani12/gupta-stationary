@@ -9,7 +9,7 @@ export default function BlogIndexPage() {
       {/* Header Banner */}
       <div className="bg-[#FAF8F5] border-b border-[#EAE6DF] py-14 sm:py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center max-w-3xl">
-          <span className="text-xs uppercase tracking-[0.25em] font-bold text-[#0F766E]">
+          <span className="text-xs uppercase tracking-[0.25em] font-bold text-[#B38E5D]">
             Knowledge & Insights
           </span>
           <h1 className="font-serif text-3xl sm:text-5xl font-bold uppercase tracking-tight text-[#141416] mt-2">
@@ -33,11 +33,11 @@ export default function BlogIndexPage() {
               />
             </div>
             <div className="lg:col-span-6 space-y-4">
-              <span className="text-[10px] uppercase font-bold text-[#0F766E] tracking-widest bg-white px-2.5 py-1 border border-[#EAE6DF] inline-block">
+              <span className="text-[10px] uppercase font-bold text-[#B38E5D] tracking-widest bg-white px-2.5 py-1 border border-[#EAE6DF] inline-block">
                 {BLOGS[0].category}
               </span>
               <h2 className="font-serif text-2xl sm:text-3xl font-bold uppercase text-gray-900 leading-snug">
-                <Link href={`/blog/${BLOGS[0].slug}`} className="hover:text-[#0F766E] transition-colors">
+                <Link href={`/blog/${BLOGS[0].slug}`} className="hover:text-[#B38E5D] transition-colors">
                   {BLOGS[0].title}
                 </Link>
               </h2>
@@ -46,17 +46,17 @@ export default function BlogIndexPage() {
               </p>
               <div className="flex items-center gap-4 text-xs text-gray-500 pt-2">
                 <span className="flex items-center gap-1">
-                  <User className="w-3.5 h-3.5 text-[#0F766E]" /> {BLOGS[0].author}
+                  <User className="w-3.5 h-3.5 text-[#B38E5D]" /> {BLOGS[0].author}
                 </span>
                 <span>•</span>
                 <span className="flex items-center gap-1">
-                  <Clock className="w-3.5 h-3.5 text-[#0F766E]" /> {BLOGS[0].readingTime}
+                  <Clock className="w-3.5 h-3.5 text-[#B38E5D]" /> {BLOGS[0].readingTime}
                 </span>
               </div>
               <div className="pt-2">
                 <Link
                   href={`/blog/${BLOGS[0].slug}`}
-                  className="inline-flex items-center gap-2 px-6 py-3 bg-[#0F766E] text-white text-xs font-semibold uppercase tracking-wider hover:bg-[#115E59] transition-colors rounded-lg"
+                  className="inline-flex items-center gap-2 px-6 py-3 bg-[#B38E5D] text-white text-xs font-semibold uppercase tracking-wider hover:bg-[#967448] transition-colors rounded-lg"
                 >
                   <span>Read Full Article</span>
                   <ArrowRight className="w-4 h-4" />
@@ -92,7 +92,7 @@ export default function BlogIndexPage() {
                     <span>{blog.readingTime}</span>
                   </div>
 
-                  <h3 className="font-serif text-base sm:text-lg font-bold uppercase text-gray-900 group-hover:text-[#0F766E] transition-colors leading-snug">
+                  <h3 className="font-serif text-base sm:text-lg font-bold uppercase text-gray-900 group-hover:text-[#B38E5D] transition-colors leading-snug">
                     <Link href={`/blog/${blog.slug}`}>{blog.title}</Link>
                   </h3>
 
@@ -106,7 +106,7 @@ export default function BlogIndexPage() {
                 <span className="text-gray-400 font-normal">By {blog.author}</span>
                 <Link
                   href={`/blog/${blog.slug}`}
-                  className="text-[#141416] group-hover:text-[#0F766E] transition-colors flex items-center gap-1 uppercase tracking-wider text-[11px]"
+                  className="text-[#141416] group-hover:text-[#B38E5D] transition-colors flex items-center gap-1 uppercase tracking-wider text-[11px]"
                 >
                   <span>Read More</span>
                   <ArrowRight className="w-3.5 h-3.5" />

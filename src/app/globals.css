@@ -10,32 +10,32 @@
     --card-foreground: #141416;
     --popover: #FFFFFF;
     --popover-foreground: #141416;
-    --primary: #0F766E;
+    --primary: #B38E5D;
     --primary-foreground: #FFFFFF;
     --secondary: #FAF8F5;
     --secondary-foreground: #141416;
     --muted: #FAF8F5;
     --muted-foreground: #57534E;
-    --accent: #0F766E;
+    --accent: #B38E5D;
     --accent-foreground: #FFFFFF;
     --destructive: #BE123C;
     --destructive-foreground: #FFFFFF;
     --border: #EAE6DF;
     --input: #EAE6DF;
-    --ring: #0F766E;
-    --radius: 0.375rem;
+    --ring: #B38E5D;
+    --radius: 0.5rem;
   }
 }
 
 @layer components {
   .btn-primary {
-    @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-[#0F766E] hover:bg-[#115E59] text-white text-xs font-semibold uppercase tracking-wider rounded-md transition-colors disabled:opacity-50 disabled:cursor-not-allowed;
+    @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-[#B38E5D] hover:bg-[#967448] text-white text-xs font-semibold uppercase tracking-wider rounded-lg transition-colors disabled:opacity-50 disabled:cursor-not-allowed;
   }
   .btn-secondary {
-    @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-white hover:bg-[#FAF8F5] text-[#141416] border border-[#EAE6DF] hover:border-[#0F766E] text-xs font-semibold uppercase tracking-wider rounded-md transition-colors;
+    @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-white hover:bg-[#FBF8F3] text-[#141416] border border-[#EAE6DF] hover:border-[#B38E5D] text-xs font-semibold uppercase tracking-wider rounded-lg transition-colors;
   }
   .input-base {
-    @apply w-full px-3.5 py-2.5 bg-white border border-[#EAE6DF] rounded-md text-sm text-[#141416] placeholder:text-[#A09D96] focus:outline-none focus:border-[#0F766E] transition-colors;
+    @apply w-full px-3.5 py-2.5 bg-white border border-[#EAE6DF] rounded-lg text-sm text-[#141416] placeholder:text-[#A09D96] focus:outline-none focus:border-[#B38E5D] transition-colors;
   }
   .card-base {
     @apply bg-white border border-[#EAE6DF] rounded-xl;
@@ -51,12 +51,12 @@
 body {
   color: var(--foreground);
   background: var(--background);
-  font-family: var(--font-geist-sans), "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-family: var(--font-jakarta), "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   -webkit-font-smoothing: antialiased;
 }
 
 :focus-visible {
-  outline: 2px solid #967448;
+  outline: 2px solid #B38E5D;
   outline-offset: 2px;
 }
 

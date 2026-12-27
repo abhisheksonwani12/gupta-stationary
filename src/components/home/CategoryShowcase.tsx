@@ -7,7 +7,7 @@ import { CATEGORIES, PRODUCTS } from "@/data/products";
 import ScrollReveal from "@/components/ui/ScrollReveal";
 
 const CARD_TINTS = [
-  { bg: "bg-teal-50/70 border-teal-100", hover: "hover:border-teal-300", arrow: "text-teal-700" },
+  { bg: "bg-[#FBF8F3] border-[#EAE6DF]", hover: "hover:border-[#DFC095]", arrow: "text-[#967448]" },
   { bg: "bg-amber-50/70 border-amber-100", hover: "hover:border-amber-300", arrow: "text-amber-700" },
   { bg: "bg-sky-50/70 border-sky-100", hover: "hover:border-sky-300", arrow: "text-sky-700" },
   { bg: "bg-rose-50/70 border-rose-100", hover: "hover:border-rose-300", arrow: "text-rose-700" },
@@ -48,7 +48,7 @@ export default function CategoryShowcase() {
           </h2>
           <Link
             href="/shop"
-            className="text-xs font-semibold uppercase tracking-wider text-[#18181B] hover:text-[#0F766E] transition-colors inline-flex items-center gap-1 self-start sm:self-auto"
+            className="text-xs font-semibold uppercase tracking-wider text-[#18181B] hover:text-[#B38E5D] transition-colors inline-flex items-center gap-1 self-start sm:self-auto"
           >
             <span>All {PRODUCTS.length} Products</span>
             <ArrowUpRight className="w-3.5 h-3.5" />
@@ -77,7 +77,7 @@ export default function CategoryShowcase() {
 
                 <div className="mt-3 px-0.5 flex items-center justify-between gap-2">
                   <div className="min-w-0">
-                    <h3 className="text-xs sm:text-[13px] font-semibold text-[#18181B] group-hover:text-teal-700 transition-colors leading-snug">
+                    <h3 className="text-xs sm:text-[13px] font-semibold text-[#18181B] group-hover:text-[#967448] transition-colors leading-snug">
                       {category.name}
                     </h3>
                     <span className="text-[11px] text-[#8A8780]">

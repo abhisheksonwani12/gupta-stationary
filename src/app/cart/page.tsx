@@ -64,9 +64,9 @@ export default function CartPage() {
         </p>
         <Link
           href="/shop"
-          className="px-8 py-4 bg-[#0F766E] text-white text-xs font-semibold uppercase tracking-wider hover:bg-[#115E59] transition-colors shadow-lg rounded-lg"
+          className="px-8 py-4 bg-[#B38E5D] text-white text-xs font-semibold uppercase tracking-wider hover:bg-[#967448] transition-colors shadow-lg rounded-lg"
         >
-          Explore Catalog Now
+          Explore Catalogue
         </Link>
       </div>
     );
@@ -98,12 +98,12 @@ export default function CartPage() {
           {amountNeededForFreeShipping > 0 ? (
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
               <span className="flex items-center gap-2">
-                <Truck className="w-4 h-4 text-[#0F766E]" />
+                <Truck className="w-4 h-4 text-[#B38E5D]" />
                 <span>
                   Add <strong>{formatPrice(amountNeededForFreeShipping)}</strong> more to get <strong>FREE Same-Day Delivery in Raipur!</strong>
                 </span>
               </span>
-              <Link href="/shop" className="font-bold text-[#0F766E] hover:underline">
+              <Link href="/shop" className="font-bold text-[#B38E5D] hover:underline">
                 + Add More Items
               </Link>
             </div>
@@ -137,7 +137,7 @@ export default function CartPage() {
                     <div>
                       <Link
                         href={`/product/${item.product.slug}`}
-                        className="font-bold text-sm text-gray-900 hover:text-[#0F766E] transition-colors"
+                        className="font-bold text-sm text-gray-900 hover:text-[#B38E5D] transition-colors"
                       >
                         {item.product.name}
                       </Link>
@@ -208,7 +208,7 @@ export default function CartPage() {
                 value={orderNotes}
                 onChange={(e) => setOrderNotes(e.target.value)}
                 placeholder="e.g. Please deliver to reception desk, or call before arriving..."
-                className="w-full bg-white border border-[#EAE6DF] rounded-lg p-2.5 text-xs focus:outline-none focus:border-[#0F766E]"
+                className="w-full bg-white border border-[#EAE6DF] rounded-lg p-2.5 text-xs focus:outline-none focus:border-[#B38E5D]"
               />
             </div>
           </div>
@@ -262,11 +262,11 @@ export default function CartPage() {
                     value={couponCode}
                     onChange={(e) => setCouponCode(e.target.value)}
                     placeholder="e.g. INSTANT10"
-                    className="w-full bg-white border border-[#EAE6DF] rounded-lg p-2 text-xs uppercase focus:outline-none focus:border-[#0F766E] font-semibold"
+                    className="w-full bg-white border border-[#EAE6DF] rounded-lg p-2 text-xs uppercase focus:outline-none focus:border-[#B38E5D] font-semibold"
                   />
                   <button
                     type="submit"
-                    className="px-4 py-2 bg-[#0F766E] text-white text-xs font-semibold uppercase tracking-wider hover:bg-[#115E59] transition-colors flex-shrink-0 rounded-lg"
+                    className="px-4 py-2 bg-[#B38E5D] text-white text-xs font-semibold uppercase tracking-wider hover:bg-[#967448] transition-colors flex-shrink-0 rounded-lg"
                   >
                     Apply
                   </button>
@@ -277,7 +277,7 @@ export default function CartPage() {
               <div className="pt-2">
                 <Link
                   href="/checkout"
-                  className="w-full py-4 bg-[#0F766E] text-white text-xs font-semibold uppercase tracking-wider hover:bg-[#115E59] transition-colors flex items-center justify-center gap-2 shadow-lg block text-center rounded-lg"
+                  className="w-full py-4 bg-[#B38E5D] text-white text-xs font-semibold uppercase tracking-wider hover:bg-[#967448] transition-colors flex items-center justify-center gap-2 shadow-lg block text-center rounded-lg"
                 >
                   <span>Proceed to Checkout</span>
                   <ArrowRight className="w-4 h-4" />

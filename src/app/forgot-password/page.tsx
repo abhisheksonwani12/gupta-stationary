@@ -45,10 +45,10 @@ export default function ForgotPasswordPage() {
   return (
     <div className="min-h-screen bg-[#FAF8F5] py-16 flex items-center justify-center p-4">
       <div className="max-w-md w-full bg-white border border-[#EAE6DF] p-8 shadow-luxury space-y-6 relative">
-        <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-[#0F766E] via-[#D4AF37] to-[#0F766E]" />
+        <div className="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-[#B38E5D] via-[#D4AF37] to-[#B38E5D]" />
 
         <div className="text-center space-y-1">
-          <span className="text-[10px] font-mono uppercase font-bold text-[#0F766E] tracking-widest">
+          <span className="text-[10px] font-mono uppercase font-bold text-[#B38E5D] tracking-widest">
             Account Security
           </span>
           <h1 className="font-serif text-2xl font-bold uppercase tracking-tight text-gray-900">
@@ -68,7 +68,7 @@ export default function ForgotPasswordPage() {
             </p>
             <Link
               href="/login"
-              className="inline-block mt-3 px-6 py-2.5 bg-[#0F766E] text-white text-xs font-semibold uppercase tracking-wider hover:bg-[#115E59] transition-colors rounded-lg"
+              className="inline-block mt-3 px-6 py-2.5 bg-[#B38E5D] text-white text-xs font-semibold uppercase tracking-wider hover:bg-[#967448] transition-colors rounded-lg"
             >
               Return to Sign In
             </Link>
@@ -88,7 +88,7 @@ export default function ForgotPasswordPage() {
                 type="button"
                 onClick={() => setMethod("phone")}
                 className={`py-1.5 font-bold uppercase text-[10px] tracking-wider rounded ${
-                  method === "phone" ? "bg-[#0F766E] text-white" : "text-gray-600"
+                  method === "phone" ? "bg-[#B38E5D] text-white" : "text-gray-600"
                 }`}
               >
                 SMS / WhatsApp
@@ -97,7 +97,7 @@ export default function ForgotPasswordPage() {
                 type="button"
                 onClick={() => setMethod("email")}
                 className={`py-1.5 font-bold uppercase text-[10px] tracking-wider rounded ${
-                  method === "email" ? "bg-[#0F766E] text-white" : "text-gray-600"
+                  method === "email" ? "bg-[#B38E5D] text-white" : "text-gray-600"
                 }`}
               >
                 Email Address
@@ -114,14 +114,14 @@ export default function ForgotPasswordPage() {
                 value={inputValue}
                 onChange={(e) => setInputValue(e.target.value)}
                 placeholder={method === "phone" ? "9827100000" : "name@domain.com"}
-                className="w-full p-3 bg-[#FAF8F5] border border-[#EAE6DF] rounded-lg text-gray-900 focus:outline-none focus:border-[#0F766E] font-medium"
+                className="w-full p-3 bg-[#FAF8F5] border border-[#EAE6DF] rounded-lg text-gray-900 focus:outline-none focus:border-[#B38E5D] font-medium"
               />
             </div>
 
             <button
               type="submit"
               disabled={loading}
-              className="w-full py-3.5 bg-[#0F766E] hover:bg-[#115E59] text-white font-bold uppercase tracking-widest text-xs transition-colors shadow-sm disabled:opacity-50 rounded-lg"
+              className="w-full py-3.5 bg-[#B38E5D] hover:bg-[#967448] text-white font-bold uppercase tracking-widest text-xs transition-colors shadow-sm disabled:opacity-50 rounded-lg"
             >
               {loading ? "Sending..." : "Send Reset Code / Link"}
             </button>

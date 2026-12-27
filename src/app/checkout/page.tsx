@@ -154,7 +154,7 @@ export default function CheckoutPage() {
         </p>
         <Link
           href="/shop"
-          className="px-6 py-3 bg-[#0F766E] text-white text-xs font-semibold uppercase tracking-wider hover:bg-[#115E59] transition-colors rounded-lg"
+          className="px-6 py-3 bg-[#B38E5D] text-white text-xs font-semibold uppercase tracking-wider hover:bg-[#967448] transition-colors rounded-lg"
         >
           Return to Shop
         </Link>
@@ -163,12 +163,12 @@ export default function CheckoutPage() {
   }
 
   return (
-    <div className="bg-[#FAF8F5] min-h-screen py-10 sm:py-16 selection:bg-[#0F766E] selection:text-white">
+    <div className="bg-[#FAF8F5] min-h-screen py-10 sm:py-16 selection:bg-[#B38E5D] selection:text-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Breadcrumb Header */}
         <div className="flex items-center justify-between pb-6 mb-8 border-b border-[#EAE6DF]">
           <div>
-            <span className="text-[10px] uppercase tracking-[0.25em] font-bold text-[#0F766E]">
+            <span className="text-[10px] uppercase tracking-[0.25em] font-bold text-[#B38E5D]">
               Secure Transaction
             </span>
             <h1 className="font-serif text-2xl sm:text-4xl font-bold uppercase tracking-tight text-[#141416] mt-1">
@@ -207,7 +207,7 @@ export default function CheckoutPage() {
                       required
                       value={formData.name}
                       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                      className="w-full bg-white border border-[#EAE6DF] p-2.5 focus:outline-none focus:border-[#0F766E] font-medium"
+                      className="w-full bg-white border border-[#EAE6DF] p-2.5 focus:outline-none focus:border-[#B38E5D] font-medium"
                     />
                   </div>
                   <div>
@@ -217,7 +217,7 @@ export default function CheckoutPage() {
                       required
                       value={formData.phone}
                       onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                      className="w-full bg-white border border-[#EAE6DF] p-2.5 focus:outline-none focus:border-[#0F766E] font-medium"
+                      className="w-full bg-white border border-[#EAE6DF] p-2.5 focus:outline-none focus:border-[#B38E5D] font-medium"
                     />
                   </div>
                   <div className="sm:col-span-2">
@@ -227,7 +227,7 @@ export default function CheckoutPage() {
                       required
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                      className="w-full bg-white border border-[#EAE6DF] p-2.5 focus:outline-none focus:border-[#0F766E] font-medium"
+                      className="w-full bg-white border border-[#EAE6DF] p-2.5 focus:outline-none focus:border-[#B38E5D] font-medium"
                     />
                   </div>
                   <div className="sm:col-span-2">
@@ -237,7 +237,7 @@ export default function CheckoutPage() {
                       required
                       value={formData.address}
                       onChange={(e) => setFormData({ ...formData, address: e.target.value })}
-                      className="w-full bg-white border border-[#EAE6DF] p-2.5 focus:outline-none focus:border-[#0F766E] font-medium"
+                      className="w-full bg-white border border-[#EAE6DF] p-2.5 focus:outline-none focus:border-[#B38E5D] font-medium"
                     />
                   </div>
                   <div>
@@ -247,7 +247,7 @@ export default function CheckoutPage() {
                       required
                       value={formData.city}
                       onChange={(e) => setFormData({ ...formData, city: e.target.value })}
-                      className="w-full bg-white border border-[#EAE6DF] p-2.5 focus:outline-none focus:border-[#0F766E] font-medium"
+                      className="w-full bg-white border border-[#EAE6DF] p-2.5 focus:outline-none focus:border-[#B38E5D] font-medium"
                     />
                   </div>
                   <div>
@@ -257,7 +257,7 @@ export default function CheckoutPage() {
                       required
                       value={formData.pincode}
                       onChange={(e) => setFormData({ ...formData, pincode: e.target.value })}
-                      className="w-full bg-white border border-[#EAE6DF] p-2.5 focus:outline-none focus:border-[#0F766E] font-medium"
+                      className="w-full bg-white border border-[#EAE6DF] p-2.5 focus:outline-none focus:border-[#B38E5D] font-medium"
                     />
                   </div>
                 </div>
@@ -287,7 +287,7 @@ export default function CheckoutPage() {
                           : "border-[#EAE6DF]"
                       }`}
                     >
-                      <Clock className="w-4 h-4 text-[#0F766E]" />
+                      <Clock className="w-4 h-4 text-[#B38E5D]" />
                       <div>
                         <div className="font-bold text-gray-900">Morning Slot</div>
                         <div className="text-gray-500">10:00 AM - 1:00 PM</div>
@@ -302,7 +302,7 @@ export default function CheckoutPage() {
                           : "border-[#EAE6DF]"
                       }`}
                     >
-                      <Clock className="w-4 h-4 text-[#0F766E]" />
+                      <Clock className="w-4 h-4 text-[#B38E5D]" />
                       <div>
                         <div className="font-bold text-gray-900">Evening Slot</div>
                         <div className="text-gray-500">4:00 PM - 7:00 PM</div>
@@ -458,7 +458,7 @@ export default function CheckoutPage() {
                   <button
                     type="submit"
                     disabled={isSubmitting}
-                    className="w-full py-4 bg-[#0F766E] text-white text-xs font-semibold uppercase tracking-wider hover:bg-[#115E59] transition-colors flex items-center justify-center gap-2 shadow-lg disabled:opacity-50 active:scale-[0.99] rounded-lg"
+                    className="w-full py-4 bg-[#B38E5D] text-white text-xs font-semibold uppercase tracking-wider hover:bg-[#967448] transition-colors flex items-center justify-center gap-2 shadow-lg disabled:opacity-50 active:scale-[0.99] rounded-lg"
                   >
                     <Lock className="w-4 h-4" />
                     <span>
@@ -494,7 +494,7 @@ export default function CheckoutPage() {
 
             {/* Modal Header */}
             <div className="text-center space-y-1 pb-4 border-b border-[#EAE6DF]">
-              <span className="text-[10px] font-bold uppercase tracking-widest text-[#0F766E]">
+              <span className="text-[10px] font-bold uppercase tracking-widest text-[#B38E5D]">
                 Instant Stationary Gateway
               </span>
               <h3 className="font-serif text-xl font-bold uppercase text-gray-900">
@@ -533,7 +533,7 @@ export default function CheckoutPage() {
                     placeholder="e.g. mobile@okhdfcbank"
                     value={mockUpiId}
                     onChange={(e) => setMockUpiId(e.target.value)}
-                    className="w-full text-xs p-2.5 border border-[#EAE6DF] bg-[#FAF8F5] focus:bg-white focus:outline-none focus:border-[#0F766E] font-mono"
+                    className="w-full text-xs p-2.5 border border-[#EAE6DF] bg-[#FAF8F5] focus:bg-white focus:outline-none focus:border-[#B38E5D] font-mono"
                   />
                 </div>
               </div>
@@ -602,7 +602,7 @@ export default function CheckoutPage() {
                 type="button"
                 onClick={handleSimulatedPaymentSuccess}
                 disabled={paymentProcessing}
-                className="w-full py-3.5 bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold uppercase tracking-wider transition-all flex items-center justify-center gap-2 shadow disabled:opacity-50 rounded-lg"
+                className="w-full py-3.5 bg-[#B38E5D] hover:bg-[#967448] text-white text-xs font-bold uppercase tracking-wider transition-all flex items-center justify-center gap-2 shadow disabled:opacity-50 rounded-lg"
               >
                 {paymentProcessing ? (
                   <>

@@ -72,14 +72,14 @@ export default function ProductCard({ product }: ProductCardProps) {
   const badge = isOutOfStock
     ? { label: "Out of Stock", style: "bg-gray-100 text-gray-600 border-gray-200" }
     : product.isBestseller
-    ? { label: "Bestseller", style: "bg-teal-700 text-white border-transparent" }
+    ? { label: "Bestseller", style: "bg-[#B38E5D] text-white border-transparent" }
     : product.isEcoFriendly
     ? { label: "Eco-Friendly", style: "bg-emerald-600 text-white border-transparent" }
     : null;
 
   return (
     <div
-      className={`group relative bg-white border border-[#EAE6DF] rounded-xl flex flex-col justify-between overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:border-[#0F766E]/60 hover:shadow-luxury ${
+      className={`group relative bg-white border border-[#EAE6DF] rounded-xl flex flex-col justify-between overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:border-[#B38E5D]/60 hover:shadow-luxury ${
         isOutOfStock ? "opacity-75" : ""
       }`}
       onMouseEnter={() => setIsHovered(true)}
@@ -126,7 +126,7 @@ export default function ProductCard({ product }: ProductCardProps) {
               setQuickViewOpen(true);
             }}
             aria-label={`Quick view ${product.name}`}
-            className="w-8 h-8 rounded-full hidden sm:flex items-center justify-center transition-all duration-200 border bg-white/95 border-[#EAE6DF] text-gray-500 hover:text-[#0F766E] hover:border-[#0F766E] opacity-0 group-hover:opacity-100 shadow-xs"
+            className="w-8 h-8 rounded-full hidden sm:flex items-center justify-center transition-all duration-200 border bg-white/95 border-[#EAE6DF] text-gray-500 hover:text-[#B38E5D] hover:border-[#B38E5D] opacity-0 group-hover:opacity-100 shadow-xs"
           >
             <Eye className="w-3.5 h-3.5" />
           </button>
@@ -166,7 +166,7 @@ export default function ProductCard({ product }: ProductCardProps) {
               className={`w-full py-2.5 px-4 text-xs font-semibold tracking-wider uppercase transition-all duration-200 flex items-center justify-center gap-2 rounded-lg shadow-md ${
                 justAdded
                   ? "bg-emerald-600 text-white"
-                  : "bg-teal-700 text-white hover:bg-teal-800"
+                  : "bg-[#B38E5D] text-white hover:bg-[#967448]"
               }`}
             >
               {justAdded ? (
@@ -196,7 +196,7 @@ export default function ProductCard({ product }: ProductCardProps) {
           {/* Product Title */}
           <Link
             href={`/product/${product.slug}`}
-            className="block text-[13px] sm:text-sm font-medium text-[#18181B] group-hover:text-teal-700 transition-colors line-clamp-2 min-h-[2.5rem] leading-snug"
+            className="block text-[13px] sm:text-sm font-medium text-[#18181B] group-hover:text-[#967448] transition-colors line-clamp-2 min-h-[2.5rem] leading-snug"
           >
             {product.name}
           </Link>
@@ -293,7 +293,7 @@ export default function ProductCard({ product }: ProductCardProps) {
 
               <div className="p-6 flex flex-col justify-between gap-4">
                 <div className="space-y-2.5">
-                  <span className="text-[10px] uppercase tracking-[0.16em] font-semibold text-[#0F766E]">
+                  <span className="text-[10px] uppercase tracking-[0.16em] font-semibold text-[#B38E5D]">
                     {product.specifications?.Brand || product.subCategory || "Stationery"}
                   </span>
                   <h3 className="font-serif text-xl font-bold text-[#141416] leading-snug">
@@ -309,7 +309,7 @@ export default function ProductCard({ product }: ProductCardProps) {
                       </span>
                     )}
                     {discountPercent > 0 && (
-                      <span className="text-[11px] font-semibold text-[#115E59] bg-[#0F766E]/15 px-2 py-0.5 rounded-sm">
+                      <span className="text-[11px] font-semibold text-[#967448] bg-[#B38E5D]/15 px-2 py-0.5 rounded-sm">
                         Save {discountPercent}%
                       </span>
                     )}
@@ -362,7 +362,7 @@ export default function ProductCard({ product }: ProductCardProps) {
                           setQuickViewOpen(false);
                           setTimeout(() => setJustAdded(false), 1200);
                         }}
-                        className="flex-1 py-2.5 px-4 bg-[#0F766E] hover:bg-[#115E59] text-white text-xs font-semibold uppercase tracking-wider rounded-lg transition-colors flex items-center justify-center gap-2"
+                        className="flex-1 py-2.5 px-4 bg-[#B38E5D] hover:bg-[#967448] text-white text-xs font-semibold uppercase tracking-wider rounded-lg transition-colors flex items-center justify-center gap-2"
                       >
                         <ShoppingBag className="w-3.5 h-3.5" />
                         <span>Add to Cart</span>
@@ -372,7 +372,7 @@ export default function ProductCard({ product }: ProductCardProps) {
                   <Link
                     href={`/product/${product.slug}`}
                     onClick={() => setQuickViewOpen(false)}
-                    className="w-full py-2 text-xs font-semibold text-[#0F766E] hover:text-[#18181B] transition-colors flex items-center justify-center gap-1.5"
+                    className="w-full py-2 text-xs font-semibold text-[#B38E5D] hover:text-[#18181B] transition-colors flex items-center justify-center gap-1.5"
                   >
                     <span>View Full Specifications</span>
                     <ArrowRight className="w-3.5 h-3.5" />

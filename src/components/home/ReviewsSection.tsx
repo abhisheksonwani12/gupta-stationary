@@ -90,14 +90,14 @@ export default function ReviewsSection() {
                       onClick={() => setActiveTestimonial(idx)}
                       aria-label={`View testimonial ${idx + 1}`}
                       className={`h-1.5 rounded-full transition-all duration-300 ${
-                        idx === activeTestimonial ? "w-5 bg-[#0F766E]" : "w-1.5 bg-[#D4D2CD] hover:bg-[#9A9890]"
+                        idx === activeTestimonial ? "w-5 bg-[#B38E5D]" : "w-1.5 bg-[#D4D2CD] hover:bg-[#9A9890]"
                       }`}
                     />
                   ))}
                 </div>
                 <button
                   onClick={prevTestimonial}
-                  className="p-2 rounded-lg border border-[#EAE6DF] bg-white hover:bg-[#0F766E] hover:text-white hover:border-[#18181B] transition-colors"
+                  className="p-2 rounded-lg border border-[#EAE6DF] bg-white hover:bg-[#B38E5D] hover:text-white hover:border-[#18181B] transition-colors"
                   aria-label="Previous Testimonial"
                 >
                   <ChevronLeft className="w-4 h-4" />
@@ -107,7 +107,7 @@ export default function ReviewsSection() {
                 </span>
                 <button
                   onClick={nextTestimonial}
-                  className="p-2 rounded-lg border border-[#EAE6DF] bg-white hover:bg-[#0F766E] hover:text-white hover:border-[#18181B] transition-colors"
+                  className="p-2 rounded-lg border border-[#EAE6DF] bg-white hover:bg-[#B38E5D] hover:text-white hover:border-[#18181B] transition-colors"
                   aria-label="Next Testimonial"
                 >
                   <ChevronRight className="w-4 h-4" />
@@ -116,7 +116,7 @@ export default function ReviewsSection() {
                   type="button"
                   onClick={() => setIsPaused((p) => !p)}
                   aria-label={isPaused ? "Resume testimonials" : "Pause testimonials"}
-                  className="p-2 rounded-lg border border-[#EAE6DF] bg-white hover:bg-[#0F766E] hover:text-white hover:border-[#18181B] transition-colors"
+                  className="p-2 rounded-lg border border-[#EAE6DF] bg-white hover:bg-[#B38E5D] hover:text-white hover:border-[#18181B] transition-colors"
                 >
                   {isPaused ? <Play className="w-3.5 h-3.5" /> : <Pause className="w-3.5 h-3.5" />}
                 </button>
@@ -129,7 +129,7 @@ export default function ReviewsSection() {
         <div className="text-center mt-8">
           <Link
             href="/testimonials"
-            className="text-xs font-bold uppercase tracking-luxury text-[#0F766E] hover:text-[#115E59] transition-colors border-b border-[#0F766E]/40 pb-1"
+            className="text-xs font-bold uppercase tracking-luxury text-[#B38E5D] hover:text-[#967448] transition-colors border-b border-[#B38E5D]/40 pb-1"
           >
             Read All {TESTIMONIALS.length} Reviews →
           </Link>

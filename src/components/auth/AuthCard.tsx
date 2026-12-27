@@ -67,7 +67,7 @@ export default function AuthCard({
           onClick={() => setMethod("phone")}
           className={`py-2 px-3 font-medium text-xs flex items-center justify-center gap-1.5 transition-all rounded-lg ${
             method === "phone"
-              ? "bg-[#0F766E] text-white shadow-xs font-semibold"
+              ? "bg-[#B38E5D] text-white shadow-xs font-semibold"
               : "text-gray-600 hover:text-black"
           }`}
         >
@@ -80,7 +80,7 @@ export default function AuthCard({
           onClick={() => setMethod("email")}
           className={`py-2 px-3 font-medium text-xs flex items-center justify-center gap-1.5 transition-all rounded-lg ${
             method === "email"
-              ? "bg-[#0F766E] text-white shadow-xs font-semibold"
+              ? "bg-[#B38E5D] text-white shadow-xs font-semibold"
               : "text-gray-600 hover:text-black"
           }`}
         >

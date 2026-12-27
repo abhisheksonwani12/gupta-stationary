@@ -37,7 +37,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             <span>Back to All Articles</span>
           </Link>
 
-          <span className="text-[10px] uppercase font-bold text-[#0F766E] tracking-widest bg-white px-3 py-1 border border-[#EAE6DF] inline-block mb-3">
+          <span className="text-[10px] uppercase font-bold text-[#B38E5D] tracking-widest bg-white px-3 py-1 border border-[#EAE6DF] inline-block mb-3">
             {blog.category}
           </span>
 
@@ -47,15 +47,15 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
 
           <div className="flex flex-wrap items-center gap-4 text-xs text-gray-500 mt-4 pt-4 border-t border-[#EAE6DF]">
             <span className="flex items-center gap-1 font-semibold text-gray-800">
-              <User className="w-3.5 h-3.5 text-[#0F766E]" /> {blog.author}
+              <User className="w-3.5 h-3.5 text-[#B38E5D]" /> {blog.author}
             </span>
             <span>•</span>
             <span className="flex items-center gap-1">
-              <Calendar className="w-3.5 h-3.5 text-[#0F766E]" /> {blog.publishedDate}
+              <Calendar className="w-3.5 h-3.5 text-[#B38E5D]" /> {blog.publishedDate}
             </span>
             <span>•</span>
             <span className="flex items-center gap-1">
-              <Clock className="w-3.5 h-3.5 text-[#0F766E]" /> {blog.readingTime}
+              <Clock className="w-3.5 h-3.5 text-[#B38E5D]" /> {blog.readingTime}
             </span>
           </div>
         </div>
@@ -74,7 +74,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
 
         {/* Content Paragraphs */}
         <div className="prose prose-neutral max-w-none text-xs sm:text-sm text-gray-800 leading-relaxed space-y-6">
-          <p className="text-base sm:text-lg font-serif italic text-gray-900 border-l-4 border-[#0F766E] pl-4 py-1">
+          <p className="text-base sm:text-lg font-serif italic text-gray-900 border-l-4 border-[#B38E5D] pl-4 py-1">
             {blog.summary}
           </p>
 
@@ -88,7 +88,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
         {/* Author Footer Box */}
         <div className="mt-12 p-6 bg-[#FAF8F5] border border-[#EAE6DF] flex items-center justify-between flex-wrap gap-4">
           <div>
-            <span className="text-[10px] uppercase font-bold text-[#0F766E] tracking-widest">
+            <span className="text-[10px] uppercase font-bold text-[#B38E5D] tracking-widest">
               Author
             </span>
             <h4 className="font-bold text-sm text-gray-900">{blog.author}</h4>
@@ -98,7 +98,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
           </div>
           <Link
             href="/shop"
-            className="px-6 py-2.5 bg-[#0F766E] text-white text-xs font-semibold uppercase tracking-wider hover:bg-[#115E59] transition-colors rounded-lg"
+            className="px-6 py-2.5 bg-[#B38E5D] text-white text-xs font-semibold uppercase tracking-wider hover:bg-[#967448] transition-colors rounded-lg"
           >
             Explore Related Products
           </Link>
@@ -118,10 +118,10 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                   className="group bg-white border border-[#EAE6DF] p-4 flex flex-col justify-between hover:border-black transition-colors"
                 >
                   <div className="space-y-2">
-                    <span className="text-[10px] uppercase font-bold text-[#0F766E]">
+                    <span className="text-[10px] uppercase font-bold text-[#B38E5D]">
                       {r.category}
                     </span>
-                    <h4 className="font-serif text-xs font-bold text-gray-900 group-hover:text-[#0F766E] transition-colors line-clamp-2">
+                    <h4 className="font-serif text-xs font-bold text-gray-900 group-hover:text-[#B38E5D] transition-colors line-clamp-2">
                       {r.title}
                     </h4>
                   </div>

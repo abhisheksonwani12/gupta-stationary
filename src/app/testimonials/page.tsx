@@ -42,7 +42,7 @@ export default function TestimonialsPage() {
       {/* Header Banner */}
       <div className="bg-[#FAF8F5] border-b border-[#EAE6DF] py-14 sm:py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center max-w-3xl">
-          <span className="text-xs uppercase tracking-[0.25em] font-bold text-[#0F766E]">
+          <span className="text-xs uppercase tracking-[0.25em] font-bold text-[#B38E5D]">
             Social Proof & Verified Feedback
           </span>
           <h1 className="font-serif text-3xl sm:text-5xl font-bold uppercase tracking-tight text-[#141416] mt-2">
@@ -90,7 +90,7 @@ export default function TestimonialsPage() {
 
               <button
                 onClick={() => setIsModalOpen(true)}
-                className="mt-6 w-full py-3 bg-[#0F766E] text-white text-xs font-semibold uppercase tracking-wider hover:bg-[#115E59] transition-colors rounded-lg"
+                className="mt-6 w-full py-3 bg-[#B38E5D] text-white text-xs font-semibold uppercase tracking-wider hover:bg-[#967448] transition-colors rounded-lg"
               >
                 Write a Review (Get 10% Off)
               </button>
@@ -142,7 +142,7 @@ export default function TestimonialsPage() {
         {/* Institutional & Corporate Client Endorsements */}
         <div className="mb-16">
           <div className="text-center max-w-2xl mx-auto mb-10">
-            <span className="text-[11px] uppercase tracking-[0.25em] font-bold text-[#0F766E]">
+            <span className="text-[11px] uppercase tracking-[0.25em] font-bold text-[#B38E5D]">
               Institutional Partners
             </span>
             <h2 className="font-serif text-2xl sm:text-3xl font-bold uppercase tracking-tight text-[#141416] mt-1">
@@ -153,7 +153,7 @@ export default function TestimonialsPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {INSTITUTIONAL_REVIEWS.map((inst, idx) => (
               <div key={idx} className="bg-[#FAF8F5] border border-[#EAE6DF] p-6 space-y-2">
-                <div className="flex items-center gap-1.5 text-[11px] font-bold text-[#0F766E] uppercase tracking-wider">
+                <div className="flex items-center gap-1.5 text-[11px] font-bold text-[#B38E5D] uppercase tracking-wider">
                   <Building className="w-4 h-4" />
                   <span>{inst.badge}</span>
                 </div>
@@ -229,7 +229,7 @@ export default function TestimonialsPage() {
             </button>
 
             <div className="mb-4">
-              <span className="text-[10px] uppercase font-bold text-[#0F766E] tracking-widest">
+              <span className="text-[10px] uppercase font-bold text-[#B38E5D] tracking-widest">
                 Share Your Experience
               </span>
               <h3 className="font-serif text-xl font-bold uppercase text-gray-900">
@@ -279,7 +279,7 @@ export default function TestimonialsPage() {
                       value={formData.name}
                       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                       placeholder="Anmol Sharma"
-                      className="w-full p-2.5 border border-[#EAE6DF] focus:outline-none focus:border-[#0F766E]"
+                      className="w-full p-2.5 border border-[#EAE6DF] focus:outline-none focus:border-[#B38E5D]"
                     />
                   </div>
                   <div>
@@ -289,7 +289,7 @@ export default function TestimonialsPage() {
                       value={formData.role}
                       onChange={(e) => setFormData({ ...formData, role: e.target.value })}
                       placeholder="School Teacher, Raipur"
-                      className="w-full p-2.5 border border-[#EAE6DF] focus:outline-none focus:border-[#0F766E]"
+                      className="w-full p-2.5 border border-[#EAE6DF] focus:outline-none focus:border-[#B38E5D]"
                     />
                   </div>
                 </div>
@@ -302,7 +302,7 @@ export default function TestimonialsPage() {
                     value={formData.title}
                     onChange={(e) => setFormData({ ...formData, title: e.target.value })}
                     placeholder="Best quality stationery at amazing prices!"
-                    className="w-full p-2.5 border border-[#EAE6DF] focus:outline-none focus:border-[#0F766E]"
+                    className="w-full p-2.5 border border-[#EAE6DF] focus:outline-none focus:border-[#B38E5D]"
                   />
                 </div>
 
@@ -314,13 +314,13 @@ export default function TestimonialsPage() {
                     value={formData.comment}
                     onChange={(e) => setFormData({ ...formData, comment: e.target.value })}
                     placeholder="Describe your experience with Instant Stationary products, delivery speed, and customer service..."
-                    className="w-full p-2.5 border border-[#EAE6DF] focus:outline-none focus:border-[#0F766E]"
+                    className="w-full p-2.5 border border-[#EAE6DF] focus:outline-none focus:border-[#B38E5D]"
                   />
                 </div>
 
                 <button
                   type="submit"
-                  className="w-full py-3.5 bg-[#0F766E] text-white text-xs font-semibold uppercase tracking-wider hover:bg-[#115E59] transition-colors rounded-lg"
+                  className="w-full py-3.5 bg-[#B38E5D] text-white text-xs font-semibold uppercase tracking-wider hover:bg-[#967448] transition-colors rounded-lg"
                 >
                   Submit Verified Review
                 </button>

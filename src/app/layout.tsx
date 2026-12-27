@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Script from "next/script";
-import { GeistSans } from "geist/font/sans";
-import { GeistMono } from "geist/font/mono";
+import { Plus_Jakarta_Sans, Fraunces } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
@@ -9,6 +8,20 @@ import { AuthProvider } from "@/context/AuthContext";
 import { InventoryProvider } from "@/context/InventoryContext";
 import { CartProvider } from "@/context/CartContext";
 import { WishlistProvider } from "@/context/WishlistContext";
+
+const plusJakartaSans = Plus_Jakarta_Sans({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700", "800"],
+  variable: "--font-jakarta",
+  display: "swap",
+});
+
+const fraunces = Fraunces({
+  subsets: ["latin"],
+  weight: ["500", "600", "700"],
+  variable: "--font-fraunces",
+  display: "swap",
+});
 
 export const metadata: Metadata = {
   title: "Instant Stationary | Quality Stationery & Office Supplies — Raipur",
@@ -32,14 +45,14 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${GeistSans.variable} ${GeistMono.variable}`}>
+    <html lang="en" className={`${plusJakartaSans.variable} ${fraunces.variable}`}>
       <head>
         <Script
           src="https://www.google.com/recaptcha/enterprise.js?render=6Lct3RAuAAAAAGnOLFw_1sAuC36F0bQugphvOWzm"
           strategy="afterInteractive"
         />
       </head>
-      <body className="min-h-screen flex flex-col font-sans bg-white text-[#141416] antialiased selection:bg-teal-700 selection:text-white">
+      <body className="min-h-screen flex flex-col font-sans bg-white text-[#141416] antialiased selection:bg-[#B38E5D] selection:text-white">
         <AuthProvider>
           <InventoryProvider>
             <CartProvider>

@@ -22,7 +22,7 @@ export default function BulkPricingTable({
         <h4 className="text-xs font-semibold text-[#18181B]">
           Volume pricing
         </h4>
-        <span className="text-[11px] text-teal-700 font-medium">
+        <span className="text-[11px] text-[#967448] font-medium">
           Up to {bulkPricing[bulkPricing.length - 1].discountPercent}% off
         </span>
       </div>
@@ -48,12 +48,12 @@ export default function BulkPricingTable({
                   onClick={() => onSelectTier && onSelectTier(tier.minQty)}
                   className={`transition-colors cursor-pointer ${
                     isActive
-                      ? "bg-teal-50/70 font-semibold text-[#141416]"
+                      ? "bg-[#FBF8F3] font-semibold text-[#141416]"
                       : "text-[#57534E] hover:bg-white/70"
                   }`}
                 >
                   <td className="py-2 flex items-center gap-1.5">
-                    {isActive && <CheckCircle className="w-3.5 h-3.5 text-teal-700" />}
+                    {isActive && <CheckCircle className="w-3.5 h-3.5 text-[#967448]" />}
                     <span>
                       {tier.maxQty ? `${tier.minQty}–${tier.maxQty}` : `${tier.minQty}+`}
                     </span>

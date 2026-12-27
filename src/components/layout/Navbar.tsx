@@ -78,7 +78,7 @@ export default function Navbar() {
 
             {/* Brand Logo */}
             <Link href="/" className="flex items-center shrink-0 py-1 group">
-              <span className="text-xl sm:text-[22px] font-bold tracking-[-0.03em] text-[#18181B] group-hover:text-teal-700 transition-colors leading-none">
+              <span className="text-xl sm:text-[22px] font-bold tracking-[-0.03em] text-[#18181B] group-hover:text-[#967448] transition-colors leading-none">
                 Instant Stationary
               </span>
             </Link>
@@ -93,8 +93,8 @@ export default function Navbar() {
               >
                 <Link
                   href="/shop"
-                  className={`flex items-center gap-1 hover:text-[#0F766E] transition-colors py-1 ${
-                    pathname.startsWith("/shop") ? "text-[#0F766E] font-semibold" : ""
+                  className={`flex items-center gap-1 hover:text-[#B38E5D] transition-colors py-1 ${
+                    pathname.startsWith("/shop") ? "text-[#B38E5D] font-semibold" : ""
                   }`}
                 >
                   <span>Shop</span>
@@ -118,7 +118,7 @@ export default function Navbar() {
                           />
                         </div>
                         <div className="flex flex-col">
-                          <span className="text-xs font-semibold text-[#18181B] group-hover/item:text-[#0F766E] transition-colors">
+                          <span className="text-xs font-semibold text-[#18181B] group-hover/item:text-[#B38E5D] transition-colors">
                             {cat.name}
                           </span>
                           <span className="text-[11px] text-[#8A8780] lowercase">
@@ -131,7 +131,7 @@ export default function Navbar() {
                       <span className="text-[#8A8780]">Free same-day delivery in Raipur &gt; ₹500</span>
                       <Link
                         href="/shop"
-                        className="font-semibold text-[#18181B] hover:text-[#0F766E] inline-flex items-center gap-1 transition-colors"
+                        className="font-semibold text-[#18181B] hover:text-[#B38E5D] inline-flex items-center gap-1 transition-colors"
                       >
                         <span>View all {PRODUCTS.length} products</span>
                         <ArrowRight className="w-3.5 h-3.5" />
@@ -143,8 +143,8 @@ export default function Navbar() {
 
               <Link
                 href="/bulk-orders"
-                className={`hover:text-[#0F766E] transition-colors py-1 ${
-                  pathname === "/bulk-orders" ? "text-[#0F766E] font-semibold" : ""
+                className={`hover:text-[#B38E5D] transition-colors py-1 ${
+                  pathname === "/bulk-orders" ? "text-[#B38E5D] font-semibold" : ""
                 }`}
               >
                 Wholesale
@@ -152,8 +152,8 @@ export default function Navbar() {
 
               <Link
                 href="/track-order"
-                className={`hover:text-[#0F766E] transition-colors py-1 ${
-                  pathname === "/track-order" ? "text-[#0F766E] font-semibold" : ""
+                className={`hover:text-[#B38E5D] transition-colors py-1 ${
+                  pathname === "/track-order" ? "text-[#B38E5D] font-semibold" : ""
                 }`}
               >
                 Track Order
@@ -161,8 +161,8 @@ export default function Navbar() {
 
               <Link
                 href="/about"
-                className={`hover:text-[#0F766E] transition-colors py-1 ${
-                  pathname === "/about" ? "text-[#0F766E] font-semibold" : ""
+                className={`hover:text-[#B38E5D] transition-colors py-1 ${
+                  pathname === "/about" ? "text-[#B38E5D] font-semibold" : ""
                 }`}
               >
                 About
@@ -170,8 +170,8 @@ export default function Navbar() {
 
               <Link
                 href="/contact"
-                className={`hover:text-[#0F766E] transition-colors py-1 ${
-                  pathname === "/contact" ? "text-[#0F766E] font-semibold" : ""
+                className={`hover:text-[#B38E5D] transition-colors py-1 ${
+                  pathname === "/contact" ? "text-[#B38E5D] font-semibold" : ""
                 }`}
               >
                 Contact
@@ -183,7 +183,7 @@ export default function Navbar() {
               {/* Search Button */}
               <button
                 onClick={() => setIsSearchOpen(true)}
-                className="p-2 text-gray-700 hover:text-[#0F766E] hover:bg-[#FAF8F5] rounded-lg transition-colors"
+                className="p-2 text-gray-700 hover:text-[#B38E5D] hover:bg-[#FAF8F5] rounded-lg transition-colors"
                 aria-label="Search"
               >
                 <Search className="w-5 h-5" />
@@ -196,7 +196,7 @@ export default function Navbar() {
                     onClick={() => setIsUserMenuOpen(!isUserMenuOpen)}
                     className="flex items-center gap-1.5 p-1 hover:bg-[#FAF8F5] rounded transition-colors text-xs font-bold"
                   >
-                    <div className="w-7 h-7 rounded-full bg-[#0F766E] text-white flex items-center justify-center text-[10px] font-mono font-bold">
+                    <div className="w-7 h-7 rounded-full bg-[#B38E5D] text-white flex items-center justify-center text-[10px] font-mono font-bold">
                       {user.name.slice(0, 2).toUpperCase()}
                     </div>
                     <ChevronDown className="w-3 h-3 text-gray-400" />
@@ -204,7 +204,7 @@ export default function Navbar() {
                 ) : (
                   <Link
                     href="/login"
-                    className="p-2 text-gray-700 hover:text-[#0F766E] hover:bg-[#FAF8F5] rounded-lg transition-colors flex items-center gap-1.5 text-xs font-semibold"
+                    className="p-2 text-gray-700 hover:text-[#B38E5D] hover:bg-[#FAF8F5] rounded-lg transition-colors flex items-center gap-1.5 text-xs font-semibold"
                     aria-label="User Login"
                   >
                     <User className="w-5 h-5" />
@@ -270,12 +270,12 @@ export default function Navbar() {
               {/* Wishlist */}
               <Link
                 href="/account?tab=wishlist"
-                className="relative p-2 text-gray-700 hover:text-[#0F766E] hover:bg-[#FAF8F5] rounded-lg transition-colors"
+                className="relative p-2 text-gray-700 hover:text-[#B38E5D] hover:bg-[#FAF8F5] rounded-lg transition-colors"
                 aria-label="Wishlist"
               >
                 <Heart className="w-5 h-5" />
                 {wishlist.length > 0 && (
-                  <span className="absolute top-1 right-1 bg-[#0F766E] text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center font-bold">
+                  <span className="absolute top-1 right-1 bg-[#B38E5D] text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center font-bold">
                     {wishlist.length}
                   </span>
                 )}
@@ -284,7 +284,7 @@ export default function Navbar() {
               {/* Cart Drawer Trigger */}
               <button
                 onClick={() => setIsCartOpen(true)}
-                className="relative py-1.5 px-3 bg-[#0F766E] hover:bg-[#115E59] text-white rounded-lg transition-colors flex items-center gap-2"
+                className="relative py-1.5 px-3 bg-[#B38E5D] hover:bg-[#967448] text-white rounded-lg transition-colors flex items-center gap-2"
                 aria-label="Shopping Bag"
               >
                 <ShoppingBag className="w-3.5 h-3.5" />

@@ -114,12 +114,12 @@ function AccountDashboardContent() {
         {/* Welcome Top Banner */}
         <div className="bg-white border border-[#EAE6DF] p-6 sm:p-8 mb-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 shadow-soft">
           <div className="flex items-center gap-4">
-            <div className="w-14 h-14 rounded-full bg-[#141416] border-2 border-[#0F766E] text-white flex items-center justify-center font-serif font-bold text-lg shrink-0">
+            <div className="w-14 h-14 rounded-full bg-[#141416] border-2 border-[#B38E5D] text-white flex items-center justify-center font-serif font-bold text-lg shrink-0">
               {user.name.slice(0, 2).toUpperCase()}
             </div>
             <div>
               <div className="flex items-center gap-2">
-                <span className="text-[10px] uppercase font-bold text-[#0F766E] tracking-widest">
+                <span className="text-[10px] uppercase font-bold text-[#B38E5D] tracking-widest">
                   {user.role === "wholesale_partner" ? "Wholesale Partner" : "Verified Customer"}
                 </span>
                 <span className="text-[9px] bg-gray-100 text-gray-600 px-1.5 py-0.5 rounded capitalize">
@@ -174,7 +174,7 @@ function AccountDashboardContent() {
                   onClick={() => setActiveTab(tab.id)}
                   className={`w-full flex items-center justify-between p-3 rounded-lg transition-colors ${
                     activeTab === tab.id
-                      ? "bg-[#0F766E] text-white"
+                      ? "bg-[#B38E5D] text-white"
                       : "text-gray-700 hover:bg-[#FAF8F5]"
                   }`}
                 >
@@ -224,7 +224,7 @@ function AccountDashboardContent() {
                       </p>
                       <Link
                         href="/shop"
-                        className="inline-block mt-2 px-6 py-2.5 bg-[#0F766E] hover:bg-[#115E59] text-white font-bold uppercase tracking-wider text-[11px] transition-colors rounded-lg"
+                        className="inline-block mt-2 px-6 py-2.5 bg-[#B38E5D] hover:bg-[#967448] text-white font-bold uppercase tracking-wider text-[11px] transition-colors rounded-lg"
                       >
                         Explore Stationery Catalog →
                       </Link>
@@ -278,7 +278,7 @@ function AccountDashboardContent() {
                             </Link>
                             <button
                               onClick={() => setSelectedOrderForInvoice(o)}
-                              className="px-3 py-1.5 bg-[#0F766E] text-white text-[11px] font-semibold uppercase tracking-wider hover:bg-[#115E59] transition-colors flex items-center gap-1.5 rounded-lg"
+                              className="px-3 py-1.5 bg-[#B38E5D] text-white text-[11px] font-semibold uppercase tracking-wider hover:bg-[#967448] transition-colors flex items-center gap-1.5 rounded-lg"
                             >
                               <Printer className="w-3.5 h-3.5" />
                               <span>Invoice</span>
@@ -326,7 +326,7 @@ function AccountDashboardContent() {
                         <div className="flex items-center gap-2">
                           <button
                             onClick={() => addToCart(p, 1)}
-                            className="px-3 py-2 bg-[#0F766E] text-white text-[11px] font-semibold uppercase tracking-wider hover:bg-[#115E59] rounded-lg"
+                            className="px-3 py-2 bg-[#B38E5D] text-white text-[11px] font-semibold uppercase tracking-wider hover:bg-[#967448] rounded-lg"
                           >
                             Add to Bag
                           </button>
@@ -353,7 +353,7 @@ function AccountDashboardContent() {
                   </h3>
                   <button
                     onClick={() => setIsAddressModalOpen(true)}
-                    className="flex items-center gap-1 font-bold text-[#0F766E] hover:underline"
+                    className="flex items-center gap-1 font-bold text-[#B38E5D] hover:underline"
                   >
                     <Plus className="w-4 h-4" />
                     <span>Add New Address</span>
@@ -366,7 +366,7 @@ function AccountDashboardContent() {
                       <div className="flex justify-between items-center">
                         <span className="font-bold text-gray-900">{a.label}</span>
                         {a.isDefault ? (
-                          <span className="text-[10px] bg-[#0F766E] text-white px-2 py-0.5 uppercase">
+                          <span className="text-[10px] bg-[#B38E5D] text-white px-2 py-0.5 uppercase">
                             Default
                           </span>
                         ) : (
@@ -421,7 +421,7 @@ function AccountDashboardContent() {
                     <div className="text-emerald-700 uppercase text-[10px]">Available Cash Credit</div>
                   </div>
                   <div className="p-5 bg-[#FAF8F5] border border-[#EAE6DF] space-y-1 text-center">
-                    <div className="text-2xl font-bold font-serif text-[#0F766E]">{user.memberDiscountPercent}% OFF</div>
+                    <div className="text-2xl font-bold font-serif text-[#B38E5D]">{user.memberDiscountPercent}% OFF</div>
                     <div className="text-gray-500 uppercase text-[10px]">Active Member Tier Discount</div>
                   </div>
                 </div>
@@ -546,7 +546,7 @@ function AccountDashboardContent() {
                 </button>
                 <button
                   type="submit"
-                  className="px-5 py-2 bg-[#0F766E] text-white font-semibold text-xs uppercase hover:bg-[#115E59] rounded-lg"
+                  className="px-5 py-2 bg-[#B38E5D] text-white font-semibold text-xs uppercase hover:bg-[#967448] rounded-lg"
                 >
                   Save Address
                 </button>

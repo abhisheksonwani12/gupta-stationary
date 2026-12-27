@@ -52,7 +52,7 @@ export default function ProductDetailPage({ params }: ProductPageProps) {
     return (
       <div className="bg-[#FAF8F5] min-h-[75vh] flex flex-col items-center justify-center px-4 py-16 text-center">
         <div className="max-w-md mx-auto space-y-4">
-          <span className="text-[11px] uppercase tracking-[0.25em] font-bold text-[#0F766E]">
+          <span className="text-[11px] uppercase tracking-[0.25em] font-bold text-[#B38E5D]">
             Instant Catalog
           </span>
           <h1 className="font-serif text-3xl font-bold text-[#141416]">
@@ -64,7 +64,7 @@ export default function ProductDetailPage({ params }: ProductPageProps) {
           <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3">
             <Link
               href="/shop"
-              className="w-full sm:w-auto px-6 py-3 bg-[#0F766E] text-white text-xs font-semibold uppercase tracking-wider hover:bg-[#115E59] transition-colors rounded-lg"
+              className="w-full sm:w-auto px-6 py-3 bg-[#B38E5D] text-white text-xs font-semibold uppercase tracking-wider hover:bg-[#967448] transition-colors rounded-lg"
             >
               Browse Active Catalog
             </Link>
@@ -138,7 +138,7 @@ export default function ProductDetailPage({ params }: ProductPageProps) {
               Catalog
             </Link>
             <ChevronRight className="w-3 h-3 text-gray-400 flex-shrink-0" />
-            <Link href={product.category ? `/shop/${product.category}` : "/shop"} className="hover:text-[#0F766E] truncate capitalize">
+            <Link href={product.category ? `/shop/${product.category}` : "/shop"} className="hover:text-[#B38E5D] truncate capitalize">
               {product.category ? product.category.replace(/-/g, " ") : "Catalog"}
             </Link>
             <ChevronRight className="w-3 h-3 text-gray-400 flex-shrink-0" />
@@ -162,7 +162,7 @@ export default function ProductDetailPage({ params }: ProductPageProps) {
               {(product.isBestseller || product.isEcoFriendly) && (
                 <span
                   className={`absolute top-4 left-4 text-[11px] font-semibold uppercase tracking-wider px-2.5 py-1 rounded-lg text-white ${
-                    product.isBestseller ? "bg-[#0F766E]" : "bg-emerald-700"
+                    product.isBestseller ? "bg-[#B38E5D]" : "bg-emerald-700"
                   }`}
                 >
                   {product.isBestseller ? "Bestseller" : "Eco-Friendly"}
@@ -178,7 +178,7 @@ export default function ProductDetailPage({ params }: ProductPageProps) {
                     onClick={() => setSelectedImage(idx)}
                     className={`relative w-16 h-16 bg-[#FAF8F5] p-1.5 rounded-lg border flex-shrink-0 overflow-hidden transition-colors ${
                       selectedImage === idx
-                        ? "border-teal-700"
+                        ? "border-[#B38E5D]"
                         : "border-transparent opacity-60 hover:opacity-100"
                     }`}
                   >
@@ -228,7 +228,7 @@ export default function ProductDetailPage({ params }: ProductPageProps) {
                     </span>
                   )}
                   {currentDiscount > 0 && (
-                    <span className="text-xs font-semibold text-teal-700">
+                    <span className="text-xs font-semibold text-[#967448]">
                       {currentDiscount}% off
                     </span>
                   )}
@@ -260,7 +260,7 @@ export default function ProductDetailPage({ params }: ProductPageProps) {
                       onClick={() => setSelectedColor(c.name)}
                       className={`px-3 py-1.5 rounded-lg border text-xs font-medium flex items-center gap-2 transition-colors ${
                         selectedColor === c.name
-                          ? "border-teal-700 bg-teal-50/50 text-[#141416]"
+                          ? "border-[#B38E5D] bg-[#FBF8F3] text-[#141416]"
                           : "border-[#EAE6DF] bg-white text-[#57534E] hover:border-gray-400"
                       }`}
                     >
@@ -308,7 +308,7 @@ export default function ProductDetailPage({ params }: ProductPageProps) {
                   className={`flex-1 py-3 px-5 rounded-lg text-white text-xs font-semibold uppercase tracking-wider flex items-center justify-center gap-2 transition-colors ${
                     isOutOfStock
                       ? "bg-gray-400 cursor-not-allowed"
-                      : "bg-[#0F766E] hover:bg-[#115E59]"
+                      : "bg-[#B38E5D] hover:bg-[#967448]"
                   }`}
                 >
                   <ShoppingBag className="w-4 h-4" />
@@ -321,7 +321,7 @@ export default function ProductDetailPage({ params }: ProductPageProps) {
                   className={`px-3.5 rounded-lg border flex items-center justify-center transition-colors shrink-0 ${
                     isFavorited
                       ? "border-rose-300 bg-rose-50 text-rose-600"
-                      : "border-[#EAE6DF] bg-white text-[#57534E] hover:border-[#0F766E]"
+                      : "border-[#EAE6DF] bg-white text-[#57534E] hover:border-[#B38E5D]"
                   }`}
                 >
                   <Heart className={`w-4 h-4 ${isFavorited ? "fill-rose-600" : ""}`} />
@@ -368,7 +368,7 @@ export default function ProductDetailPage({ params }: ProductPageProps) {
               onClick={() => setActiveTab("specs")}
               className={`text-xs font-semibold uppercase tracking-wider pb-2 transition-colors whitespace-nowrap ${
                 activeTab === "specs"
-                  ? "border-b-2 border-teal-700 text-[#141416]"
+                  ? "border-b-2 border-[#B38E5D] text-[#141416]"
                   : "text-[#8A8780] hover:text-[#141416]"
               }`}
             >
@@ -378,7 +378,7 @@ export default function ProductDetailPage({ params }: ProductPageProps) {
               onClick={() => setActiveTab("reviews")}
               className={`text-xs font-semibold uppercase tracking-wider pb-2 transition-colors whitespace-nowrap ${
                 activeTab === "reviews"
-                  ? "border-b-2 border-teal-700 text-[#141416]"
+                  ? "border-b-2 border-[#B38E5D] text-[#141416]"
                   : "text-[#8A8780] hover:text-[#141416]"
               }`}
             >
@@ -397,7 +397,7 @@ export default function ProductDetailPage({ params }: ProductPageProps) {
                   <ul className="space-y-2 text-sm text-[#57534E]">
                     {product.highlights.map((h, i) => (
                       <li key={i} className="flex items-start gap-2">
-                        <CheckCircle2 className="w-4 h-4 text-teal-700 flex-shrink-0 mt-0.5" />
+                        <CheckCircle2 className="w-4 h-4 text-[#967448] flex-shrink-0 mt-0.5" />
                         <span>{h}</span>
                       </li>
                     ))}
@@ -440,7 +440,7 @@ export default function ProductDetailPage({ params }: ProductPageProps) {
 
                   <button
                     onClick={() => alert("Review submission form is active. Verified customers will receive a 10% coupon!")}
-                    className="px-6 py-3 bg-[#0F766E] text-white text-xs font-semibold uppercase tracking-wider hover:bg-[#115E59] transition-colors rounded-lg"
+                    className="px-6 py-3 bg-[#B38E5D] text-white text-xs font-semibold uppercase tracking-wider hover:bg-[#967448] transition-colors rounded-lg"
                   >
                     Write a Review
                   </button>

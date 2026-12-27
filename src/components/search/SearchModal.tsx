@@ -78,7 +78,7 @@ export default function SearchModal({ isOpen, onClose }: SearchModalProps) {
           {query.trim() === "" ? (
             <div className="py-4">
               <div className="flex items-center gap-2 text-xs font-semibold text-[#706E6B] tracking-wider uppercase mb-3">
-                <TrendingUp className="w-4 h-4 text-[#0F766E]" /> Popular Searches
+                <TrendingUp className="w-4 h-4 text-[#B38E5D]" /> Popular Searches
               </div>
               <div className="flex flex-wrap gap-2">
                 {[
@@ -121,7 +121,7 @@ export default function SearchModal({ isOpen, onClose }: SearchModalProps) {
                   </div>
                   <div className="flex-1 min-w-0">
                     <div className="flex items-center gap-2">
-                      <span className="text-[11px] uppercase tracking-wider text-teal-700 font-medium">
+                      <span className="text-[11px] uppercase tracking-wider text-[#967448] font-medium">
                         {product.subCategory || (typeof product.category === "string" ? product.category.replace(/-/g, " ") : "Stationery")}
                       </span>
                       {product.isEcoFriendly && (
@@ -130,7 +130,7 @@ export default function SearchModal({ isOpen, onClose }: SearchModalProps) {
                         </span>
                       )}
                     </div>
-                    <h4 className="text-sm font-semibold text-gray-900 truncate group-hover:text-[#0F766E] transition-colors">
+                    <h4 className="text-sm font-semibold text-gray-900 truncate group-hover:text-[#B38E5D] transition-colors">
                       {product.name}
                     </h4>
                     <p className="text-xs text-gray-500 truncate">{product.shortDescription}</p>
@@ -162,7 +162,7 @@ export default function SearchModal({ isOpen, onClose }: SearchModalProps) {
           <Link
             href={`/shop?q=${encodeURIComponent(query)}`}
             onClick={onClose}
-            className="flex items-center gap-1 font-semibold text-black hover:text-[#0F766E] transition-colors"
+            className="flex items-center gap-1 font-semibold text-black hover:text-[#B38E5D] transition-colors"
           >
             <span>View all products</span>
             <ArrowRight className="w-3.5 h-3.5" />

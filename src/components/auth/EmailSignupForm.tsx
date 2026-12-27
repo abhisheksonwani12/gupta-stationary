@@ -94,7 +94,7 @@ export default function EmailSignupForm({ redirectTo, onSuccess }: EmailSignupFo
             value={name}
             onChange={(e) => setName(e.target.value)}
             placeholder="e.g. Ramesh Agrawal"
-            className="w-full pl-10 pr-3 py-3 bg-[#FAF8F5] border border-[#EAE6DF] rounded-lg text-gray-900 focus:outline-none focus:border-[#0F766E] focus:bg-white"
+            className="w-full pl-10 pr-3 py-3 bg-[#FAF8F5] border border-[#EAE6DF] rounded-lg text-gray-900 focus:outline-none focus:border-[#B38E5D] focus:bg-white"
           />
         </div>
       </div>
@@ -113,7 +113,7 @@ export default function EmailSignupForm({ redirectTo, onSuccess }: EmailSignupFo
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               placeholder="name@gmail.com"
-              className="w-full pl-10 pr-3 py-3 bg-[#FAF8F5] border border-[#EAE6DF] rounded-lg text-gray-900 focus:outline-none focus:border-[#0F766E] focus:bg-white text-[11px]"
+              className="w-full pl-10 pr-3 py-3 bg-[#FAF8F5] border border-[#EAE6DF] rounded-lg text-gray-900 focus:outline-none focus:border-[#B38E5D] focus:bg-white text-[11px]"
             />
           </div>
         </div>
@@ -131,7 +131,7 @@ export default function EmailSignupForm({ redirectTo, onSuccess }: EmailSignupFo
               value={phone}
               onChange={(e) => setPhone(e.target.value.replace(/[^0-9]/g, ""))}
               placeholder="9827100000"
-              className="w-full pl-10 pr-3 py-3 bg-[#FAF8F5] border border-[#EAE6DF] rounded-lg text-gray-900 focus:outline-none focus:border-[#0F766E] focus:bg-white font-mono text-[11px]"
+              className="w-full pl-10 pr-3 py-3 bg-[#FAF8F5] border border-[#EAE6DF] rounded-lg text-gray-900 focus:outline-none focus:border-[#B38E5D] focus:bg-white font-mono text-[11px]"
             />
           </div>
         </div>
@@ -151,7 +151,7 @@ export default function EmailSignupForm({ redirectTo, onSuccess }: EmailSignupFo
             value={password}
             onChange={(e) => setPassword(e.target.value)}
             placeholder="••••••••"
-            className="w-full pl-10 pr-10 py-3 bg-[#FAF8F5] border border-[#EAE6DF] rounded-lg text-gray-900 focus:outline-none focus:border-[#0F766E] focus:bg-white"
+            className="w-full pl-10 pr-10 py-3 bg-[#FAF8F5] border border-[#EAE6DF] rounded-lg text-gray-900 focus:outline-none focus:border-[#B38E5D] focus:bg-white"
           />
           <button
             type="button"
@@ -195,7 +195,7 @@ export default function EmailSignupForm({ redirectTo, onSuccess }: EmailSignupFo
                 value={companyName}
                 onChange={(e) => setCompanyName(e.target.value)}
                 placeholder="e.g. DPS Raipur or Hira Group"
-                className="w-full p-2 bg-white border border-[#EAE6DF] rounded-lg text-xs focus:outline-none focus:border-[#0F766E]"
+                className="w-full p-2 bg-white border border-[#EAE6DF] rounded-lg text-xs focus:outline-none focus:border-[#B38E5D]"
               />
             </div>
             <div>
@@ -207,7 +207,7 @@ export default function EmailSignupForm({ redirectTo, onSuccess }: EmailSignupFo
                 value={gstNumber}
                 onChange={(e) => setGstNumber(e.target.value.toUpperCase())}
                 placeholder="22AAAAA0000A1Z5"
-                className="w-full p-2 bg-white border border-[#EAE6DF] rounded-lg font-mono text-xs uppercase focus:outline-none focus:border-[#0F766E]"
+                className="w-full p-2 bg-white border border-[#EAE6DF] rounded-lg font-mono text-xs uppercase focus:outline-none focus:border-[#B38E5D]"
               />
             </div>
           </div>
@@ -239,7 +239,7 @@ export default function EmailSignupForm({ redirectTo, onSuccess }: EmailSignupFo
       <button
         type="submit"
         disabled={loading}
-        className="w-full py-3.5 bg-[#0F766E] hover:bg-[#115E59] text-white text-xs font-bold uppercase tracking-widest transition-colors flex items-center justify-center gap-2 shadow-sm disabled:opacity-50 rounded-lg"
+        className="w-full py-3.5 bg-[#B38E5D] hover:bg-[#967448] text-white text-xs font-bold uppercase tracking-widest transition-colors flex items-center justify-center gap-2 shadow-sm disabled:opacity-50 rounded-lg"
       >
         <span>{loading ? "Creating Account..." : "Create Account & Get 100 Reward Points"}</span>
         <ArrowRight className="w-4 h-4" />

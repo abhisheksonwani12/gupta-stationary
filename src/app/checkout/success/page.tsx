@@ -34,7 +34,7 @@ function OrderSuccessContent() {
   };
 
   return (
-    <div className="bg-[#FAF8F5] min-h-screen py-12 sm:py-20 selection:bg-[#0F766E] selection:text-white">
+    <div className="bg-[#FAF8F5] min-h-screen py-12 sm:py-20 selection:bg-[#B38E5D] selection:text-white">
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="bg-white border border-[#EAE6DF] p-8 sm:p-12 shadow-soft space-y-8">
           {/* Top Success Icon & Heading */}
@@ -154,7 +154,7 @@ function OrderSuccessContent() {
           {order?.shippingAddress && (
             <div className="p-4 bg-white border border-[#EAE6DF] text-xs space-y-1">
               <span className="font-bold uppercase tracking-wider text-gray-700 block flex items-center gap-1.5">
-                <MapPin className="w-3.5 h-3.5 text-[#0F766E]" />
+                <MapPin className="w-3.5 h-3.5 text-[#B38E5D]" />
                 <span>Delivery Address:</span>
               </span>
               <p className="text-gray-900 font-medium">
@@ -177,7 +177,7 @@ function OrderSuccessContent() {
             </button>
             <Link
               href={order ? `/track-order?id=${order.id}` : "/track-order"}
-              className="flex-1 py-3.5 bg-[#0F766E] text-white text-xs font-semibold uppercase tracking-wider hover:bg-[#115E59] transition-colors flex items-center justify-center gap-2 text-center rounded-lg"
+              className="flex-1 py-3.5 bg-[#B38E5D] text-white text-xs font-semibold uppercase tracking-wider hover:bg-[#967448] transition-colors flex items-center justify-center gap-2 text-center rounded-lg"
             >
               <Package className="w-4 h-4" />
               <span>Track Live Delivery Status</span>
@@ -191,7 +191,7 @@ function OrderSuccessContent() {
             </h4>
             <ul className="space-y-2 text-gray-600">
               <li className="flex items-center gap-2">
-                <Truck className="w-4 h-4 text-[#0F766E]" />
+                <Truck className="w-4 h-4 text-[#B38E5D]" />
                 <span>Our Raipur logistics hub is packing and conducting Quality Checks on your items.</span>
               </li>
               <li className="flex items-center gap-2">
@@ -199,7 +199,7 @@ function OrderSuccessContent() {
                 <span>Live dispatch notifications and courier tracking have been sent to your registered phone number.</span>
               </li>
               <li className="flex items-center gap-2">
-                <Phone className="w-4 h-4 text-[#0F766E]" />
+                <Phone className="w-4 h-4 text-[#B38E5D]" />
                 <span>Have a question? WhatsApp or call our Raipur helpline at <strong>+91 8839715995</strong>.</span>
               </li>
             </ul>
@@ -215,7 +215,7 @@ export default function OrderSuccessPage() {
     <Suspense
       fallback={
         <div className="min-h-screen bg-[#FAF8F5] flex items-center justify-center">
-          <div className="w-8 h-8 border-2 border-[#0F766E] border-t-transparent rounded-full animate-spin" />
+          <div className="w-8 h-8 border-2 border-[#B38E5D] border-t-transparent rounded-full animate-spin" />
         </div>
       }
     >

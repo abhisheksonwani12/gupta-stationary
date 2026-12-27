@@ -16,11 +16,11 @@ const HERO_SLIDES = [
     image: "/images/hero/hero-single-pen.jpg",
     itemLabel: "Featured: Mastercraft Fountain Pen",
     icon: PenTool,
-    bgClass: "bg-[#F0FDFA]",
-    pillClass: "bg-white border-teal-200 text-teal-800",
-    dotClass: "bg-teal-600",
-    ctaClass: "bg-[#0F766E] hover:bg-[#115E59]",
-    progressClass: "bg-[#0F766E]",
+    bgClass: "bg-[#FBF8F3]",
+    pillClass: "bg-white border-[#EDD9BE] text-[#7A5D38]",
+    dotClass: "bg-[#B38E5D]",
+    ctaClass: "bg-[#B38E5D] hover:bg-[#967448]",
+    progressClass: "bg-[#B38E5D]",
   },
   {
     id: 2,
@@ -35,8 +35,8 @@ const HERO_SLIDES = [
     bgClass: "bg-[#FFFBEB]",
     pillClass: "bg-white border-amber-200 text-amber-800",
     dotClass: "bg-amber-600",
-    ctaClass: "bg-[#0F766E] hover:bg-[#115E59]",
-    progressClass: "bg-[#0F766E]",
+    ctaClass: "bg-[#B38E5D] hover:bg-[#967448]",
+    progressClass: "bg-[#B38E5D]",
   },
   {
     id: 3,
@@ -48,11 +48,11 @@ const HERO_SLIDES = [
     image: "/images/hero/hero-single-seedpencil.jpg",
     itemLabel: "Featured: Plantable Seed Pencil",
     icon: Leaf,
-    bgClass: "bg-[#ECFDF5]",
-    pillClass: "bg-white border-emerald-200 text-emerald-800",
-    dotClass: "bg-emerald-600",
-    ctaClass: "bg-[#0F766E] hover:bg-[#115E59]",
-    progressClass: "bg-[#0F766E]",
+    bgClass: "bg-[#FAF8F5]",
+    pillClass: "bg-white border-[#EDD9BE] text-[#7A5D38]",
+    dotClass: "bg-[#B38E5D]",
+    ctaClass: "bg-[#B38E5D] hover:bg-[#967448]",
+    progressClass: "bg-[#B38E5D]",
   },
 ];
 
@@ -154,7 +154,7 @@ export default function HeroSlider() {
             </Link>
             <Link
               href={slide.ctaSecondary.link}
-              className="px-6 py-3.5 bg-white/80 backdrop-blur-sm border border-[#EAE6DF] text-[#18181B] hover:border-teal-600 hover:text-teal-700 text-xs font-semibold tracking-wider uppercase transition-all duration-200 rounded-lg shadow-xs"
+              className="px-6 py-3.5 bg-white/80 backdrop-blur-sm border border-[#EAE6DF] text-[#18181B] hover:border-[#B38E5D] hover:text-[#967448] text-xs font-semibold tracking-wider uppercase transition-all duration-200 rounded-lg shadow-xs"
             >
               {slide.ctaSecondary.text}
             </Link>
@@ -168,7 +168,7 @@ export default function HeroSlider() {
           type="button"
           onClick={prevSlide}
           aria-label="Previous slide"
-          className="p-1 text-[#57534E] hover:text-[#0F766E] transition-colors rounded-lg"
+          className="p-1 text-[#57534E] hover:text-[#B38E5D] transition-colors rounded-lg"
         >
           <ChevronLeft className="w-3.5 h-3.5" />
         </button>
@@ -183,7 +183,7 @@ export default function HeroSlider() {
               onClick={() => setCurrentSlide(idx)}
               aria-label={`Slide ${idx + 1}`}
               className={`h-1.5 rounded-full transition-all duration-300 cursor-pointer ${
-                idx === currentSlide ? "w-5 bg-[#0F766E]" : "w-1.5 bg-[#D4D2CD] hover:bg-[#9A9890]"
+                idx === currentSlide ? "w-5 bg-[#B38E5D]" : "w-1.5 bg-[#D4D2CD] hover:bg-[#9A9890]"
               }`}
             />
           ))}
@@ -192,7 +192,7 @@ export default function HeroSlider() {
           type="button"
           onClick={nextSlide}
           aria-label="Next slide"
-          className="p-1 text-[#57534E] hover:text-[#0F766E] transition-colors rounded-lg"
+          className="p-1 text-[#57534E] hover:text-[#B38E5D] transition-colors rounded-lg"
         >
           <ChevronRight className="w-3.5 h-3.5" />
         </button>
@@ -201,7 +201,7 @@ export default function HeroSlider() {
           type="button"
           onClick={() => setIsPaused((p) => !p)}
           aria-label={isPaused ? "Play slideshow" : "Pause slideshow"}
-          className="p-1 text-[#57534E] hover:text-[#0F766E] transition-colors rounded-lg"
+          className="p-1 text-[#57534E] hover:text-[#B38E5D] transition-colors rounded-lg"
         >
           {isPaused ? <Play className="w-3 h-3" /> : <Pause className="w-3 h-3" />}
         </button>

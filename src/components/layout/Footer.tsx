@@ -45,11 +45,11 @@ export default function Footer() {
           <div className="lg:col-span-2 space-y-4">
             <div className="space-y-2">
               <Link href="/" className="inline-block group">
-                <span className="text-2xl sm:text-3xl font-bold tracking-[-0.03em] text-[#141416] leading-none group-hover:text-teal-700 transition-colors">
+                <span className="text-2xl sm:text-3xl font-bold tracking-[-0.03em] text-[#141416] leading-none group-hover:text-[#967448] transition-colors">
                   Instant Stationary
                 </span>
               </Link>
-              <p className="text-[10px] uppercase tracking-[0.25em] text-teal-700 font-semibold">
+              <p className="text-[10px] uppercase tracking-[0.25em] text-[#967448] font-semibold">
                 Fast Dispatch • Raipur & Pan-India
               </p>
             </div>
@@ -63,14 +63,14 @@ export default function Footer() {
                 <span>Mowa, Dubey Colony, Near Durga Temple, Raipur, CG - 492001</span>
               </div>
               <div className="flex items-center gap-2.5">
-                <Phone className="w-4 h-4 text-teal-700 flex-shrink-0" />
-                <a href="tel:8839715995" className="hover:text-teal-700 transition-colors">
+                <Phone className="w-4 h-4 text-[#967448] flex-shrink-0" />
+                <a href="tel:8839715995" className="hover:text-[#967448] transition-colors">
                   +91 8839715995 (Phone & WhatsApp)
                 </a>
               </div>
               <div className="flex items-center gap-2.5">
                 <Mail className="w-4 h-4 text-amber-600 flex-shrink-0" />
-                <a href="mailto:support@instantstationary.com" className="hover:text-teal-700 transition-colors">
+                <a href="mailto:support@instantstationary.com" className="hover:text-[#967448] transition-colors">
                   support@instantstationary.com
                 </a>
               </div>
@@ -83,37 +83,37 @@ export default function Footer() {
 
           {/* Column 2: Quick Links */}
           <div className="space-y-3">
-            <h4 className="text-xs font-bold uppercase tracking-luxury text-teal-700">
+            <h4 className="text-xs font-bold uppercase tracking-luxury text-[#967448]">
               Explore Catalog
             </h4>
             <ul className="space-y-2 text-xs text-[#57534E]">
               <li>
-                <Link href="/shop" className="hover:text-teal-700 transition-colors">
+                <Link href="/shop" className="hover:text-[#967448] transition-colors">
                   All Products
                 </Link>
               </li>
               <li>
-                <Link href="/shop/pens-pencils" className="hover:text-teal-700 transition-colors">
+                <Link href="/shop/pens-pencils" className="hover:text-[#967448] transition-colors">
                   Pens & Pencils
                 </Link>
               </li>
               <li>
-                <Link href="/shop/notebooks-notepads" className="hover:text-teal-700 transition-colors">
+                <Link href="/shop/notebooks-notepads" className="hover:text-[#967448] transition-colors">
                   Notebooks & Planners
                 </Link>
               </li>
               <li>
-                <Link href="/shop/copier-paper" className="hover:text-teal-700 transition-colors">
+                <Link href="/shop/copier-paper" className="hover:text-[#967448] transition-colors">
                   A4 Copy & Cardstock
                 </Link>
               </li>
               <li>
-                <Link href="/shop/office-stationery" className="hover:text-teal-700 transition-colors">
+                <Link href="/shop/office-stationery" className="hover:text-[#967448] transition-colors">
                   Office Supplies
                 </Link>
               </li>
               <li>
-                <Link href="/shop/notebooks-notepads" className="hover:text-teal-700 transition-colors">
+                <Link href="/shop/notebooks-notepads" className="hover:text-[#967448] transition-colors">
                   School & Geometry
                 </Link>
               </li>
@@ -127,47 +127,47 @@ export default function Footer() {
 
           {/* Column 3: Customer Service & Bulk */}
           <div className="space-y-3">
-            <h4 className="text-xs font-bold uppercase tracking-luxury text-[#0F766E]">
+            <h4 className="text-xs font-bold uppercase tracking-luxury text-[#B38E5D]">
               Wholesale & Support
             </h4>
             <ul className="space-y-2 text-xs text-[#57534E]">
               <li>
-                <Link href="/bulk-orders" className="hover:text-teal-700 transition-colors font-semibold text-[#18181B]">
+                <Link href="/bulk-orders" className="hover:text-[#967448] transition-colors font-semibold text-[#18181B]">
                   Wholesale & Bulk Orders
                 </Link>
               </li>
               <li>
-                <Link href="/about" className="hover:text-teal-700 transition-colors">
+                <Link href="/about" className="hover:text-[#967448] transition-colors">
                   Our 33-Year Story
                 </Link>
               </li>
               <li>
-                <Link href="/testimonials" className="hover:text-teal-700 transition-colors">
+                <Link href="/testimonials" className="hover:text-[#967448] transition-colors">
                   Customer Reviews
                 </Link>
               </li>
               <li>
-                <Link href="/blog" className="hover:text-teal-700 transition-colors">
+                <Link href="/blog" className="hover:text-[#967448] transition-colors">
                   Articles & Guides
                 </Link>
               </li>
               <li>
-                <Link href="/faq" className="hover:text-teal-700 transition-colors">
+                <Link href="/faq" className="hover:text-[#967448] transition-colors">
                   Frequently Asked Questions
                 </Link>
               </li>
               <li>
-                <Link href="/contact" className="hover:text-teal-700 transition-colors">
+                <Link href="/contact" className="hover:text-[#967448] transition-colors">
                   Contact & Store Location
                 </Link>
               </li>
               <li>
-                <Link href="/account" className="hover:text-teal-700 transition-colors">
+                <Link href="/account" className="hover:text-[#967448] transition-colors">
                   User Account & Orders
                 </Link>
               </li>
               <li>
-                <Link href="/track-order" className="hover:text-amber-800 transition-colors text-[#0F766E] font-semibold">
+                <Link href="/track-order" className="hover:text-amber-800 transition-colors text-[#B38E5D] font-semibold">
                   Track Your Order
                 </Link>
               </li>
@@ -176,7 +176,7 @@ export default function Footer() {
 
           {/* Column 4: Newsletter & Exclusive Offers */}
           <div className="space-y-3">
-            <h4 className="text-xs font-bold uppercase tracking-luxury text-[#0F766E]">
+            <h4 className="text-xs font-bold uppercase tracking-luxury text-[#B38E5D]">
               Stay Updated
             </h4>
             <p className="text-xs text-[#57534E]">
@@ -201,7 +201,7 @@ export default function Footer() {
                   />
                   <button
                     type="submit"
-                    className="bg-[#0F766E] text-white px-3.5 py-2.5 hover:bg-[#115E59] transition-colors flex items-center justify-center rounded-lg"
+                    className="bg-[#B38E5D] text-white px-3.5 py-2.5 hover:bg-[#967448] transition-colors flex items-center justify-center rounded-lg"
                     aria-label="Subscribe"
                   >
                     <Send className="w-3.5 h-3.5" />
@@ -229,23 +229,23 @@ export default function Footer() {
         {/* Legal Links & Policies */}
         <div className="mt-12 pt-8 border-t border-[#EAE6DF] flex flex-wrap items-center justify-between gap-4 text-[11px] text-[#78716C]">
           <div className="flex flex-wrap items-center gap-4">
-            <Link href="/privacy-policy" className="hover:text-teal-700 transition-colors">
+            <Link href="/privacy-policy" className="hover:text-[#967448] transition-colors">
               Privacy Policy
             </Link>
             <span>•</span>
-            <Link href="/terms-and-conditions" className="hover:text-teal-700 transition-colors">
+            <Link href="/terms-and-conditions" className="hover:text-[#967448] transition-colors">
               Terms & Conditions
             </Link>
             <span>•</span>
-            <Link href="/shipping-policy" className="hover:text-teal-700 transition-colors">
+            <Link href="/shipping-policy" className="hover:text-[#967448] transition-colors">
               Shipping & Delivery Policy
             </Link>
             <span>•</span>
-            <Link href="/return-policy" className="hover:text-teal-700 transition-colors">
+            <Link href="/return-policy" className="hover:text-[#967448] transition-colors">
               Return & Refund Policy
             </Link>
             <span>•</span>
-            <Link href="/cancellation-policy" className="hover:text-teal-700 transition-colors">
+            <Link href="/cancellation-policy" className="hover:text-[#967448] transition-colors">
               Cancellation Policy
             </Link>
           </div>
@@ -262,11 +262,11 @@ export default function Footer() {
           </div>
           <div className="text-[10px]">
             Protected by reCAPTCHA ·{" "}
-            <a href="https://policies.google.com/privacy" target="_blank" rel="noreferrer" className="underline hover:text-teal-700">
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noreferrer" className="underline hover:text-[#967448]">
               Privacy
             </a>{" "}
             ·{" "}
-            <a href="https://policies.google.com/terms" target="_blank" rel="noreferrer" className="underline hover:text-teal-700">
+            <a href="https://policies.google.com/terms" target="_blank" rel="noreferrer" className="underline hover:text-[#967448]">
               Terms
             </a>
           </div>

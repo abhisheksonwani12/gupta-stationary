@@ -38,8 +38,8 @@ export default function BestsellersCarousel() {
               onClick={() => setActiveTab("bestsellers")}
               className={`px-4 py-1.5 text-xs font-semibold rounded-lg transition-colors whitespace-nowrap ${
                 activeTab === "bestsellers"
-                  ? "bg-[#0F766E] text-white shadow-sm"
-                  : "bg-white text-[#57534E] hover:text-teal-800 border border-[#EAE6DF] hover:border-teal-200"
+                  ? "bg-[#B38E5D] text-white shadow-sm"
+                  : "bg-white text-[#57534E] hover:text-[#7A5D38] border border-[#EAE6DF] hover:border-[#EDD9BE]"
               }`}
             >
               Top Bestsellers
@@ -48,8 +48,8 @@ export default function BestsellersCarousel() {
               onClick={() => setActiveTab("eco")}
               className={`px-4 py-1.5 text-xs font-semibold rounded-lg transition-colors whitespace-nowrap ${
                 activeTab === "eco"
-                  ? "bg-[#0F766E] text-white shadow-sm"
-                  : "bg-white text-[#57534E] hover:text-[#0F766E] border border-[#EAE6DF] hover:border-[#0F766E]/40"
+                  ? "bg-[#B38E5D] text-white shadow-sm"
+                  : "bg-white text-[#57534E] hover:text-[#B38E5D] border border-[#EAE6DF] hover:border-[#B38E5D]/40"
               }`}
             >
               Eco-Friendly
@@ -58,8 +58,8 @@ export default function BestsellersCarousel() {
               onClick={() => setActiveTab("all")}
               className={`px-4 py-1.5 text-xs font-semibold rounded-lg transition-colors whitespace-nowrap ${
                 activeTab === "all"
-                  ? "bg-[#0F766E] text-white shadow-sm"
-                  : "bg-white text-[#57534E] hover:text-[#0F766E] border border-[#EAE6DF] hover:border-[#0F766E]/40"
+                  ? "bg-[#B38E5D] text-white shadow-sm"
+                  : "bg-white text-[#57534E] hover:text-[#B38E5D] border border-[#EAE6DF] hover:border-[#B38E5D]/40"
               }`}
             >
               All Essentials
@@ -78,7 +78,7 @@ export default function BestsellersCarousel() {
         <div className="mt-12 text-center">
           <Link
             href="/shop"
-            className="inline-flex items-center gap-2 px-7 py-3.5 bg-[#0F766E] hover:bg-[#115E59] text-white text-xs font-semibold uppercase tracking-wider transition-colors rounded-lg shadow-sm"
+            className="inline-flex items-center gap-2 px-7 py-3.5 bg-[#B38E5D] hover:bg-[#967448] text-white text-xs font-semibold uppercase tracking-wider transition-colors rounded-lg shadow-sm"
           >
             <span>Browse Full {liveList.length} Products Catalog</span>
             <ArrowRight className="w-3.5 h-3.5" />
