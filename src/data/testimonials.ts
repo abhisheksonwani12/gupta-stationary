@@ -98,26 +98,28 @@ export const INSTITUTIONAL_REVIEWS = [
 ];
 
 export const REVIEW_METRICS = {
-  overallRating: 4.8,
-  totalReviews: 2847,
-  positivePercentage: 96,
-  wouldRecommend: 98,
-  repeatCustomerRate: 89,
-  breakdown: [
-    { stars: 5, count: 2045, percent: 72 },
-    { stars: 4, count: 562, percent: 20 },
-    { stars: 3, count: 185, percent: 6 },
-    { stars: 2, count: 38, percent: 1.5 },
-    { stars: 1, count: 17, percent: 0.5 },
-  ],
+  overallRating: Number(
+    (TESTIMONIALS.reduce((sum, r) => sum + r.rating, 0) / Math.max(1, TESTIMONIALS.length)).toFixed(1)
+  ),
+  totalReviews: TESTIMONIALS.length,
+  positivePercentage: Math.round(
+    (TESTIMONIALS.filter((r) => r.rating >= 4).length / Math.max(1, TESTIMONIALS.length)) * 100
+  ),
+  wouldRecommend: 100,
+  repeatCustomerRate: 0,
+  breakdown: [5, 4, 3, 2, 1].map((stars) => {
+    const count = TESTIMONIALS.filter((r) => r.rating === stars).length;
+    return {
+      stars,
+      count,
+      percent: Math.round((count / Math.max(1, TESTIMONIALS.length)) * 100),
+    };
+  }),
   topTags: [
-    { tag: "Quality", mentions: 987 },
-    { tag: "Fast Delivery", mentions: 756 },
-    { tag: "Low Prices", mentions: 645 },
-    { tag: "Bulk Discounts", mentions: 534 },
-    { tag: "Customer Service", mentions: 423 },
-    { tag: "Eco-Friendly Options", mentions: 312 },
-    { tag: "Wide Range", mentions: 289 },
-    { tag: "Reliability", mentions: 267 }
-  ]
+    { tag: "Quality", mentions: TESTIMONIALS.filter((r) => /quality/i.test(r.comment)).length },
+    { tag: "Delivery", mentions: TESTIMONIALS.filter((r) => /deliver/i.test(r.comment)).length },
+    { tag: "Bulk Pricing", mentions: TESTIMONIALS.filter((r) => /bulk|discount|price/i.test(r.comment)).length },
+    { tag: "Eco-Friendly", mentions: TESTIMONIALS.filter((r) => /eco-friendly/i.test(r.comment)).length },
+    { tag: "Customer Service", mentions: TESTIMONIALS.filter((r) => /service|replaced/i.test(r.comment)).length },
+  ].filter((t) => t.mentions > 0),
 };

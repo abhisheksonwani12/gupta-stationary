@@ -36,8 +36,8 @@ export default function ReviewsSection() {
             {[...Array(5)].map((_, i) => (
               <Star key={i} className="w-4 h-4 fill-amber-400" />
             ))}
-            <span className="text-xs font-bold text-gray-900 ml-1">4.8 / 5</span>
-            <span className="text-xs text-gray-500">({REVIEW_METRICS.totalReviews}+ Verified Customer Reviews)</span>
+            <span className="text-xs font-bold text-gray-900 ml-1">{REVIEW_METRICS.overallRating} / 5</span>
+            <span className="text-xs text-gray-500">({TESTIMONIALS.length} Customer Reviews)</span>
           </div>
 
           <h2 className="font-serif text-2xl sm:text-3xl font-bold tracking-tight text-[#141416]">
@@ -131,7 +131,7 @@ export default function ReviewsSection() {
             href="/testimonials"
             className="text-xs font-bold uppercase tracking-luxury text-[#0F766E] hover:text-[#115E59] transition-colors border-b border-[#0F766E]/40 pb-1"
           >
-            Read All 2,847+ Customer Reviews & Ratings →
+            Read All {TESTIMONIALS.length} Reviews →
           </Link>
         </div>
       </ScrollReveal>

@@ -143,7 +143,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link href="/testimonials" className="hover:text-teal-700 transition-colors">
-                  Reviews & Ratings (4.8/5)
+                  Customer Reviews
                 </Link>
               </li>
               <li>
