@@ -1,7 +1,7 @@
 import React from "react";
 import { BulkTier } from "@/types";
 import { formatPrice } from "@/lib/utils";
-import { CheckCircle, Zap } from "lucide-react";
+import { CheckCircle } from "lucide-react";
 
 interface BulkPricingTableProps {
   bulkPricing: BulkTier[];
@@ -17,30 +17,26 @@ export default function BulkPricingTable({
   if (!bulkPricing || bulkPricing.length <= 1) return null;
 
   return (
-    <div className="border border-[#E8E3DA] bg-[#FAF8F5] p-4 sm:p-5 my-4">
+    <div className="border border-[#EAE6DF] rounded-xl bg-[#FAF8F5]/70 p-4 mt-2">
       <div className="flex items-center justify-between mb-3">
-        <div className="flex items-center gap-2">
-          <Zap className="w-4 h-4 text-[#B38E5D]" />
-          <h4 className="text-xs font-bold uppercase tracking-wider text-[#1C1C1C]">
-            Bulk / Wholesale Volume Pricing
-          </h4>
-        </div>
-        <span className="text-[11px] text-emerald-800 font-semibold bg-emerald-100 px-2 py-0.5">
-          Save up to {bulkPricing[bulkPricing.length - 1].discountPercent}%
+        <h4 className="text-xs font-semibold text-[#18181B]">
+          Volume pricing
+        </h4>
+        <span className="text-[11px] text-teal-700 font-medium">
+          Up to {bulkPricing[bulkPricing.length - 1].discountPercent}% off
         </span>
       </div>
 
       <div className="overflow-x-auto">
-        <table className="w-full text-left text-xs">
+        <table className="w-full text-left text-xs tabular-nums">
           <thead>
-            <tr className="border-b border-[#E8E3DA] text-gray-500 font-semibold">
-              <th className="pb-2">Quantity</th>
+            <tr className="border-b border-[#EAE6DF] text-[#78716C] font-medium">
+              <th className="pb-2">Qty</th>
               <th className="pb-2">Discount</th>
-              <th className="pb-2">Price per Unit</th>
-              <th className="pb-2 text-right">Tier Status</th>
+              <th className="pb-2 text-right">Per unit</th>
             </tr>
           </thead>
-          <tbody className="divide-y divide-[#E8E3DA]/60">
+          <tbody className="divide-y divide-[#EAE6DF]/60">
             {bulkPricing.map((tier, idx) => {
               const isActive =
                 currentQuantity >= tier.minQty &&
@@ -51,40 +47,28 @@ export default function BulkPricingTable({
                   key={idx}
                   onClick={() => onSelectTier && onSelectTier(tier.minQty)}
                   className={`transition-colors cursor-pointer ${
-                    isActive ? "bg-white font-bold text-black" : "text-gray-700 hover:bg-white/60"
+                    isActive
+                      ? "bg-teal-50/70 font-semibold text-[#141416]"
+                      : "text-[#57534E] hover:bg-white/70"
                   }`}
                 >
-                  <td className="py-2.5 flex items-center gap-1.5">
-                    {isActive && <CheckCircle className="w-3.5 h-3.5 text-emerald-600" />}
+                  <td className="py-2 flex items-center gap-1.5">
+                    {isActive && <CheckCircle className="w-3.5 h-3.5 text-teal-700" />}
                     <span>
-                      {tier.maxQty ? `${tier.minQty} - ${tier.maxQty} units` : `${tier.minQty}+ units`}
+                      {tier.maxQty ? `${tier.minQty}–${tier.maxQty}` : `${tier.minQty}+`}
                     </span>
                   </td>
-                  <td className="py-2.5">
+                  <td className="py-2">
                     {tier.discountPercent > 0 ? (
-                      <span className="text-emerald-700 font-bold">
-                        {tier.discountPercent}% OFF
+                      <span className="text-emerald-700 font-medium">
+                        {tier.discountPercent}% off
                       </span>
                     ) : (
-                      <span className="text-gray-400">Retail Rate</span>
+                      <span className="text-[#A09D96]">Standard</span>
                     )}
                   </td>
-                  <td className="py-2.5">
-                    <span className="text-[#1C1C1C] font-semibold">
-                      {formatPrice(tier.pricePerUnit)}
-                    </span>
-                    <span className="text-[10px] text-gray-400"> / unit</span>
-                  </td>
-                  <td className="py-2.5 text-right">
-                    {isActive ? (
-                      <span className="text-[10px] bg-[#1C1C1C] text-white px-2 py-0.5 uppercase tracking-wider">
-                        Active Tier
-                      </span>
-                    ) : (
-                      <span className="text-[11px] text-gray-400 hover:text-black">
-                        Select {tier.minQty}
-                      </span>
-                    )}
+                  <td className="py-2 text-right font-semibold text-[#141416]">
+                    {formatPrice(tier.pricePerUnit)}
                   </td>
                 </tr>
               );
@@ -92,9 +76,6 @@ export default function BulkPricingTable({
           </tbody>
         </table>
       </div>
-      <p className="text-[11px] text-gray-500 mt-3 italic">
-        * Bulk discounts apply automatically at cart. For 500+ units, contact us for custom institution rates.
-      </p>
     </div>
   );
 }
