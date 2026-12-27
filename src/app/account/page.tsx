@@ -112,14 +112,14 @@ function AccountDashboardContent() {
     <div className="bg-[#FAF8F5] min-h-screen py-10 sm:py-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Welcome Top Banner */}
-        <div className="bg-white border border-[#E8E3DA] p-6 sm:p-8 mb-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 shadow-soft">
+        <div className="bg-white border border-[#EAE6DF] p-6 sm:p-8 mb-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 shadow-soft">
           <div className="flex items-center gap-4">
-            <div className="w-14 h-14 rounded-full bg-[#1C1C1C] border-2 border-[#B38E5D] text-white flex items-center justify-center font-serif font-bold text-lg shrink-0">
+            <div className="w-14 h-14 rounded-full bg-[#141416] border-2 border-[#0F766E] text-white flex items-center justify-center font-serif font-bold text-lg shrink-0">
               {user.name.slice(0, 2).toUpperCase()}
             </div>
             <div>
               <div className="flex items-center gap-2">
-                <span className="text-[10px] uppercase font-bold text-[#B38E5D] tracking-widest">
+                <span className="text-[10px] uppercase font-bold text-[#0F766E] tracking-widest">
                   {user.role === "wholesale_partner" ? "Wholesale Partner" : "Verified Customer"}
                 </span>
                 <span className="text-[9px] bg-gray-100 text-gray-600 px-1.5 py-0.5 rounded capitalize">
@@ -137,7 +137,7 @@ function AccountDashboardContent() {
           </div>
 
           <div className="flex items-center gap-3">
-            <div className="bg-[#FAF8F5] border border-[#E8E3DA] px-4 py-2 text-center text-xs">
+            <div className="bg-[#FAF8F5] border border-[#EAE6DF] px-4 py-2 text-center text-xs">
               <div className="font-bold text-gray-900">{user.loyaltyPoints}</div>
               <div className="text-[10px] text-gray-500 uppercase">Loyalty Pts</div>
             </div>
@@ -147,7 +147,7 @@ function AccountDashboardContent() {
             </div>
             <button
               onClick={logout}
-              className="p-2 border border-[#E8E3DA] text-gray-600 hover:text-black hover:bg-gray-100"
+              className="p-2 border border-[#EAE6DF] text-gray-600 hover:text-black hover:bg-gray-100"
               title="Sign Out"
             >
               <LogOut className="w-4 h-4" />
@@ -158,7 +158,7 @@ function AccountDashboardContent() {
         {/* 2-Column Dashboard Layout */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           {/* Sidebar Nav */}
-          <div className="lg:col-span-3 bg-white border border-[#E8E3DA] p-4 space-y-1 text-xs font-semibold">
+          <div className="lg:col-span-3 bg-white border border-[#EAE6DF] p-4 space-y-1 text-xs font-semibold">
             {[
               { id: "orders", label: "Order History", icon: Package, count: userOrders.length },
               { id: "wishlist", label: "Saved Wishlist", icon: Heart, count: wishlist.length },
@@ -174,7 +174,7 @@ function AccountDashboardContent() {
                   onClick={() => setActiveTab(tab.id)}
                   className={`w-full flex items-center justify-between p-3 rounded-none transition-colors ${
                     activeTab === tab.id
-                      ? "bg-[#1C1C1C] text-white"
+                      ? "bg-[#141416] text-white"
                       : "text-gray-700 hover:bg-[#FAF8F5]"
                   }`}
                 >
@@ -202,11 +202,11 @@ function AccountDashboardContent() {
           </div>
 
           {/* Main Tab Content */}
-          <div className="lg:col-span-9 bg-white border border-[#E8E3DA] p-6 sm:p-8 min-h-[500px]">
+          <div className="lg:col-span-9 bg-white border border-[#EAE6DF] p-6 sm:p-8 min-h-[500px]">
             {/* Tab 1: Orders */}
             {activeTab === "orders" && (
               <div className="space-y-6">
-                <div className="flex items-center justify-between border-b border-[#E8E3DA] pb-4">
+                <div className="flex items-center justify-between border-b border-[#EAE6DF] pb-4">
                   <h3 className="font-serif text-lg font-bold uppercase text-gray-900">
                     Your Orders & Fulfillment Tracking
                   </h3>
@@ -224,7 +224,7 @@ function AccountDashboardContent() {
                       </p>
                       <Link
                         href="/shop"
-                        className="inline-block mt-2 px-6 py-2.5 bg-[#1C1C1C] hover:bg-[#B38E5D] text-white font-bold uppercase tracking-wider text-[11px] transition-colors"
+                        className="inline-block mt-2 px-6 py-2.5 bg-[#141416] hover:bg-[#0F766E] text-white font-bold uppercase tracking-wider text-[11px] transition-colors"
                       >
                         Explore Stationery Catalog →
                       </Link>
@@ -233,7 +233,7 @@ function AccountDashboardContent() {
                     userOrders.map((o) => (
                       <div
                         key={o.id}
-                        className="border border-[#E8E3DA] p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-[#FAF8F5] hover:bg-white transition-colors"
+                        className="border border-[#EAE6DF] p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-[#FAF8F5] hover:bg-white transition-colors"
                       >
                         <div className="space-y-1 text-xs">
                           <div className="flex items-center gap-3">
@@ -271,14 +271,14 @@ function AccountDashboardContent() {
                           <div className="flex gap-2">
                             <Link
                               href={`/track-order?id=${o.id}`}
-                              className="px-3 py-1.5 border border-[#1C1C1C] text-[#1C1C1C] hover:bg-[#1C1C1C] hover:text-white text-[11px] font-bold uppercase tracking-wider transition-colors flex items-center gap-1.5"
+                              className="px-3 py-1.5 border border-[#141416] text-[#141416] hover:bg-[#141416] hover:text-white text-[11px] font-bold uppercase tracking-wider transition-colors flex items-center gap-1.5"
                             >
                               <Truck className="w-3.5 h-3.5" />
                               <span>Track</span>
                             </Link>
                             <button
                               onClick={() => setSelectedOrderForInvoice(o)}
-                              className="px-3 py-1.5 bg-[#1C1C1C] text-white text-[11px] font-bold uppercase tracking-wider hover:bg-[#B38E5D] transition-colors flex items-center gap-1.5"
+                              className="px-3 py-1.5 bg-[#141416] text-white text-[11px] font-bold uppercase tracking-wider hover:bg-[#0F766E] transition-colors flex items-center gap-1.5"
                             >
                               <Printer className="w-3.5 h-3.5" />
                               <span>Invoice</span>
@@ -295,7 +295,7 @@ function AccountDashboardContent() {
             {/* Tab 2: Wishlist */}
             {activeTab === "wishlist" && (
               <div className="space-y-6">
-                <div className="flex items-center justify-between border-b border-[#E8E3DA] pb-4">
+                <div className="flex items-center justify-between border-b border-[#EAE6DF] pb-4">
                   <h3 className="font-serif text-lg font-bold uppercase text-gray-900">
                     Saved Products ({wishlist.length})
                   </h3>
@@ -326,7 +326,7 @@ function AccountDashboardContent() {
                         <div className="flex items-center gap-2">
                           <button
                             onClick={() => addToCart(p, 1)}
-                            className="px-3 py-2 bg-[#1C1C1C] text-white text-[11px] font-bold uppercase tracking-wider hover:bg-[#B38E5D]"
+                            className="px-3 py-2 bg-[#141416] text-white text-[11px] font-bold uppercase tracking-wider hover:bg-[#0F766E]"
                           >
                             Add to Bag
                           </button>
@@ -347,13 +347,13 @@ function AccountDashboardContent() {
             {/* Tab 3: Addresses */}
             {activeTab === "addresses" && (
               <div className="space-y-6 text-xs">
-                <div className="flex items-center justify-between border-b border-[#E8E3DA] pb-4">
+                <div className="flex items-center justify-between border-b border-[#EAE6DF] pb-4">
                   <h3 className="font-serif text-lg font-bold uppercase text-gray-900">
                     Saved Delivery Addresses
                   </h3>
                   <button
                     onClick={() => setIsAddressModalOpen(true)}
-                    className="flex items-center gap-1 font-bold text-[#B38E5D] hover:underline"
+                    className="flex items-center gap-1 font-bold text-[#0F766E] hover:underline"
                   >
                     <Plus className="w-4 h-4" />
                     <span>Add New Address</span>
@@ -362,7 +362,7 @@ function AccountDashboardContent() {
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   {user.addresses?.map((a) => (
-                    <div key={a.id} className="p-5 border border-[#E8E3DA] bg-[#FAF8F5] space-y-2">
+                    <div key={a.id} className="p-5 border border-[#EAE6DF] bg-[#FAF8F5] space-y-2">
                       <div className="flex justify-between items-center">
                         <span className="font-bold text-gray-900">{a.label}</span>
                         {a.isDefault ? (
@@ -402,7 +402,7 @@ function AccountDashboardContent() {
             {/* Tab 4: Loyalty & Rewards */}
             {activeTab === "loyalty" && (
               <div className="space-y-6 text-xs">
-                <div className="border-b border-[#E8E3DA] pb-4">
+                <div className="border-b border-[#EAE6DF] pb-4">
                   <h3 className="font-serif text-lg font-bold uppercase text-gray-900">
                     Instant Loyalty & Rewards Program
                   </h3>
@@ -412,7 +412,7 @@ function AccountDashboardContent() {
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-                  <div className="p-5 bg-[#FAF8F5] border border-[#E8E3DA] space-y-1 text-center">
+                  <div className="p-5 bg-[#FAF8F5] border border-[#EAE6DF] space-y-1 text-center">
                     <div className="text-2xl font-bold font-serif text-gray-900">{user.loyaltyPoints}</div>
                     <div className="text-gray-500 uppercase text-[10px]">Total Points Balance</div>
                   </div>
@@ -420,8 +420,8 @@ function AccountDashboardContent() {
                     <div className="text-2xl font-bold font-serif text-emerald-900">₹{user.pendingRewards}</div>
                     <div className="text-emerald-700 uppercase text-[10px]">Available Cash Credit</div>
                   </div>
-                  <div className="p-5 bg-[#FAF8F5] border border-[#E8E3DA] space-y-1 text-center">
-                    <div className="text-2xl font-bold font-serif text-[#B38E5D]">{user.memberDiscountPercent}% OFF</div>
+                  <div className="p-5 bg-[#FAF8F5] border border-[#EAE6DF] space-y-1 text-center">
+                    <div className="text-2xl font-bold font-serif text-[#0F766E]">{user.memberDiscountPercent}% OFF</div>
                     <div className="text-gray-500 uppercase text-[10px]">Active Member Tier Discount</div>
                   </div>
                 </div>
@@ -431,7 +431,7 @@ function AccountDashboardContent() {
             {/* Tab 5: Settings */}
             {activeTab === "settings" && (
               <div className="space-y-6 text-xs">
-                <div className="border-b border-[#E8E3DA] pb-4">
+                <div className="border-b border-[#EAE6DF] pb-4">
                   <h3 className="font-serif text-lg font-bold uppercase text-gray-900">
                     Account Information & Profile
                   </h3>
@@ -475,7 +475,7 @@ function AccountDashboardContent() {
       {/* Add Address Modal */}
       {isAddressModalOpen && (
         <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-center justify-center p-4">
-          <div className="bg-white border border-[#E8E3DA] max-w-md w-full p-6 space-y-4">
+          <div className="bg-white border border-[#EAE6DF] max-w-md w-full p-6 space-y-4">
             <div className="flex justify-between items-center border-b border-gray-100 pb-2">
               <h3 className="font-serif font-bold text-base uppercase text-gray-900">
                 Add Delivery Address
@@ -546,7 +546,7 @@ function AccountDashboardContent() {
                 </button>
                 <button
                   type="submit"
-                  className="px-5 py-2 bg-[#1C1C1C] text-white font-bold text-xs uppercase"
+                  className="px-5 py-2 bg-[#141416] text-white font-bold text-xs uppercase"
                 >
                   Save Address
                 </button>

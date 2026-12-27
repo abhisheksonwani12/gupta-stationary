@@ -14,8 +14,8 @@ export default function PrivacyPolicyPage() {
           <span>Back to Home</span>
         </Link>
 
-        <div className="border-b border-[#E8E3DA] pb-6 mb-8">
-          <span className="text-[10px] uppercase font-bold text-[#B38E5D] tracking-widest">
+        <div className="border-b border-[#EAE6DF] pb-6 mb-8">
+          <span className="text-[10px] uppercase font-bold text-[#0F766E] tracking-widest">
             Legal & Compliance
           </span>
           <h1 className="font-serif text-3xl sm:text-4xl font-bold uppercase text-gray-900 mt-1">
@@ -54,7 +54,7 @@ export default function PrivacyPolicyPage() {
           <section className="space-y-2">
             <h2 className="font-serif text-lg font-bold uppercase text-gray-900">4. Contact For Privacy Queries</h2>
             <p>
-              If you have questions regarding data privacy or wish to delete your account records, please contact our Data Officer at: <a href="mailto:support@instantstationary.com" className="text-[#B38E5D] underline font-semibold">support@instantstationary.com</a> or call <strong>+91 8839715995</strong>.
+              If you have questions regarding data privacy or wish to delete your account records, please contact our Data Officer at: <a href="mailto:support@instantstationary.com" className="text-[#0F766E] underline font-semibold">support@instantstationary.com</a> or call <strong>+91 8839715995</strong>.
             </p>
           </section>
         </div>

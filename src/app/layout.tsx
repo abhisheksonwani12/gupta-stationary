@@ -39,7 +39,7 @@ export default function RootLayout({
           strategy="afterInteractive"
         />
       </head>
-      <body className="min-h-screen flex flex-col font-sans bg-white text-[#1C1C1C] antialiased selection:bg-teal-700 selection:text-white">
+      <body className="min-h-screen flex flex-col font-sans bg-white text-[#141416] antialiased selection:bg-teal-700 selection:text-white">
         <AuthProvider>
           <InventoryProvider>
             <CartProvider>

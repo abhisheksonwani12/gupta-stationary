@@ -28,12 +28,12 @@ export default function FAQPage() {
   return (
     <div className="bg-white min-h-screen">
       {/* Header Banner */}
-      <div className="bg-[#FAF8F5] border-b border-[#E8E3DA] py-14 sm:py-20">
+      <div className="bg-[#FAF8F5] border-b border-[#EAE6DF] py-14 sm:py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center max-w-3xl">
-          <span className="text-xs uppercase tracking-[0.25em] font-bold text-[#B38E5D]">
+          <span className="text-xs uppercase tracking-[0.25em] font-bold text-[#0F766E]">
             Help & Knowledge Base
           </span>
-          <h1 className="font-serif text-3xl sm:text-5xl font-bold uppercase tracking-tight text-[#1C1C1C] mt-2">
+          <h1 className="font-serif text-3xl sm:text-5xl font-bold uppercase tracking-tight text-[#141416] mt-2">
             Frequently Asked Questions
           </h1>
           <p className="text-xs sm:text-sm text-[#706E6B] mt-3 leading-relaxed">
@@ -48,7 +48,7 @@ export default function FAQPage() {
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Search questions (e.g. delivery time, wholesale discount, GST invoice)..."
-              className="w-full pl-12 pr-4 py-3.5 bg-white border border-[#E8E3DA] text-xs sm:text-sm focus:outline-none focus:border-black shadow-sm"
+              className="w-full pl-12 pr-4 py-3.5 bg-white border border-[#EAE6DF] text-xs sm:text-sm focus:outline-none focus:border-black shadow-sm"
             />
           </div>
         </div>
@@ -56,15 +56,15 @@ export default function FAQPage() {
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
         {/* Category Filter Pills */}
-        <div className="flex gap-2 overflow-x-auto pb-4 mb-8 border-b border-[#E8E3DA]">
+        <div className="flex gap-2 overflow-x-auto pb-4 mb-8 border-b border-[#EAE6DF]">
           {FAQ_CATEGORIES.map((cat) => (
             <button
               key={cat}
               onClick={() => setSelectedCategory(cat)}
               className={`px-4 py-2 text-xs font-bold uppercase tracking-wider transition-colors whitespace-nowrap ${
                 selectedCategory === cat
-                  ? "bg-[#1C1C1C] text-white"
-                  : "bg-[#FAF8F5] border border-[#E8E3DA] text-gray-700 hover:bg-gray-200"
+                  ? "bg-[#141416] text-white"
+                  : "bg-[#FAF8F5] border border-[#EAE6DF] text-gray-700 hover:bg-gray-200"
               }`}
             >
               {cat}
@@ -75,7 +75,7 @@ export default function FAQPage() {
         {/* FAQs Accordion List */}
         <div className="space-y-4">
           {filteredFaqs.length === 0 ? (
-            <div className="text-center py-12 bg-[#FAF8F5] border border-[#E8E3DA] p-8">
+            <div className="text-center py-12 bg-[#FAF8F5] border border-[#EAE6DF] p-8">
               <p className="text-sm font-semibold text-gray-700">No questions found matching your search.</p>
               <p className="text-xs text-gray-500 mt-1">Feel free to contact our customer helpline directly.</p>
             </div>
@@ -85,14 +85,14 @@ export default function FAQPage() {
               return (
                 <div
                   key={faq.id}
-                  className="border border-[#E8E3DA] bg-white transition-colors"
+                  className="border border-[#EAE6DF] bg-white transition-colors"
                 >
                   <button
                     onClick={() => toggleFAQ(faq.id)}
                     className="w-full p-4 sm:p-5 text-left flex items-center justify-between gap-4 hover:bg-[#FAF8F5] transition-colors"
                   >
                     <div className="flex items-center gap-3">
-                      <HelpCircle className="w-4 h-4 text-[#B38E5D] flex-shrink-0" />
+                      <HelpCircle className="w-4 h-4 text-[#0F766E] flex-shrink-0" />
                       <span className="font-bold text-xs sm:text-sm text-gray-900">
                         {faq.question}
                       </span>
@@ -116,7 +116,7 @@ export default function FAQPage() {
         </div>
 
         {/* Still Have Questions Box */}
-        <div className="mt-16 bg-[#1C1C1C] text-white p-8 border border-[#333333] flex flex-col sm:flex-row items-center justify-between gap-6">
+        <div className="mt-16 bg-[#141416] text-white p-8 border border-[#333333] flex flex-col sm:flex-row items-center justify-between gap-6">
           <div>
             <h3 className="font-serif text-xl font-bold uppercase text-white">
               Still have questions?
@@ -128,7 +128,7 @@ export default function FAQPage() {
           <div className="flex gap-3">
             <a
               href="tel:8839715995"
-              className="px-5 py-3 bg-[#B38E5D] text-white text-xs font-bold uppercase tracking-wider hover:bg-white hover:text-black transition-colors"
+              className="px-5 py-3 bg-[#0F766E] text-white text-xs font-bold uppercase tracking-wider hover:bg-white hover:text-black transition-colors"
             >
               Call: 8839715995
             </a>

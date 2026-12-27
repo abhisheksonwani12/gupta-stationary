@@ -54,20 +54,20 @@ export default function AuthCard({
 
       {/* Divider */}
       <div className="relative flex items-center justify-center">
-        <div className="border-t border-[#E8E3DA] w-full" />
+        <div className="border-t border-[#EAE6DF] w-full" />
         <span className="bg-white px-3 text-[10px] font-bold uppercase tracking-widest text-gray-400 absolute">
           Or Continue With
         </span>
       </div>
 
       {/* Option 2 & 3: Method Selector (Mobile Number vs Email) */}
-      <div className="grid grid-cols-2 p-1 bg-[#FAF8F5] border border-[#E8E3DA] rounded-md text-xs">
+      <div className="grid grid-cols-2 p-1 bg-[#FAF8F5] border border-[#EAE6DF] rounded-md text-xs">
         <button
           type="button"
           onClick={() => setMethod("phone")}
           className={`py-2 px-3 font-medium text-xs flex items-center justify-center gap-1.5 transition-all rounded ${
             method === "phone"
-              ? "bg-[#1C1C1C] text-white shadow-xs font-semibold"
+              ? "bg-[#141416] text-white shadow-xs font-semibold"
               : "text-gray-600 hover:text-black"
           }`}
         >
@@ -80,7 +80,7 @@ export default function AuthCard({
           onClick={() => setMethod("email")}
           className={`py-2 px-3 font-medium text-xs flex items-center justify-center gap-1.5 transition-all rounded ${
             method === "email"
-              ? "bg-[#1C1C1C] text-white shadow-xs font-semibold"
+              ? "bg-[#141416] text-white shadow-xs font-semibold"
               : "text-gray-600 hover:text-black"
           }`}
         >

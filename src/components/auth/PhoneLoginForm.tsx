@@ -201,7 +201,7 @@ export default function PhoneLoginForm({
                 value={fullName}
                 onChange={(e) => setFullName(e.target.value)}
                 placeholder="e.g. Rahul Verma"
-                className="w-full p-3 bg-[#FAF8F5] border border-[#E8E3DA] rounded-md text-gray-900 focus:outline-none focus:border-black font-medium"
+                className="w-full p-3 bg-[#FAF8F5] border border-[#EAE6DF] rounded-md text-gray-900 focus:outline-none focus:border-black font-medium"
               />
             </div>
           )}
@@ -211,7 +211,7 @@ export default function PhoneLoginForm({
               Mobile Number *
             </label>
             <div className="flex">
-              <div className="flex items-center gap-1.5 px-3 bg-[#FAF8F5] border border-r-0 border-[#E8E3DA] rounded-l-md text-gray-700 font-semibold select-none text-xs">
+              <div className="flex items-center gap-1.5 px-3 bg-[#FAF8F5] border border-r-0 border-[#EAE6DF] rounded-l-md text-gray-700 font-semibold select-none text-xs">
                 <span>🇮🇳</span>
                 <span>+91</span>
               </div>
@@ -222,7 +222,7 @@ export default function PhoneLoginForm({
                 value={phone}
                 onChange={(e) => setPhone(e.target.value.replace(/[^0-9]/g, ""))}
                 placeholder="9827100000"
-                className="w-full p-3 bg-white border border-[#E8E3DA] rounded-r-md text-gray-900 font-semibold tracking-wider text-sm focus:outline-none focus:border-black"
+                className="w-full p-3 bg-white border border-[#EAE6DF] rounded-r-md text-gray-900 font-semibold tracking-wider text-sm focus:outline-none focus:border-black"
               />
             </div>
             <p className="text-[11px] text-gray-500 mt-1.5">
@@ -233,7 +233,7 @@ export default function PhoneLoginForm({
           <button
             type="submit"
             disabled={loading || phone.replace(/[^0-9]/g, "").length < 10}
-            className="w-full py-3.5 bg-[#1C1C1C] hover:bg-black text-white text-xs font-semibold rounded-md transition-colors flex items-center justify-center gap-2 shadow-xs disabled:opacity-50"
+            className="w-full py-3.5 bg-[#141416] hover:bg-black text-white text-xs font-semibold rounded-md transition-colors flex items-center justify-center gap-2 shadow-xs disabled:opacity-50"
           >
             <span>{loading ? "Sending Code..." : "Get Verification Code"}</span>
             <ArrowRight className="w-4 h-4" />
@@ -242,10 +242,10 @@ export default function PhoneLoginForm({
       ) : (
         <form onSubmit={handleVerifyOtp} className="space-y-4">
           {/* Top Phone summary pill with Change action */}
-          <div className="p-3 bg-[#FAF8F5] border border-[#E8E3DA] rounded-md flex items-center justify-between">
+          <div className="p-3 bg-[#FAF8F5] border border-[#EAE6DF] rounded-md flex items-center justify-between">
             <div className="flex items-center gap-2.5">
-              <div className="w-8 h-8 rounded-full bg-white border border-[#E8E3DA] flex items-center justify-center text-gray-700 shrink-0">
-                <Phone className="w-3.5 h-3.5 text-[#B38E5D]" />
+              <div className="w-8 h-8 rounded-full bg-white border border-[#EAE6DF] flex items-center justify-center text-gray-700 shrink-0">
+                <Phone className="w-3.5 h-3.5 text-[#0F766E]" />
               </div>
               <div>
                 <div className="text-[10px] text-gray-500 font-medium">
@@ -262,7 +262,7 @@ export default function PhoneLoginForm({
                 setStep("input");
                 setError("");
               }}
-              className="text-[#B38E5D] hover:text-black hover:underline font-semibold text-xs flex items-center gap-1 transition-colors"
+              className="text-[#0F766E] hover:text-black hover:underline font-semibold text-xs flex items-center gap-1 transition-colors"
             >
               <Edit2 className="w-3 h-3" />
               <span>Change</span>
@@ -324,7 +324,7 @@ export default function PhoneLoginForm({
               disabled={timer > 0}
               className={`text-[11px] font-semibold transition-colors ${
                 timer === 0
-                  ? "text-[#B38E5D] hover:underline hover:text-black cursor-pointer"
+                  ? "text-[#0F766E] hover:underline hover:text-black cursor-pointer"
                   : "text-gray-400 cursor-not-allowed"
               }`}
             >
@@ -336,7 +336,7 @@ export default function PhoneLoginForm({
           <button
             type="submit"
             disabled={loading || otpDigits.join("").length < 4}
-            className="w-full py-3.5 bg-[#1C1C1C] hover:bg-black text-white text-xs font-semibold rounded-md transition-colors flex items-center justify-center gap-2 shadow-xs disabled:opacity-40 disabled:cursor-not-allowed mt-2"
+            className="w-full py-3.5 bg-[#141416] hover:bg-black text-white text-xs font-semibold rounded-md transition-colors flex items-center justify-center gap-2 shadow-xs disabled:opacity-40 disabled:cursor-not-allowed mt-2"
           >
             {loading ? (
               <>

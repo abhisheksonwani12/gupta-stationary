@@ -154,7 +154,7 @@ export default function CheckoutPage() {
         </p>
         <Link
           href="/shop"
-          className="px-6 py-3 bg-[#1C1C1C] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#B38E5D] transition-colors"
+          className="px-6 py-3 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#0F766E] transition-colors"
         >
           Return to Shop
         </Link>
@@ -163,15 +163,15 @@ export default function CheckoutPage() {
   }
 
   return (
-    <div className="bg-[#FAF8F5] min-h-screen py-10 sm:py-16 selection:bg-[#B38E5D] selection:text-white">
+    <div className="bg-[#FAF8F5] min-h-screen py-10 sm:py-16 selection:bg-[#0F766E] selection:text-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Breadcrumb Header */}
-        <div className="flex items-center justify-between pb-6 mb-8 border-b border-[#E8E3DA]">
+        <div className="flex items-center justify-between pb-6 mb-8 border-b border-[#EAE6DF]">
           <div>
-            <span className="text-[10px] uppercase tracking-[0.25em] font-bold text-[#B38E5D]">
+            <span className="text-[10px] uppercase tracking-[0.25em] font-bold text-[#0F766E]">
               Secure Transaction
             </span>
-            <h1 className="font-serif text-2xl sm:text-4xl font-bold uppercase tracking-tight text-[#1C1C1C] mt-1">
+            <h1 className="font-serif text-2xl sm:text-4xl font-bold uppercase tracking-tight text-[#141416] mt-1">
               Checkout & Delivery Details
             </h1>
           </div>
@@ -189,9 +189,9 @@ export default function CheckoutPage() {
             {/* Left Column: Delivery Address, Slot, Payment */}
             <div className="lg:col-span-8 space-y-8">
               {/* Step 1: Delivery Address */}
-              <div className="bg-white border border-[#E8E3DA] p-6 sm:p-8 space-y-4 text-xs">
-                <div className="flex items-center gap-2 border-b border-[#E8E3DA] pb-3">
-                  <span className="w-6 h-6 rounded-full bg-[#1C1C1C] text-white text-xs font-bold flex items-center justify-center">
+              <div className="bg-white border border-[#EAE6DF] p-6 sm:p-8 space-y-4 text-xs">
+                <div className="flex items-center gap-2 border-b border-[#EAE6DF] pb-3">
+                  <span className="w-6 h-6 rounded-full bg-[#141416] text-white text-xs font-bold flex items-center justify-center">
                     1
                   </span>
                   <h3 className="font-bold text-sm uppercase tracking-wider text-gray-900">
@@ -207,7 +207,7 @@ export default function CheckoutPage() {
                       required
                       value={formData.name}
                       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                      className="w-full bg-white border border-[#E8E3DA] p-2.5 focus:outline-none focus:border-black font-medium"
+                      className="w-full bg-white border border-[#EAE6DF] p-2.5 focus:outline-none focus:border-black font-medium"
                     />
                   </div>
                   <div>
@@ -217,7 +217,7 @@ export default function CheckoutPage() {
                       required
                       value={formData.phone}
                       onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                      className="w-full bg-white border border-[#E8E3DA] p-2.5 focus:outline-none focus:border-black font-medium"
+                      className="w-full bg-white border border-[#EAE6DF] p-2.5 focus:outline-none focus:border-black font-medium"
                     />
                   </div>
                   <div className="sm:col-span-2">
@@ -227,7 +227,7 @@ export default function CheckoutPage() {
                       required
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                      className="w-full bg-white border border-[#E8E3DA] p-2.5 focus:outline-none focus:border-black font-medium"
+                      className="w-full bg-white border border-[#EAE6DF] p-2.5 focus:outline-none focus:border-black font-medium"
                     />
                   </div>
                   <div className="sm:col-span-2">
@@ -237,7 +237,7 @@ export default function CheckoutPage() {
                       required
                       value={formData.address}
                       onChange={(e) => setFormData({ ...formData, address: e.target.value })}
-                      className="w-full bg-white border border-[#E8E3DA] p-2.5 focus:outline-none focus:border-black font-medium"
+                      className="w-full bg-white border border-[#EAE6DF] p-2.5 focus:outline-none focus:border-black font-medium"
                     />
                   </div>
                   <div>
@@ -247,7 +247,7 @@ export default function CheckoutPage() {
                       required
                       value={formData.city}
                       onChange={(e) => setFormData({ ...formData, city: e.target.value })}
-                      className="w-full bg-white border border-[#E8E3DA] p-2.5 focus:outline-none focus:border-black font-medium"
+                      className="w-full bg-white border border-[#EAE6DF] p-2.5 focus:outline-none focus:border-black font-medium"
                     />
                   </div>
                   <div>
@@ -257,16 +257,16 @@ export default function CheckoutPage() {
                       required
                       value={formData.pincode}
                       onChange={(e) => setFormData({ ...formData, pincode: e.target.value })}
-                      className="w-full bg-white border border-[#E8E3DA] p-2.5 focus:outline-none focus:border-black font-medium"
+                      className="w-full bg-white border border-[#EAE6DF] p-2.5 focus:outline-none focus:border-black font-medium"
                     />
                   </div>
                 </div>
               </div>
 
               {/* Step 2: Delivery Time Slot & Speed */}
-              <div className="bg-white border border-[#E8E3DA] p-6 sm:p-8 space-y-4 text-xs">
-                <div className="flex items-center gap-2 border-b border-[#E8E3DA] pb-3">
-                  <span className="w-6 h-6 rounded-full bg-[#1C1C1C] text-white text-xs font-bold flex items-center justify-center">
+              <div className="bg-white border border-[#EAE6DF] p-6 sm:p-8 space-y-4 text-xs">
+                <div className="flex items-center gap-2 border-b border-[#EAE6DF] pb-3">
+                  <span className="w-6 h-6 rounded-full bg-[#141416] text-white text-xs font-bold flex items-center justify-center">
                     2
                   </span>
                   <h3 className="font-bold text-sm uppercase tracking-wider text-gray-900">
@@ -284,10 +284,10 @@ export default function CheckoutPage() {
                       className={`p-3.5 border cursor-pointer flex items-center gap-3 ${
                         deliverySlot === "morning"
                           ? "border-black bg-[#FAF8F5] ring-1 ring-black"
-                          : "border-[#E8E3DA]"
+                          : "border-[#EAE6DF]"
                       }`}
                     >
-                      <Clock className="w-4 h-4 text-[#B38E5D]" />
+                      <Clock className="w-4 h-4 text-[#0F766E]" />
                       <div>
                         <div className="font-bold text-gray-900">Morning Slot</div>
                         <div className="text-gray-500">10:00 AM - 1:00 PM</div>
@@ -299,10 +299,10 @@ export default function CheckoutPage() {
                       className={`p-3.5 border cursor-pointer flex items-center gap-3 ${
                         deliverySlot === "evening"
                           ? "border-black bg-[#FAF8F5] ring-1 ring-black"
-                          : "border-[#E8E3DA]"
+                          : "border-[#EAE6DF]"
                       }`}
                     >
-                      <Clock className="w-4 h-4 text-[#B38E5D]" />
+                      <Clock className="w-4 h-4 text-[#0F766E]" />
                       <div>
                         <div className="font-bold text-gray-900">Evening Slot</div>
                         <div className="text-gray-500">4:00 PM - 7:00 PM</div>
@@ -321,7 +321,7 @@ export default function CheckoutPage() {
                       className={`p-3.5 border cursor-pointer flex items-center justify-between ${
                         deliveryMethod === "standard"
                           ? "border-black bg-[#FAF8F5] ring-1 ring-black"
-                          : "border-[#E8E3DA]"
+                          : "border-[#EAE6DF]"
                       }`}
                     >
                       <div>
@@ -338,7 +338,7 @@ export default function CheckoutPage() {
                       className={`p-3.5 border cursor-pointer flex items-center justify-between ${
                         deliveryMethod === "express"
                           ? "border-black bg-[#FAF8F5] ring-1 ring-black"
-                          : "border-[#E8E3DA]"
+                          : "border-[#EAE6DF]"
                       }`}
                     >
                       <div>
@@ -352,9 +352,9 @@ export default function CheckoutPage() {
               </div>
 
               {/* Step 3: Payment Method Selection */}
-              <div className="bg-white border border-[#E8E3DA] p-6 sm:p-8 space-y-4 text-xs">
-                <div className="flex items-center gap-2 border-b border-[#E8E3DA] pb-3">
-                  <span className="w-6 h-6 rounded-full bg-[#1C1C1C] text-white text-xs font-bold flex items-center justify-center">
+              <div className="bg-white border border-[#EAE6DF] p-6 sm:p-8 space-y-4 text-xs">
+                <div className="flex items-center gap-2 border-b border-[#EAE6DF] pb-3">
+                  <span className="w-6 h-6 rounded-full bg-[#141416] text-white text-xs font-bold flex items-center justify-center">
                     3
                   </span>
                   <h3 className="font-bold text-sm uppercase tracking-wider text-gray-900">
@@ -375,7 +375,7 @@ export default function CheckoutPage() {
                       className={`p-3.5 border cursor-pointer flex items-center justify-between transition-all ${
                         paymentMethod === p.id
                           ? "border-black bg-[#FAF8F5] ring-1 ring-black"
-                          : "border-[#E8E3DA] hover:border-gray-400"
+                          : "border-[#EAE6DF] hover:border-gray-400"
                       }`}
                     >
                       <div>
@@ -397,8 +397,8 @@ export default function CheckoutPage() {
 
             {/* Right Column: Order Summary & Place Order */}
             <div className="lg:col-span-4 space-y-6">
-              <div className="bg-white border border-[#E8E3DA] p-6 space-y-4 sticky top-28 shadow-sm">
-                <h3 className="font-bold text-xs uppercase tracking-luxury text-gray-900 border-b border-[#E8E3DA] pb-3">
+              <div className="bg-white border border-[#EAE6DF] p-6 space-y-4 sticky top-28 shadow-sm">
+                <h3 className="font-bold text-xs uppercase tracking-luxury text-gray-900 border-b border-[#EAE6DF] pb-3">
                   Order Summary ({items.length} items)
                 </h3>
 
@@ -422,7 +422,7 @@ export default function CheckoutPage() {
                 </div>
 
                 {/* Financials */}
-                <div className="pt-3 border-t border-[#E8E3DA] space-y-2 text-xs">
+                <div className="pt-3 border-t border-[#EAE6DF] space-y-2 text-xs">
                   <div className="flex justify-between text-gray-600">
                     <span>Retail Subtotal</span>
                     <span>{formatPrice(subtotal)}</span>
@@ -447,9 +447,9 @@ export default function CheckoutPage() {
                     <span>{effectiveDeliveryFee === 0 ? <strong className="text-emerald-700">FREE</strong> : formatPrice(effectiveDeliveryFee)}</span>
                   </div>
 
-                  <div className="pt-3 border-t border-[#E8E3DA] flex justify-between text-base font-bold text-gray-900">
+                  <div className="pt-3 border-t border-[#EAE6DF] flex justify-between text-base font-bold text-gray-900">
                     <span>Grand Total</span>
-                    <span className="text-xl text-[#1C1C1C]">{formatPrice(effectiveTotal)}</span>
+                    <span className="text-xl text-[#141416]">{formatPrice(effectiveTotal)}</span>
                   </div>
                 </div>
 
@@ -458,7 +458,7 @@ export default function CheckoutPage() {
                   <button
                     type="submit"
                     disabled={isSubmitting}
-                    className="w-full py-4 bg-[#1C1C1C] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#B38E5D] transition-colors flex items-center justify-center gap-2 shadow-lg disabled:opacity-50 active:scale-[0.99]"
+                    className="w-full py-4 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#0F766E] transition-colors flex items-center justify-center gap-2 shadow-lg disabled:opacity-50 active:scale-[0.99]"
                   >
                     <Lock className="w-4 h-4" />
                     <span>
@@ -484,7 +484,7 @@ export default function CheckoutPage() {
       {/* Simulated Interactive Payment Gateway Modal */}
       {showPaymentModal && (
         <div className="fixed inset-0 z-50 bg-black/70 backdrop-blur-sm flex items-center justify-center p-4">
-          <div className="bg-white max-w-md w-full border border-[#E8E3DA] shadow-2xl p-6 sm:p-8 space-y-6 relative overflow-hidden animate-fadeIn">
+          <div className="bg-white max-w-md w-full border border-[#EAE6DF] shadow-2xl p-6 sm:p-8 space-y-6 relative overflow-hidden animate-fadeIn">
             <button
               onClick={() => setShowPaymentModal(false)}
               className="absolute right-4 top-4 text-gray-400 hover:text-black p-1"
@@ -493,8 +493,8 @@ export default function CheckoutPage() {
             </button>
 
             {/* Modal Header */}
-            <div className="text-center space-y-1 pb-4 border-b border-[#E8E3DA]">
-              <span className="text-[10px] font-bold uppercase tracking-widest text-[#B38E5D]">
+            <div className="text-center space-y-1 pb-4 border-b border-[#EAE6DF]">
+              <span className="text-[10px] font-bold uppercase tracking-widest text-[#0F766E]">
                 Instant Stationary Gateway
               </span>
               <h3 className="font-serif text-xl font-bold uppercase text-gray-900">
@@ -533,7 +533,7 @@ export default function CheckoutPage() {
                     placeholder="e.g. mobile@okhdfcbank"
                     value={mockUpiId}
                     onChange={(e) => setMockUpiId(e.target.value)}
-                    className="w-full text-xs p-2.5 border border-[#E8E3DA] bg-[#FAF8F5] focus:bg-white focus:outline-none focus:border-black font-mono"
+                    className="w-full text-xs p-2.5 border border-[#EAE6DF] bg-[#FAF8F5] focus:bg-white focus:outline-none focus:border-black font-mono"
                   />
                 </div>
               </div>
@@ -547,7 +547,7 @@ export default function CheckoutPage() {
                   <input
                     type="text"
                     defaultValue="4532 •••• •••• 8821"
-                    className="w-full p-2.5 border border-[#E8E3DA] bg-[#FAF8F5] font-mono text-xs"
+                    className="w-full p-2.5 border border-[#EAE6DF] bg-[#FAF8F5] font-mono text-xs"
                   />
                 </div>
                 <div className="grid grid-cols-2 gap-3">
@@ -556,7 +556,7 @@ export default function CheckoutPage() {
                     <input
                       type="text"
                       defaultValue="08/29"
-                      className="w-full p-2.5 border border-[#E8E3DA] bg-[#FAF8F5] font-mono text-xs"
+                      className="w-full p-2.5 border border-[#EAE6DF] bg-[#FAF8F5] font-mono text-xs"
                     />
                   </div>
                   <div>
@@ -564,7 +564,7 @@ export default function CheckoutPage() {
                     <input
                       type="password"
                       defaultValue="•••"
-                      className="w-full p-2.5 border border-[#E8E3DA] bg-[#FAF8F5] font-mono text-xs"
+                      className="w-full p-2.5 border border-[#EAE6DF] bg-[#FAF8F5] font-mono text-xs"
                     />
                   </div>
                 </div>
@@ -597,7 +597,7 @@ export default function CheckoutPage() {
             )}
 
             {/* Action Payment Confirmation Button */}
-            <div className="space-y-2 pt-2 border-t border-[#E8E3DA]">
+            <div className="space-y-2 pt-2 border-t border-[#EAE6DF]">
               <button
                 type="button"
                 onClick={handleSimulatedPaymentSuccess}

@@ -7,12 +7,12 @@ export default function BlogIndexPage() {
   return (
     <div className="bg-white min-h-screen">
       {/* Header Banner */}
-      <div className="bg-[#FAF8F5] border-b border-[#E8E3DA] py-14 sm:py-20">
+      <div className="bg-[#FAF8F5] border-b border-[#EAE6DF] py-14 sm:py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center max-w-3xl">
-          <span className="text-xs uppercase tracking-[0.25em] font-bold text-[#B38E5D]">
+          <span className="text-xs uppercase tracking-[0.25em] font-bold text-[#0F766E]">
             Knowledge & Insights
           </span>
-          <h1 className="font-serif text-3xl sm:text-5xl font-bold uppercase tracking-tight text-[#1C1C1C] mt-2">
+          <h1 className="font-serif text-3xl sm:text-5xl font-bold uppercase tracking-tight text-[#141416] mt-2">
             Stationery Guides & Expert Articles
           </h1>
           <p className="text-xs sm:text-sm text-[#706E6B] mt-3 leading-relaxed">
@@ -24,8 +24,8 @@ export default function BlogIndexPage() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
         {/* Featured Top Article */}
         <div className="mb-14">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 bg-[#FAF8F5] border border-[#E8E3DA] p-6 sm:p-10 items-center">
-            <div className="lg:col-span-6 relative aspect-video overflow-hidden border border-[#E8E3DA]">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 bg-[#FAF8F5] border border-[#EAE6DF] p-6 sm:p-10 items-center">
+            <div className="lg:col-span-6 relative aspect-video overflow-hidden border border-[#EAE6DF]">
               <img
                 src={BLOGS[0].coverImage}
                 alt={BLOGS[0].title}
@@ -33,11 +33,11 @@ export default function BlogIndexPage() {
               />
             </div>
             <div className="lg:col-span-6 space-y-4">
-              <span className="text-[10px] uppercase font-bold text-[#B38E5D] tracking-widest bg-white px-2.5 py-1 border border-[#E8E3DA] inline-block">
+              <span className="text-[10px] uppercase font-bold text-[#0F766E] tracking-widest bg-white px-2.5 py-1 border border-[#EAE6DF] inline-block">
                 {BLOGS[0].category}
               </span>
               <h2 className="font-serif text-2xl sm:text-3xl font-bold uppercase text-gray-900 leading-snug">
-                <Link href={`/blog/${BLOGS[0].slug}`} className="hover:text-[#B38E5D] transition-colors">
+                <Link href={`/blog/${BLOGS[0].slug}`} className="hover:text-[#0F766E] transition-colors">
                   {BLOGS[0].title}
                 </Link>
               </h2>
@@ -46,17 +46,17 @@ export default function BlogIndexPage() {
               </p>
               <div className="flex items-center gap-4 text-xs text-gray-500 pt-2">
                 <span className="flex items-center gap-1">
-                  <User className="w-3.5 h-3.5 text-[#B38E5D]" /> {BLOGS[0].author}
+                  <User className="w-3.5 h-3.5 text-[#0F766E]" /> {BLOGS[0].author}
                 </span>
                 <span>•</span>
                 <span className="flex items-center gap-1">
-                  <Clock className="w-3.5 h-3.5 text-[#B38E5D]" /> {BLOGS[0].readingTime}
+                  <Clock className="w-3.5 h-3.5 text-[#0F766E]" /> {BLOGS[0].readingTime}
                 </span>
               </div>
               <div className="pt-2">
                 <Link
                   href={`/blog/${BLOGS[0].slug}`}
-                  className="inline-flex items-center gap-2 px-6 py-3 bg-[#1C1C1C] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#B38E5D] transition-colors"
+                  className="inline-flex items-center gap-2 px-6 py-3 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#0F766E] transition-colors"
                 >
                   <span>Read Full Article</span>
                   <ArrowRight className="w-4 h-4" />
@@ -71,16 +71,16 @@ export default function BlogIndexPage() {
           {BLOGS.slice(1).map((blog) => (
             <article
               key={blog.id}
-              className="bg-white border border-[#E8E3DA] flex flex-col justify-between overflow-hidden group hover:shadow-luxury hover:border-[#1C1C1C]/40 transition-all"
+              className="bg-white border border-[#EAE6DF] flex flex-col justify-between overflow-hidden group hover:shadow-luxury hover:border-[#141416]/40 transition-all"
             >
               <div>
-                <div className="relative aspect-[16/10] bg-[#FAF8F5] overflow-hidden border-b border-[#E8E3DA]">
+                <div className="relative aspect-[16/10] bg-[#FAF8F5] overflow-hidden border-b border-[#EAE6DF]">
                   <img
                     src={blog.coverImage}
                     alt={blog.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                   />
-                  <span className="absolute top-3 left-3 bg-[#1C1C1C] text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5">
+                  <span className="absolute top-3 left-3 bg-[#141416] text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5">
                     {blog.category}
                   </span>
                 </div>
@@ -92,7 +92,7 @@ export default function BlogIndexPage() {
                     <span>{blog.readingTime}</span>
                   </div>
 
-                  <h3 className="font-serif text-base sm:text-lg font-bold uppercase text-gray-900 group-hover:text-[#B38E5D] transition-colors leading-snug">
+                  <h3 className="font-serif text-base sm:text-lg font-bold uppercase text-gray-900 group-hover:text-[#0F766E] transition-colors leading-snug">
                     <Link href={`/blog/${blog.slug}`}>{blog.title}</Link>
                   </h3>
 
@@ -106,7 +106,7 @@ export default function BlogIndexPage() {
                 <span className="text-gray-400 font-normal">By {blog.author}</span>
                 <Link
                   href={`/blog/${blog.slug}`}
-                  className="text-[#1C1C1C] group-hover:text-[#B38E5D] transition-colors flex items-center gap-1 uppercase tracking-wider text-[11px]"
+                  className="text-[#141416] group-hover:text-[#0F766E] transition-colors flex items-center gap-1 uppercase tracking-wider text-[11px]"
                 >
                   <span>Read More</span>
                   <ArrowRight className="w-3.5 h-3.5" />

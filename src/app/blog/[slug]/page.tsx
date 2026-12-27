@@ -27,7 +27,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
   return (
     <article className="bg-white min-h-screen">
       {/* Header Banner */}
-      <div className="bg-[#FAF8F5] border-b border-[#E8E3DA] py-12 sm:py-16">
+      <div className="bg-[#FAF8F5] border-b border-[#EAE6DF] py-12 sm:py-16">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <Link
             href="/blog"
@@ -37,25 +37,25 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             <span>Back to All Articles</span>
           </Link>
 
-          <span className="text-[10px] uppercase font-bold text-[#B38E5D] tracking-widest bg-white px-3 py-1 border border-[#E8E3DA] inline-block mb-3">
+          <span className="text-[10px] uppercase font-bold text-[#0F766E] tracking-widest bg-white px-3 py-1 border border-[#EAE6DF] inline-block mb-3">
             {blog.category}
           </span>
 
-          <h1 className="font-serif text-2xl sm:text-4xl lg:text-5xl font-bold uppercase tracking-tight text-[#1C1C1C] leading-tight">
+          <h1 className="font-serif text-2xl sm:text-4xl lg:text-5xl font-bold uppercase tracking-tight text-[#141416] leading-tight">
             {blog.title}
           </h1>
 
-          <div className="flex flex-wrap items-center gap-4 text-xs text-gray-500 mt-4 pt-4 border-t border-[#E8E3DA]">
+          <div className="flex flex-wrap items-center gap-4 text-xs text-gray-500 mt-4 pt-4 border-t border-[#EAE6DF]">
             <span className="flex items-center gap-1 font-semibold text-gray-800">
-              <User className="w-3.5 h-3.5 text-[#B38E5D]" /> {blog.author}
+              <User className="w-3.5 h-3.5 text-[#0F766E]" /> {blog.author}
             </span>
             <span>•</span>
             <span className="flex items-center gap-1">
-              <Calendar className="w-3.5 h-3.5 text-[#B38E5D]" /> {blog.publishedDate}
+              <Calendar className="w-3.5 h-3.5 text-[#0F766E]" /> {blog.publishedDate}
             </span>
             <span>•</span>
             <span className="flex items-center gap-1">
-              <Clock className="w-3.5 h-3.5 text-[#B38E5D]" /> {blog.readingTime}
+              <Clock className="w-3.5 h-3.5 text-[#0F766E]" /> {blog.readingTime}
             </span>
           </div>
         </div>
@@ -64,7 +64,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
       {/* Article Body */}
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-16">
         {/* Cover Photo */}
-        <div className="aspect-[16/9] bg-[#FAF8F5] border border-[#E8E3DA] overflow-hidden mb-10 shadow-soft">
+        <div className="aspect-[16/9] bg-[#FAF8F5] border border-[#EAE6DF] overflow-hidden mb-10 shadow-soft">
           <img
             src={blog.coverImage}
             alt={blog.title}
@@ -74,7 +74,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
 
         {/* Content Paragraphs */}
         <div className="prose prose-neutral max-w-none text-xs sm:text-sm text-gray-800 leading-relaxed space-y-6">
-          <p className="text-base sm:text-lg font-serif italic text-gray-900 border-l-4 border-[#B38E5D] pl-4 py-1">
+          <p className="text-base sm:text-lg font-serif italic text-gray-900 border-l-4 border-[#0F766E] pl-4 py-1">
             {blog.summary}
           </p>
 
@@ -86,9 +86,9 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
         </div>
 
         {/* Author Footer Box */}
-        <div className="mt-12 p-6 bg-[#FAF8F5] border border-[#E8E3DA] flex items-center justify-between flex-wrap gap-4">
+        <div className="mt-12 p-6 bg-[#FAF8F5] border border-[#EAE6DF] flex items-center justify-between flex-wrap gap-4">
           <div>
-            <span className="text-[10px] uppercase font-bold text-[#B38E5D] tracking-widest">
+            <span className="text-[10px] uppercase font-bold text-[#0F766E] tracking-widest">
               Author
             </span>
             <h4 className="font-bold text-sm text-gray-900">{blog.author}</h4>
@@ -98,7 +98,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
           </div>
           <Link
             href="/shop"
-            className="px-6 py-2.5 bg-[#1C1C1C] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#B38E5D] transition-colors"
+            className="px-6 py-2.5 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#0F766E] transition-colors"
           >
             Explore Related Products
           </Link>
@@ -106,8 +106,8 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
 
         {/* Related Articles */}
         {relatedBlogs.length > 0 && (
-          <div className="mt-16 pt-12 border-t border-[#E8E3DA]">
-            <h3 className="font-serif text-2xl font-bold uppercase tracking-tight text-[#1C1C1C] mb-6">
+          <div className="mt-16 pt-12 border-t border-[#EAE6DF]">
+            <h3 className="font-serif text-2xl font-bold uppercase tracking-tight text-[#141416] mb-6">
               More Recommended Guides
             </h3>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
@@ -115,13 +115,13 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                 <Link
                   key={r.id}
                   href={`/blog/${r.slug}`}
-                  className="group bg-white border border-[#E8E3DA] p-4 flex flex-col justify-between hover:border-black transition-colors"
+                  className="group bg-white border border-[#EAE6DF] p-4 flex flex-col justify-between hover:border-black transition-colors"
                 >
                   <div className="space-y-2">
-                    <span className="text-[10px] uppercase font-bold text-[#B38E5D]">
+                    <span className="text-[10px] uppercase font-bold text-[#0F766E]">
                       {r.category}
                     </span>
-                    <h4 className="font-serif text-xs font-bold text-gray-900 group-hover:text-[#B38E5D] transition-colors line-clamp-2">
+                    <h4 className="font-serif text-xs font-bold text-gray-900 group-hover:text-[#0F766E] transition-colors line-clamp-2">
                       {r.title}
                     </h4>
                   </div>

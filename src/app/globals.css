@@ -5,25 +5,40 @@
 @layer base {
   :root {
     --background: #FFFFFF;
-    --foreground: #1C1C1C;
+    --foreground: #141416;
     --card: #FFFFFF;
-    --card-foreground: #1C1C1C;
+    --card-foreground: #141416;
     --popover: #FFFFFF;
-    --popover-foreground: #1C1C1C;
-    --primary: #1C1C1C;
+    --popover-foreground: #141416;
+    --primary: #0F766E;
     --primary-foreground: #FFFFFF;
-    --secondary: #F7F5F0;
-    --secondary-foreground: #1C1C1C;
-    --muted: #F3EFEA;
-    --muted-foreground: #706E6B;
-    --accent: #B38E5D;
+    --secondary: #FAF8F5;
+    --secondary-foreground: #141416;
+    --muted: #FAF8F5;
+    --muted-foreground: #57534E;
+    --accent: #0F766E;
     --accent-foreground: #FFFFFF;
-    --destructive: #991B1B;
+    --destructive: #BE123C;
     --destructive-foreground: #FFFFFF;
-    --border: #E8E3DA;
-    --input: #E8E3DA;
-    --ring: #1C1C1C;
-    --radius: 0rem;
+    --border: #EAE6DF;
+    --input: #EAE6DF;
+    --ring: #0F766E;
+    --radius: 0.375rem;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-[#0F766E] hover:bg-[#115E59] text-white text-xs font-semibold uppercase tracking-wider rounded-md transition-colors disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-white hover:bg-[#FAF8F5] text-[#141416] border border-[#EAE6DF] hover:border-[#0F766E] text-xs font-semibold uppercase tracking-wider rounded-md transition-colors;
+  }
+  .input-base {
+    @apply w-full px-3.5 py-2.5 bg-white border border-[#EAE6DF] rounded-md text-sm text-[#141416] placeholder:text-[#A09D96] focus:outline-none focus:border-[#0F766E] transition-colors;
+  }
+  .card-base {
+    @apply bg-white border border-[#EAE6DF] rounded-xl;
   }
 }
 

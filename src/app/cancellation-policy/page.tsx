@@ -14,8 +14,8 @@ export default function CancellationPolicyPage() {
           <span>Back to Home</span>
         </Link>
 
-        <div className="border-b border-[#E8E3DA] pb-6 mb-8">
-          <span className="text-[10px] uppercase font-bold text-[#B38E5D] tracking-widest">
+        <div className="border-b border-[#EAE6DF] pb-6 mb-8">
+          <span className="text-[10px] uppercase font-bold text-[#0F766E] tracking-widest">
             Order Modification
           </span>
           <h1 className="font-serif text-3xl sm:text-4xl font-bold uppercase text-gray-900 mt-1">

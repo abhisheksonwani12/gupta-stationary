@@ -52,10 +52,10 @@ export default function ProductDetailPage({ params }: ProductPageProps) {
     return (
       <div className="bg-[#FAF8F5] min-h-[75vh] flex flex-col items-center justify-center px-4 py-16 text-center">
         <div className="max-w-md mx-auto space-y-4">
-          <span className="text-[11px] uppercase tracking-[0.25em] font-bold text-[#B38E5D]">
+          <span className="text-[11px] uppercase tracking-[0.25em] font-bold text-[#0F766E]">
             Instant Catalog
           </span>
-          <h1 className="font-serif text-3xl font-bold text-[#1C1C1C]">
+          <h1 className="font-serif text-3xl font-bold text-[#141416]">
             Product Not Found
           </h1>
           <p className="text-sm text-[#706E6B] leading-relaxed">
@@ -64,13 +64,13 @@ export default function ProductDetailPage({ params }: ProductPageProps) {
           <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3">
             <Link
               href="/shop"
-              className="w-full sm:w-auto px-6 py-3 bg-[#1C1C1C] text-white text-xs font-bold uppercase tracking-widest hover:bg-[#B38E5D] transition-colors"
+              className="w-full sm:w-auto px-6 py-3 bg-[#141416] text-white text-xs font-bold uppercase tracking-widest hover:bg-[#0F766E] transition-colors"
             >
               Browse Active Catalog
             </Link>
             <Link
               href="/"
-              className="w-full sm:w-auto px-6 py-3 bg-white border border-[#E8E3DA] text-[#1C1C1C] text-xs font-bold uppercase tracking-widest hover:border-black transition-colors"
+              className="w-full sm:w-auto px-6 py-3 bg-white border border-[#EAE6DF] text-[#141416] text-xs font-bold uppercase tracking-widest hover:border-black transition-colors"
             >
               Back to Home
             </Link>
@@ -79,7 +79,7 @@ export default function ProductDetailPage({ params }: ProductPageProps) {
 
         {/* Featured Products */}
         <div className="max-w-6xl mx-auto mt-16 text-left w-full">
-          <h2 className="font-serif text-xl font-bold text-[#1C1C1C] mb-6">
+          <h2 className="font-serif text-xl font-bold text-[#141416] mb-6">
             Explore Available Stationery & Paper
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -127,7 +127,7 @@ export default function ProductDetailPage({ params }: ProductPageProps) {
   return (
     <div className="bg-white min-h-screen">
       {/* Breadcrumbs */}
-      <div className="bg-[#FAF8F5] border-b border-[#E8E3DA] py-3.5">
+      <div className="bg-[#FAF8F5] border-b border-[#EAE6DF] py-3.5">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center gap-2 text-xs text-gray-500 uppercase tracking-wider overflow-x-auto">
             <Link href="/" className="hover:text-black">
@@ -427,7 +427,7 @@ export default function ProductDetailPage({ params }: ProductPageProps) {
             {/* Tab 4: Reviews */}
             {activeTab === "reviews" && (
               <div id="reviews" className="space-y-6 max-w-3xl">
-                <div className="p-6 bg-[#FAF8F5] border border-[#E8E3DA] flex flex-col sm:flex-row items-center justify-between gap-6">
+                <div className="p-6 bg-[#FAF8F5] border border-[#EAE6DF] flex flex-col sm:flex-row items-center justify-between gap-6">
                   <div className="text-center sm:text-left">
                     <div className="text-4xl font-bold font-serif text-gray-900">{product.rating}</div>
                     <div className="flex items-center justify-center sm:justify-start gap-1 text-amber-500 my-1">
@@ -440,14 +440,14 @@ export default function ProductDetailPage({ params }: ProductPageProps) {
 
                   <button
                     onClick={() => alert("Review submission form is active. Verified customers will receive a 10% coupon!")}
-                    className="px-6 py-3 bg-[#1C1C1C] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#B38E5D] transition-colors"
+                    className="px-6 py-3 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#0F766E] transition-colors"
                   >
                     Write a Review
                   </button>
                 </div>
 
                 {/* Sample Verified Reviews */}
-                <div className="divide-y divide-[#E8E3DA] border-t border-[#E8E3DA] pt-4">
+                <div className="divide-y divide-[#EAE6DF] border-t border-[#EAE6DF] pt-4">
                   <div className="py-4 space-y-1">
                     <div className="flex items-center justify-between">
                       <span className="text-xs font-bold text-gray-900">Anmol M. — Verified Buyer</span>
@@ -476,8 +476,8 @@ export default function ProductDetailPage({ params }: ProductPageProps) {
 
         {/* Related Products */}
         {relatedProducts.length > 0 && (
-          <div className="mt-20 border-t border-[#E8E3DA] pt-12">
-            <h3 className="font-serif text-2xl font-bold uppercase tracking-tight text-[#1C1C1C] mb-8">
+          <div className="mt-20 border-t border-[#EAE6DF] pt-12">
+            <h3 className="font-serif text-2xl font-bold uppercase tracking-tight text-[#141416] mb-8">
               Related Products You Might Like
             </h3>
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">

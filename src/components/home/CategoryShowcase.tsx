@@ -48,7 +48,7 @@ export default function CategoryShowcase() {
           </h2>
           <Link
             href="/shop"
-            className="text-xs font-semibold uppercase tracking-wider text-[#18181B] hover:text-[#967448] transition-colors inline-flex items-center gap-1 self-start sm:self-auto"
+            className="text-xs font-semibold uppercase tracking-wider text-[#18181B] hover:text-[#0F766E] transition-colors inline-flex items-center gap-1 self-start sm:self-auto"
           >
             <span>All {PRODUCTS.length} Products</span>
             <ArrowUpRight className="w-3.5 h-3.5" />

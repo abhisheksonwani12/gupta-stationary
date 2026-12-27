@@ -19,13 +19,13 @@ export default function AboutPage() {
   return (
     <div className="bg-white min-h-screen">
       {/* Header Banner */}
-      <div className="bg-[#FAF8F5] border-b border-[#E8E3DA] py-16 sm:py-24">
+      <div className="bg-[#FAF8F5] border-b border-[#EAE6DF] py-16 sm:py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
-            <span className="text-xs uppercase tracking-[0.25em] font-bold text-[#B38E5D]">
+            <span className="text-xs uppercase tracking-[0.25em] font-bold text-[#0F766E]">
               Est. 1990 • Raipur, Chhattisgarh
             </span>
-            <h1 className="font-serif text-3xl sm:text-5xl font-bold uppercase tracking-tight text-[#1C1C1C] mt-2">
+            <h1 className="font-serif text-3xl sm:text-5xl font-bold uppercase tracking-tight text-[#141416] mt-2">
               Serving Raipur with Quality Stationery for Over 33 Years
             </h1>
             <p className="text-xs sm:text-sm text-[#706E6B] mt-4 leading-relaxed">
@@ -39,10 +39,10 @@ export default function AboutPage() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           <div className="lg:col-span-6 space-y-6">
-            <span className="text-[10px] uppercase font-bold text-[#B38E5D] tracking-widest">
+            <span className="text-[10px] uppercase font-bold text-[#0F766E] tracking-widest">
               Who We Are
             </span>
-            <h2 className="font-serif text-2xl sm:text-4xl font-bold uppercase text-[#1C1C1C]">
+            <h2 className="font-serif text-2xl sm:text-4xl font-bold uppercase text-[#141416]">
               Our Mission & Vision
             </h2>
             <p className="text-xs sm:text-sm text-gray-700 leading-relaxed">
@@ -53,9 +53,9 @@ export default function AboutPage() {
             </p>
 
             {/* Timeline Milestones */}
-            <div className="space-y-4 pt-4 border-t border-[#E8E3DA]">
+            <div className="space-y-4 pt-4 border-t border-[#EAE6DF]">
               <div className="flex gap-4">
-                <div className="w-16 font-bold text-[#B38E5D] text-xs uppercase flex-shrink-0">
+                <div className="w-16 font-bold text-[#0F766E] text-xs uppercase flex-shrink-0">
                   1990
                 </div>
                 <div className="text-xs text-gray-700">
@@ -64,7 +64,7 @@ export default function AboutPage() {
               </div>
 
               <div className="flex gap-4">
-                <div className="w-16 font-bold text-[#B38E5D] text-xs uppercase flex-shrink-0">
+                <div className="w-16 font-bold text-[#0F766E] text-xs uppercase flex-shrink-0">
                   2000s
                 </div>
                 <div className="text-xs text-gray-700">
@@ -73,7 +73,7 @@ export default function AboutPage() {
               </div>
 
               <div className="flex gap-4">
-                <div className="w-16 font-bold text-[#B38E5D] text-xs uppercase flex-shrink-0">
+                <div className="w-16 font-bold text-[#0F766E] text-xs uppercase flex-shrink-0">
                   2010s
                 </div>
                 <div className="text-xs text-gray-700">
@@ -82,7 +82,7 @@ export default function AboutPage() {
               </div>
 
               <div className="flex gap-4">
-                <div className="w-16 font-bold text-[#B38E5D] text-xs uppercase flex-shrink-0">
+                <div className="w-16 font-bold text-[#0F766E] text-xs uppercase flex-shrink-0">
                   Today
                 </div>
                 <div className="text-xs text-gray-700">
@@ -93,15 +93,15 @@ export default function AboutPage() {
           </div>
 
           <div className="lg:col-span-6 relative">
-            <div className="relative aspect-[4/3] bg-gray-100 border border-[#E8E3DA] overflow-hidden shadow-luxury">
+            <div className="relative aspect-[4/3] bg-gray-100 border border-[#EAE6DF] overflow-hidden shadow-luxury">
               <img
                 src="https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?q=80&w=900&auto=format&fit=crop"
                 alt="Instant Stationary Store and Products"
                 className="w-full h-full object-cover"
               />
             </div>
-            <div className="absolute -bottom-6 -left-6 bg-[#1C1C1C] text-white p-6 border border-[#333333] shadow-xl max-w-xs hidden sm:block">
-              <div className="text-2xl font-serif font-bold text-[#B38E5D]">33+ Years</div>
+            <div className="absolute -bottom-6 -left-6 bg-[#141416] text-white p-6 border border-[#333333] shadow-xl max-w-xs hidden sm:block">
+              <div className="text-2xl font-serif font-bold text-[#0F766E]">33+ Years</div>
               <div className="text-xs text-[#D1CCC4] uppercase tracking-wider mt-0.5">
                 Of Unbroken Trust in Raipur, Chhattisgarh
               </div>
@@ -111,21 +111,21 @@ export default function AboutPage() {
       </div>
 
       {/* Core Values */}
-      <div className="py-16 bg-[#FAF8F5] border-y border-[#E8E3DA]">
+      <div className="py-16 bg-[#FAF8F5] border-y border-[#EAE6DF]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-2xl mx-auto mb-12">
-            <span className="text-[11px] uppercase tracking-[0.25em] font-bold text-[#B38E5D]">
+            <span className="text-[11px] uppercase tracking-[0.25em] font-bold text-[#0F766E]">
               Our Guiding Principles
             </span>
-            <h2 className="font-serif text-2xl sm:text-3xl font-bold uppercase tracking-tight text-[#1C1C1C] mt-1">
+            <h2 className="font-serif text-2xl sm:text-3xl font-bold uppercase tracking-tight text-[#141416] mt-1">
               The 5 Pillars of Instant Stationary
             </h2>
-            <div className="w-12 h-0.5 bg-[#B38E5D] mx-auto mt-3" />
+            <div className="w-12 h-0.5 bg-[#0F766E] mx-auto mt-3" />
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6 text-xs">
-            <div className="bg-white p-6 border border-[#E8E3DA] space-y-2">
-              <div className="w-10 h-10 bg-[#FAF8F5] border border-[#E8E3DA] flex items-center justify-center text-[#B38E5D] mb-3">
+            <div className="bg-white p-6 border border-[#EAE6DF] space-y-2">
+              <div className="w-10 h-10 bg-[#FAF8F5] border border-[#EAE6DF] flex items-center justify-center text-[#0F766E] mb-3">
                 <Award className="w-5 h-5" />
               </div>
               <h3 className="font-bold uppercase tracking-wider text-gray-900">1. Quality</h3>
@@ -134,8 +134,8 @@ export default function AboutPage() {
               </p>
             </div>
 
-            <div className="bg-white p-6 border border-[#E8E3DA] space-y-2">
-              <div className="w-10 h-10 bg-[#FAF8F5] border border-[#E8E3DA] flex items-center justify-center text-[#B38E5D] mb-3">
+            <div className="bg-white p-6 border border-[#EAE6DF] space-y-2">
+              <div className="w-10 h-10 bg-[#FAF8F5] border border-[#EAE6DF] flex items-center justify-center text-[#0F766E] mb-3">
                 <Tag className="w-5 h-5" />
               </div>
               <h3 className="font-bold uppercase tracking-wider text-gray-900">2. Affordability</h3>
@@ -144,8 +144,8 @@ export default function AboutPage() {
               </p>
             </div>
 
-            <div className="bg-white p-6 border border-[#E8E3DA] space-y-2">
-              <div className="w-10 h-10 bg-[#FAF8F5] border border-[#E8E3DA] flex items-center justify-center text-[#B38E5D] mb-3">
+            <div className="bg-white p-6 border border-[#EAE6DF] space-y-2">
+              <div className="w-10 h-10 bg-[#FAF8F5] border border-[#EAE6DF] flex items-center justify-center text-[#0F766E] mb-3">
                 <Leaf className="w-5 h-5 text-emerald-600" />
               </div>
               <h3 className="font-bold uppercase tracking-wider text-gray-900">3. Sustainability</h3>
@@ -154,8 +154,8 @@ export default function AboutPage() {
               </p>
             </div>
 
-            <div className="bg-white p-6 border border-[#E8E3DA] space-y-2">
-              <div className="w-10 h-10 bg-[#FAF8F5] border border-[#E8E3DA] flex items-center justify-center text-[#B38E5D] mb-3">
+            <div className="bg-white p-6 border border-[#EAE6DF] space-y-2">
+              <div className="w-10 h-10 bg-[#FAF8F5] border border-[#EAE6DF] flex items-center justify-center text-[#0F766E] mb-3">
                 <Heart className="w-5 h-5 text-red-500" />
               </div>
               <h3 className="font-bold uppercase tracking-wider text-gray-900">4. Customer First</h3>
@@ -164,8 +164,8 @@ export default function AboutPage() {
               </p>
             </div>
 
-            <div className="bg-white p-6 border border-[#E8E3DA] space-y-2">
-              <div className="w-10 h-10 bg-[#FAF8F5] border border-[#E8E3DA] flex items-center justify-center text-[#B38E5D] mb-3">
+            <div className="bg-white p-6 border border-[#EAE6DF] space-y-2">
+              <div className="w-10 h-10 bg-[#FAF8F5] border border-[#EAE6DF] flex items-center justify-center text-[#0F766E] mb-3">
                 <ShieldCheck className="w-5 h-5 text-blue-600" />
               </div>
               <h3 className="font-bold uppercase tracking-wider text-gray-900">5. Reliability</h3>
@@ -181,24 +181,24 @@ export default function AboutPage() {
       <div className="py-16 sm:py-20 bg-white">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-2xl mx-auto mb-12">
-            <span className="text-[11px] uppercase tracking-[0.25em] font-bold text-[#B38E5D]">
+            <span className="text-[11px] uppercase tracking-[0.25em] font-bold text-[#0F766E]">
               Transparent Comparison
             </span>
-            <h2 className="font-serif text-2xl sm:text-3xl font-bold uppercase tracking-tight text-[#1C1C1C] mt-1">
+            <h2 className="font-serif text-2xl sm:text-3xl font-bold uppercase tracking-tight text-[#141416] mt-1">
               Instant Stationary vs. Competitors
             </h2>
           </div>
 
-          <div className="overflow-x-auto border border-[#E8E3DA] shadow-soft">
+          <div className="overflow-x-auto border border-[#EAE6DF] shadow-soft">
             <table className="w-full text-left text-xs sm:text-sm">
-              <thead className="bg-[#1C1C1C] text-white">
+              <thead className="bg-[#141416] text-white">
                 <tr>
                   <th className="p-4 font-bold uppercase tracking-wider">Feature</th>
-                  <th className="p-4 font-bold uppercase tracking-wider text-[#B38E5D]">Instant Stationary</th>
+                  <th className="p-4 font-bold uppercase tracking-wider text-[#0F766E]">Instant Stationary</th>
                   <th className="p-4 font-bold uppercase tracking-wider text-gray-300">Other Shops & Marketplaces</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-[#E8E3DA]">
+              <tbody className="divide-y divide-[#EAE6DF]">
                 <tr className="bg-[#FAF8F5]">
                   <td className="p-4 font-bold text-gray-900">Heritage & Experience</td>
                   <td className="p-4 font-bold text-emerald-800">Since 1990 (33+ Years)</td>
@@ -241,7 +241,7 @@ export default function AboutPage() {
       </div>
 
       {/* Store Location & Call to Action */}
-      <div className="py-16 bg-[#1C1C1C] text-white border-t border-[#333333]">
+      <div className="py-16 bg-[#141416] text-white border-t border-[#333333]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-8">
           <div>
             <h3 className="font-serif text-2xl font-bold uppercase">
@@ -254,7 +254,7 @@ export default function AboutPage() {
           <div className="flex gap-4">
             <Link
               href="/contact"
-              className="px-6 py-3.5 bg-white text-black text-xs font-bold uppercase tracking-luxury hover:bg-[#B38E5D] hover:text-white transition-colors"
+              className="px-6 py-3.5 bg-white text-black text-xs font-bold uppercase tracking-luxury hover:bg-[#0F766E] hover:text-white transition-colors"
             >
               Get Store Directions
             </Link>

@@ -94,7 +94,7 @@ export default function EmailSignupForm({ redirectTo, onSuccess }: EmailSignupFo
             value={name}
             onChange={(e) => setName(e.target.value)}
             placeholder="e.g. Ramesh Agrawal"
-            className="w-full pl-10 pr-3 py-3 bg-[#FAF8F5] border border-[#E8E3DA] text-gray-900 focus:outline-none focus:border-black focus:bg-white"
+            className="w-full pl-10 pr-3 py-3 bg-[#FAF8F5] border border-[#EAE6DF] text-gray-900 focus:outline-none focus:border-black focus:bg-white"
           />
         </div>
       </div>
@@ -113,7 +113,7 @@ export default function EmailSignupForm({ redirectTo, onSuccess }: EmailSignupFo
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               placeholder="name@gmail.com"
-              className="w-full pl-10 pr-3 py-3 bg-[#FAF8F5] border border-[#E8E3DA] text-gray-900 focus:outline-none focus:border-black focus:bg-white text-[11px]"
+              className="w-full pl-10 pr-3 py-3 bg-[#FAF8F5] border border-[#EAE6DF] text-gray-900 focus:outline-none focus:border-black focus:bg-white text-[11px]"
             />
           </div>
         </div>
@@ -131,7 +131,7 @@ export default function EmailSignupForm({ redirectTo, onSuccess }: EmailSignupFo
               value={phone}
               onChange={(e) => setPhone(e.target.value.replace(/[^0-9]/g, ""))}
               placeholder="9827100000"
-              className="w-full pl-10 pr-3 py-3 bg-[#FAF8F5] border border-[#E8E3DA] text-gray-900 focus:outline-none focus:border-black focus:bg-white font-mono text-[11px]"
+              className="w-full pl-10 pr-3 py-3 bg-[#FAF8F5] border border-[#EAE6DF] text-gray-900 focus:outline-none focus:border-black focus:bg-white font-mono text-[11px]"
             />
           </div>
         </div>
@@ -151,7 +151,7 @@ export default function EmailSignupForm({ redirectTo, onSuccess }: EmailSignupFo
             value={password}
             onChange={(e) => setPassword(e.target.value)}
             placeholder="••••••••"
-            className="w-full pl-10 pr-10 py-3 bg-[#FAF8F5] border border-[#E8E3DA] text-gray-900 focus:outline-none focus:border-black focus:bg-white"
+            className="w-full pl-10 pr-10 py-3 bg-[#FAF8F5] border border-[#EAE6DF] text-gray-900 focus:outline-none focus:border-black focus:bg-white"
           />
           <button
             type="button"
@@ -165,7 +165,7 @@ export default function EmailSignupForm({ redirectTo, onSuccess }: EmailSignupFo
       </div>
 
       {/* Wholesale / Institutional Checkbox */}
-      <div className="p-3 bg-[#FAF8F5] border border-[#E8E3DA] space-y-3">
+      <div className="p-3 bg-[#FAF8F5] border border-[#EAE6DF] space-y-3">
         <label className="flex items-start gap-2.5 cursor-pointer">
           <input
             type="checkbox"
@@ -195,7 +195,7 @@ export default function EmailSignupForm({ redirectTo, onSuccess }: EmailSignupFo
                 value={companyName}
                 onChange={(e) => setCompanyName(e.target.value)}
                 placeholder="e.g. DPS Raipur or Hira Group"
-                className="w-full p-2 bg-white border border-[#E8E3DA] text-xs focus:outline-none focus:border-black"
+                className="w-full p-2 bg-white border border-[#EAE6DF] text-xs focus:outline-none focus:border-black"
               />
             </div>
             <div>
@@ -207,7 +207,7 @@ export default function EmailSignupForm({ redirectTo, onSuccess }: EmailSignupFo
                 value={gstNumber}
                 onChange={(e) => setGstNumber(e.target.value.toUpperCase())}
                 placeholder="22AAAAA0000A1Z5"
-                className="w-full p-2 bg-white border border-[#E8E3DA] font-mono text-xs uppercase focus:outline-none focus:border-black"
+                className="w-full p-2 bg-white border border-[#EAE6DF] font-mono text-xs uppercase focus:outline-none focus:border-black"
               />
             </div>
           </div>
@@ -239,7 +239,7 @@ export default function EmailSignupForm({ redirectTo, onSuccess }: EmailSignupFo
       <button
         type="submit"
         disabled={loading}
-        className="w-full py-3.5 bg-[#1C1C1C] hover:bg-[#B38E5D] text-white text-xs font-bold uppercase tracking-widest transition-colors flex items-center justify-center gap-2 shadow-sm disabled:opacity-50"
+        className="w-full py-3.5 bg-[#141416] hover:bg-[#0F766E] text-white text-xs font-bold uppercase tracking-widest transition-colors flex items-center justify-center gap-2 shadow-sm disabled:opacity-50"
       >
         <span>{loading ? "Creating Account..." : "Create Account & Get 100 Reward Points"}</span>
         <ArrowRight className="w-4 h-4" />

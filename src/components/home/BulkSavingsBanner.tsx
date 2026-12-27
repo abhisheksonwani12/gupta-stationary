@@ -30,7 +30,7 @@ export default function BulkSavingsBanner() {
   );
 
   return (
-    <section className="py-16 sm:py-24 bg-gradient-to-br from-[#F0FDFA] via-[#FFFBEB] to-[#FFF7ED] text-[#18181B] border-y border-[#E8E3DA] relative overflow-hidden">
+    <section className="py-16 sm:py-24 bg-gradient-to-br from-[#F0FDFA] via-[#FFFBEB] to-[#FFF7ED] text-[#18181B] border-y border-[#EAE6DF] relative overflow-hidden">
       <ScrollReveal className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           {/* Left: Concise Value Proposition & Compact Process */}

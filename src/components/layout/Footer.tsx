@@ -37,7 +37,7 @@ export default function Footer() {
   };
 
   return (
-    <footer className="bg-[#FAF8F5] text-[#18181B] pt-12 pb-10 border-t border-[#E8E3DA]">
+    <footer className="bg-[#FAF8F5] text-[#18181B] pt-12 pb-10 border-t border-[#EAE6DF]">
       {/* Main Footer Links */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10">
@@ -190,7 +190,7 @@ export default function Footer() {
               </div>
             ) : (
               <form onSubmit={handleSubscribe} className="space-y-2">
-                <div className="flex rounded-md overflow-hidden border border-[#E8E3DA] bg-white shadow-xs">
+                <div className="flex rounded-md overflow-hidden border border-[#EAE6DF] bg-white shadow-xs">
                   <input
                     type="email"
                     required
@@ -214,7 +214,7 @@ export default function Footer() {
             )}
 
             {/* Loyalty badge */}
-            <div className="pt-2 border-t border-[#E8E3DA]">
+            <div className="pt-2 border-t border-[#EAE6DF]">
               <div className="flex items-center gap-2 text-xs text-[#18181B]">
                 <span className="text-amber-500">★</span>
                 <span className="font-semibold">Loyalty Rewards Program</span>
@@ -227,7 +227,7 @@ export default function Footer() {
         </div>
 
         {/* Legal Links & Policies */}
-        <div className="mt-12 pt-8 border-t border-[#E8E3DA] flex flex-wrap items-center justify-between gap-4 text-[11px] text-[#78716C]">
+        <div className="mt-12 pt-8 border-t border-[#EAE6DF] flex flex-wrap items-center justify-between gap-4 text-[11px] text-[#78716C]">
           <div className="flex flex-wrap items-center gap-4">
             <Link href="/privacy-policy" className="hover:text-teal-700 transition-colors">
               Privacy Policy

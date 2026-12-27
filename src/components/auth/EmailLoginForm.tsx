@@ -69,7 +69,7 @@ export default function EmailLoginForm({ redirectTo, onSuccess }: EmailLoginForm
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             placeholder="name@school.edu or company.com"
-            className="w-full pl-10 pr-3 py-3 bg-[#FAF8F5] border border-[#E8E3DA] text-gray-900 focus:outline-none focus:border-black focus:bg-white transition-colors font-medium"
+            className="w-full pl-10 pr-3 py-3 bg-[#FAF8F5] border border-[#EAE6DF] text-gray-900 focus:outline-none focus:border-black focus:bg-white transition-colors font-medium"
           />
         </div>
       </div>
@@ -81,7 +81,7 @@ export default function EmailLoginForm({ redirectTo, onSuccess }: EmailLoginForm
           </label>
           <Link
             href="/forgot-password"
-            className="text-[#B38E5D] hover:underline font-bold text-[11px]"
+            className="text-[#0F766E] hover:underline font-bold text-[11px]"
           >
             Forgot Password?
           </Link>
@@ -94,7 +94,7 @@ export default function EmailLoginForm({ redirectTo, onSuccess }: EmailLoginForm
             value={password}
             onChange={(e) => setPassword(e.target.value)}
             placeholder="••••••••"
-            className="w-full pl-10 pr-10 py-3 bg-[#FAF8F5] border border-[#E8E3DA] text-gray-900 focus:outline-none focus:border-black focus:bg-white transition-colors"
+            className="w-full pl-10 pr-10 py-3 bg-[#FAF8F5] border border-[#EAE6DF] text-gray-900 focus:outline-none focus:border-black focus:bg-white transition-colors"
           />
           <button
             type="button"
@@ -122,7 +122,7 @@ export default function EmailLoginForm({ redirectTo, onSuccess }: EmailLoginForm
       <button
         type="submit"
         disabled={loading}
-        className="w-full py-3.5 bg-[#1C1C1C] hover:bg-[#B38E5D] text-white text-xs font-bold uppercase tracking-widest transition-colors flex items-center justify-center gap-2 shadow-sm disabled:opacity-50"
+        className="w-full py-3.5 bg-[#141416] hover:bg-[#0F766E] text-white text-xs font-bold uppercase tracking-widest transition-colors flex items-center justify-center gap-2 shadow-sm disabled:opacity-50"
       >
         <span>{loading ? "Authenticating..." : "Sign In with Email"}</span>
         <ArrowRight className="w-4 h-4" />

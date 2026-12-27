@@ -195,7 +195,7 @@ function ShopContent() {
               {hasActiveFilters && (
                 <button
                   onClick={resetFilters}
-                  className="flex items-center gap-1 text-[11px] text-[#967448] hover:underline font-medium"
+                  className="flex items-center gap-1 text-[11px] text-[#0F766E] hover:underline font-medium"
                 >
                   <RotateCcw className="w-3 h-3" />
                   <span>Reset</span>
@@ -275,7 +275,7 @@ function ShopContent() {
 
             {/* Bulk Assistance Box */}
             <div className="p-4 bg-[#FBFBFA] border border-[#EAE6DF] rounded text-xs space-y-1.5">
-              <span className="text-[10px] uppercase font-semibold text-[#967448] tracking-wider block">
+              <span className="text-[10px] uppercase font-semibold text-[#0F766E] tracking-wider block">
                 Wholesale Desk
               </span>
               <p className="text-[#57534E]">
@@ -283,7 +283,7 @@ function ShopContent() {
               </p>
               <Link
                 href="/bulk-orders"
-                className="inline-block pt-1 font-semibold text-[#18181B] hover:text-[#967448]"
+                className="inline-block pt-1 font-semibold text-[#18181B] hover:text-[#0F766E]"
               >
                 Request Custom Quote →
               </Link>
@@ -300,7 +300,7 @@ function ShopContent() {
                 </p>
                 <button
                   onClick={resetFilters}
-                  className="px-5 py-2.5 bg-[#18181B] hover:bg-[#967448] text-white text-xs font-semibold uppercase tracking-wider transition-colors rounded-sm"
+                  className="px-5 py-2.5 bg-[#18181B] hover:bg-[#0F766E] text-white text-xs font-semibold uppercase tracking-wider transition-colors rounded-sm"
                 >
                   Reset Filters
                 </button>

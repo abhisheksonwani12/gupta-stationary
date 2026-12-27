@@ -28,7 +28,7 @@ export default function ReviewsSection() {
   const current = TESTIMONIALS[activeTestimonial];
 
   return (
-    <section className="py-16 sm:py-24 bg-white border-t border-[#E8E3DA]">
+    <section className="py-16 sm:py-24 bg-white border-t border-[#EAE6DF]">
       <ScrollReveal className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center max-w-2xl mx-auto mb-14">
@@ -59,7 +59,7 @@ export default function ReviewsSection() {
               ))}
             </div>
 
-            <h3 className="font-serif text-lg sm:text-2xl font-bold text-[#1C1C1C]">
+            <h3 className="font-serif text-lg sm:text-2xl font-bold text-[#141416]">
               &ldquo;{current.title}&rdquo;
             </h3>
 
@@ -67,7 +67,7 @@ export default function ReviewsSection() {
               &ldquo;{current.comment}&rdquo;
             </p>
 
-            <div className="pt-4 border-t border-[#E8E3DA] flex items-center justify-between">
+            <div className="pt-4 border-t border-[#EAE6DF] flex items-center justify-between">
               <div>
                 <div className="text-sm font-bold text-gray-900 flex items-center gap-1.5">
                   <span>{current.author}</span>
@@ -129,7 +129,7 @@ export default function ReviewsSection() {
         <div className="text-center mt-8">
           <Link
             href="/testimonials"
-            className="text-xs font-bold uppercase tracking-luxury text-[#1C1C1C] hover:text-[#B38E5D] transition-colors border-b border-black pb-1"
+            className="text-xs font-bold uppercase tracking-luxury text-[#141416] hover:text-[#0F766E] transition-colors border-b border-black pb-1"
           >
             Read All 2,847+ Customer Reviews & Ratings →
           </Link>

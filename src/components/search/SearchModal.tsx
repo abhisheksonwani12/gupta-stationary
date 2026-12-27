@@ -51,9 +51,9 @@ export default function SearchModal({ isOpen, onClose }: SearchModalProps) {
 
   return (
     <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex flex-col justify-start items-center p-4 sm:p-6 animate-fadeIn">
-      <div className="w-full max-w-3xl bg-white shadow-2xl border border-[#E8E3DA] mt-12 overflow-hidden flex flex-col max-h-[85vh]">
+      <div className="w-full max-w-3xl bg-white shadow-2xl border border-[#EAE6DF] mt-12 overflow-hidden flex flex-col max-h-[85vh]">
         {/* Search Header */}
-        <div className="p-4 sm:p-6 border-b border-[#E8E3DA] flex items-center justify-between gap-4">
+        <div className="p-4 sm:p-6 border-b border-[#EAE6DF] flex items-center justify-between gap-4">
           <div className="flex items-center flex-1 gap-3">
             <Search className="w-6 h-6 text-[#706E6B]" />
             <input
@@ -78,7 +78,7 @@ export default function SearchModal({ isOpen, onClose }: SearchModalProps) {
           {query.trim() === "" ? (
             <div className="py-4">
               <div className="flex items-center gap-2 text-xs font-semibold text-[#706E6B] tracking-wider uppercase mb-3">
-                <TrendingUp className="w-4 h-4 text-[#B38E5D]" /> Popular Searches
+                <TrendingUp className="w-4 h-4 text-[#0F766E]" /> Popular Searches
               </div>
               <div className="flex flex-wrap gap-2">
                 {[
@@ -93,7 +93,7 @@ export default function SearchModal({ isOpen, onClose }: SearchModalProps) {
                   <button
                     key={term}
                     onClick={() => setQuery(term)}
-                    className="px-3.5 py-1.5 bg-[#FAF8F5] border border-[#E8E3DA] text-xs font-medium hover:border-black transition-colors"
+                    className="px-3.5 py-1.5 bg-[#FAF8F5] border border-[#EAE6DF] text-xs font-medium hover:border-black transition-colors"
                   >
                     {term}
                   </button>
@@ -110,9 +110,9 @@ export default function SearchModal({ isOpen, onClose }: SearchModalProps) {
                   key={product.id}
                   href={`/product/${product.slug}`}
                   onClick={onClose}
-                  className="flex items-center gap-4 py-3 group hover:bg-[#FAF8F5] px-3 transition-colors border border-transparent hover:border-[#E8E3DA]"
+                  className="flex items-center gap-4 py-3 group hover:bg-[#FAF8F5] px-3 transition-colors border border-transparent hover:border-[#EAE6DF]"
                 >
-                  <div className="relative w-16 h-16 bg-gray-100 flex-shrink-0 overflow-hidden border border-[#E8E3DA]">
+                  <div className="relative w-16 h-16 bg-gray-100 flex-shrink-0 overflow-hidden border border-[#EAE6DF]">
                     <img
                       src={product.images?.[0] || "/images/products/classmate_longbook_29x21_1793397538084.jpg"}
                       alt={product.name}
@@ -130,7 +130,7 @@ export default function SearchModal({ isOpen, onClose }: SearchModalProps) {
                         </span>
                       )}
                     </div>
-                    <h4 className="text-sm font-semibold text-gray-900 truncate group-hover:text-[#B38E5D] transition-colors">
+                    <h4 className="text-sm font-semibold text-gray-900 truncate group-hover:text-[#0F766E] transition-colors">
                       {product.name}
                     </h4>
                     <p className="text-xs text-gray-500 truncate">{product.shortDescription}</p>
@@ -157,12 +157,12 @@ export default function SearchModal({ isOpen, onClose }: SearchModalProps) {
         </div>
 
         {/* Search Footer */}
-        <div className="p-4 bg-[#FAF8F5] border-t border-[#E8E3DA] flex items-center justify-between text-xs text-gray-500">
+        <div className="p-4 bg-[#FAF8F5] border-t border-[#EAE6DF] flex items-center justify-between text-xs text-gray-500">
           <span>Press ESC or click outside to close</span>
           <Link
             href={`/shop?q=${encodeURIComponent(query)}`}
             onClick={onClose}
-            className="flex items-center gap-1 font-semibold text-black hover:text-[#B38E5D] transition-colors"
+            className="flex items-center gap-1 font-semibold text-black hover:text-[#0F766E] transition-colors"
           >
             <span>View all products</span>
             <ArrowRight className="w-3.5 h-3.5" />

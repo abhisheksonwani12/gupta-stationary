@@ -40,12 +40,12 @@ export default function TestimonialsPage() {
   return (
     <div className="bg-white min-h-screen">
       {/* Header Banner */}
-      <div className="bg-[#FAF8F5] border-b border-[#E8E3DA] py-14 sm:py-20">
+      <div className="bg-[#FAF8F5] border-b border-[#EAE6DF] py-14 sm:py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center max-w-3xl">
-          <span className="text-xs uppercase tracking-[0.25em] font-bold text-[#B38E5D]">
+          <span className="text-xs uppercase tracking-[0.25em] font-bold text-[#0F766E]">
             Social Proof & Verified Feedback
           </span>
-          <h1 className="font-serif text-3xl sm:text-5xl font-bold uppercase tracking-tight text-[#1C1C1C] mt-2">
+          <h1 className="font-serif text-3xl sm:text-5xl font-bold uppercase tracking-tight text-[#141416] mt-2">
             Customer Success Stories & Ratings
           </h1>
           <p className="text-xs sm:text-sm text-[#706E6B] mt-3 leading-relaxed">
@@ -56,10 +56,10 @@ export default function TestimonialsPage() {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
         {/* Star Rating Summary Cards */}
-        <div className="bg-[#FAF8F5] border border-[#E8E3DA] p-8 sm:p-10 mb-16 shadow-soft">
+        <div className="bg-[#FAF8F5] border border-[#EAE6DF] p-8 sm:p-10 mb-16 shadow-soft">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             {/* Left Big Rating */}
-            <div className="lg:col-span-4 text-center lg:text-left border-b lg:border-b-0 lg:border-r border-[#E8E3DA] pb-6 lg:pb-0 lg:pr-8">
+            <div className="lg:col-span-4 text-center lg:text-left border-b lg:border-b-0 lg:border-r border-[#EAE6DF] pb-6 lg:pb-0 lg:pr-8">
               <div className="font-serif text-5xl sm:text-6xl font-bold text-gray-900">
                 {REVIEW_METRICS.overallRating}
                 <span className="text-2xl text-gray-400 font-normal"> / 5</span>
@@ -74,13 +74,13 @@ export default function TestimonialsPage() {
               </p>
 
               <div className="grid grid-cols-2 gap-3 mt-6 text-center text-xs">
-                <div className="bg-white p-3 border border-[#E8E3DA]">
+                <div className="bg-white p-3 border border-[#EAE6DF]">
                   <div className="text-base font-bold text-emerald-800">
                     {REVIEW_METRICS.wouldRecommend}%
                   </div>
                   <div className="text-[10px] text-gray-500 uppercase">Would Recommend</div>
                 </div>
-                <div className="bg-white p-3 border border-[#E8E3DA]">
+                <div className="bg-white p-3 border border-[#EAE6DF]">
                   <div className="text-base font-bold text-emerald-800">
                     {REVIEW_METRICS.repeatCustomerRate}%
                   </div>
@@ -90,7 +90,7 @@ export default function TestimonialsPage() {
 
               <button
                 onClick={() => setIsModalOpen(true)}
-                className="mt-6 w-full py-3 bg-[#1C1C1C] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#B38E5D] transition-colors"
+                className="mt-6 w-full py-3 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#0F766E] transition-colors"
               >
                 Write a Review (Get 10% Off)
               </button>
@@ -106,7 +106,7 @@ export default function TestimonialsPage() {
                   <div className="flex items-center gap-1 w-14 font-semibold text-gray-700">
                     <span>{b.stars} Star</span>
                   </div>
-                  <div className="flex-1 bg-[#E8E3DA] h-2.5 rounded-full overflow-hidden">
+                  <div className="flex-1 bg-[#EAE6DF] h-2.5 rounded-full overflow-hidden">
                     <div
                       className="bg-amber-400 h-full rounded-full transition-all duration-500"
                       style={{ width: `${b.percent}%` }}
@@ -119,7 +119,7 @@ export default function TestimonialsPage() {
               ))}
 
               {/* Positive Feedback Chips */}
-              <div className="pt-6 border-t border-[#E8E3DA]">
+              <div className="pt-6 border-t border-[#EAE6DF]">
                 <h4 className="text-xs font-bold uppercase tracking-wider text-gray-900 mb-2.5">
                   Most Frequent Mentions:
                 </h4>
@@ -127,7 +127,7 @@ export default function TestimonialsPage() {
                   {REVIEW_METRICS.topTags.map((t) => (
                     <span
                       key={t.tag}
-                      className="px-3 py-1 bg-white border border-[#E8E3DA] text-[11px] font-semibold text-gray-800 flex items-center gap-1"
+                      className="px-3 py-1 bg-white border border-[#EAE6DF] text-[11px] font-semibold text-gray-800 flex items-center gap-1"
                     >
                       <ThumbsUp className="w-3 h-3 text-emerald-600" />
                       <span>{t.tag} ({t.mentions})</span>
@@ -142,18 +142,18 @@ export default function TestimonialsPage() {
         {/* Institutional & Corporate Client Endorsements */}
         <div className="mb-16">
           <div className="text-center max-w-2xl mx-auto mb-10">
-            <span className="text-[11px] uppercase tracking-[0.25em] font-bold text-[#B38E5D]">
+            <span className="text-[11px] uppercase tracking-[0.25em] font-bold text-[#0F766E]">
               Institutional Partners
             </span>
-            <h2 className="font-serif text-2xl sm:text-3xl font-bold uppercase tracking-tight text-[#1C1C1C] mt-1">
+            <h2 className="font-serif text-2xl sm:text-3xl font-bold uppercase tracking-tight text-[#141416] mt-1">
               Trusted by Organizations Across Raipur
             </h2>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {INSTITUTIONAL_REVIEWS.map((inst, idx) => (
-              <div key={idx} className="bg-[#FAF8F5] border border-[#E8E3DA] p-6 space-y-2">
-                <div className="flex items-center gap-1.5 text-[11px] font-bold text-[#B38E5D] uppercase tracking-wider">
+              <div key={idx} className="bg-[#FAF8F5] border border-[#EAE6DF] p-6 space-y-2">
+                <div className="flex items-center gap-1.5 text-[11px] font-bold text-[#0F766E] uppercase tracking-wider">
                   <Building className="w-4 h-4" />
                   <span>{inst.badge}</span>
                 </div>
@@ -167,7 +167,7 @@ export default function TestimonialsPage() {
         {/* Individual Customer Reviews Grid */}
         <div>
           <div className="text-center max-w-2xl mx-auto mb-10">
-            <h2 className="font-serif text-2xl sm:text-3xl font-bold uppercase tracking-tight text-[#1C1C1C]">
+            <h2 className="font-serif text-2xl sm:text-3xl font-bold uppercase tracking-tight text-[#141416]">
               Customer Reviews & Experiences
             </h2>
           </div>
@@ -176,7 +176,7 @@ export default function TestimonialsPage() {
             {TESTIMONIALS.map((review) => (
               <div
                 key={review.id}
-                className="bg-white border border-[#E8E3DA] p-6 flex flex-col justify-between hover:shadow-luxury transition-shadow"
+                className="bg-white border border-[#EAE6DF] p-6 flex flex-col justify-between hover:shadow-luxury transition-shadow"
               >
                 <div className="space-y-3">
                   <div className="flex items-center justify-between">
@@ -220,7 +220,7 @@ export default function TestimonialsPage() {
       {/* Write a Review Modal */}
       {isModalOpen && (
         <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4 animate-fadeIn">
-          <div className="bg-white max-w-lg w-full p-6 sm:p-8 border border-[#E8E3DA] shadow-2xl relative">
+          <div className="bg-white max-w-lg w-full p-6 sm:p-8 border border-[#EAE6DF] shadow-2xl relative">
             <button
               onClick={() => setIsModalOpen(false)}
               className="absolute top-4 right-4 p-1.5 text-gray-400 hover:text-black"
@@ -229,7 +229,7 @@ export default function TestimonialsPage() {
             </button>
 
             <div className="mb-4">
-              <span className="text-[10px] uppercase font-bold text-[#B38E5D] tracking-widest">
+              <span className="text-[10px] uppercase font-bold text-[#0F766E] tracking-widest">
                 Share Your Experience
               </span>
               <h3 className="font-serif text-xl font-bold uppercase text-gray-900">
@@ -279,7 +279,7 @@ export default function TestimonialsPage() {
                       value={formData.name}
                       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                       placeholder="Anmol Sharma"
-                      className="w-full p-2.5 border border-[#E8E3DA] focus:outline-none focus:border-black"
+                      className="w-full p-2.5 border border-[#EAE6DF] focus:outline-none focus:border-black"
                     />
                   </div>
                   <div>
@@ -289,7 +289,7 @@ export default function TestimonialsPage() {
                       value={formData.role}
                       onChange={(e) => setFormData({ ...formData, role: e.target.value })}
                       placeholder="School Teacher, Raipur"
-                      className="w-full p-2.5 border border-[#E8E3DA] focus:outline-none focus:border-black"
+                      className="w-full p-2.5 border border-[#EAE6DF] focus:outline-none focus:border-black"
                     />
                   </div>
                 </div>
@@ -302,7 +302,7 @@ export default function TestimonialsPage() {
                     value={formData.title}
                     onChange={(e) => setFormData({ ...formData, title: e.target.value })}
                     placeholder="Best quality stationery at amazing prices!"
-                    className="w-full p-2.5 border border-[#E8E3DA] focus:outline-none focus:border-black"
+                    className="w-full p-2.5 border border-[#EAE6DF] focus:outline-none focus:border-black"
                   />
                 </div>
 
@@ -314,13 +314,13 @@ export default function TestimonialsPage() {
                     value={formData.comment}
                     onChange={(e) => setFormData({ ...formData, comment: e.target.value })}
                     placeholder="Describe your experience with Instant Stationary products, delivery speed, and customer service..."
-                    className="w-full p-2.5 border border-[#E8E3DA] focus:outline-none focus:border-black"
+                    className="w-full p-2.5 border border-[#EAE6DF] focus:outline-none focus:border-black"
                   />
                 </div>
 
                 <button
                   type="submit"
-                  className="w-full py-3.5 bg-[#1C1C1C] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#B38E5D] transition-colors"
+                  className="w-full py-3.5 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#0F766E] transition-colors"
                 >
                   Submit Verified Review
                 </button>

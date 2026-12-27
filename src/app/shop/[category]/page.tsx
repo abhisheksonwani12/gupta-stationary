@@ -67,7 +67,7 @@ export default function CategoryPage({ params }: CategoryPageProps) {
           <div className="pt-2">
             <Link
               href="/shop"
-              className="inline-block px-6 py-2.5 bg-[#18181B] text-white text-xs font-medium uppercase tracking-wider hover:bg-[#967448] transition-colors rounded-sm"
+              className="inline-block px-6 py-2.5 bg-[#18181B] text-white text-xs font-medium uppercase tracking-wider hover:bg-[#0F766E] transition-colors rounded-sm"
             >
               Browse All Collections
             </Link>
@@ -192,7 +192,7 @@ export default function CategoryPage({ params }: CategoryPageProps) {
             <p className="text-sm text-gray-700">No products found matching this filter.</p>
             <button
               onClick={() => setSelectedSub("all")}
-              className="mt-3 px-4 py-2 bg-[#18181B] text-white text-xs font-medium uppercase tracking-wider hover:bg-[#967448] transition-colors rounded-sm"
+              className="mt-3 px-4 py-2 bg-[#18181B] text-white text-xs font-medium uppercase tracking-wider hover:bg-[#0F766E] transition-colors rounded-sm"
             >
               Reset Filters
             </button>

@@ -34,12 +34,12 @@ export default function ContactPage() {
   return (
     <div className="bg-white min-h-screen">
       {/* Header Banner */}
-      <div className="bg-[#FAF8F5] border-b border-[#E8E3DA] py-14 sm:py-20">
+      <div className="bg-[#FAF8F5] border-b border-[#EAE6DF] py-14 sm:py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center max-w-3xl">
-          <span className="text-xs uppercase tracking-[0.25em] font-bold text-[#B38E5D]">
+          <span className="text-xs uppercase tracking-[0.25em] font-bold text-[#0F766E]">
             Get In Touch
           </span>
-          <h1 className="font-serif text-3xl sm:text-5xl font-bold uppercase tracking-tight text-[#1C1C1C] mt-2">
+          <h1 className="font-serif text-3xl sm:text-5xl font-bold uppercase tracking-tight text-[#141416] mt-2">
             Contact Instant Stationary
           </h1>
           <p className="text-xs sm:text-sm text-[#706E6B] mt-3 leading-relaxed">
@@ -51,8 +51,8 @@ export default function ContactPage() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
         {/* Contact Info Cards */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
-          <div className="bg-[#FAF8F5] border border-[#E8E3DA] p-6 space-y-3">
-            <div className="w-10 h-10 bg-white border border-[#E8E3DA] flex items-center justify-center text-[#B38E5D]">
+          <div className="bg-[#FAF8F5] border border-[#EAE6DF] p-6 space-y-3">
+            <div className="w-10 h-10 bg-white border border-[#EAE6DF] flex items-center justify-center text-[#0F766E]">
               <Phone className="w-5 h-5" />
             </div>
             <h3 className="font-bold text-xs uppercase tracking-wider text-gray-900">
@@ -61,15 +61,15 @@ export default function ContactPage() {
             <p className="text-xs text-gray-600">Best for urgent inquiries & fast ordering.</p>
             <a
               href="tel:8839715995"
-              className="font-bold text-sm text-[#1C1C1C] hover:text-[#B38E5D] block pt-1"
+              className="font-bold text-sm text-[#141416] hover:text-[#0F766E] block pt-1"
             >
               +91 8839715995
             </a>
             <span className="text-[11px] text-gray-400 block">Mon - Sat: 10 AM - 11 PM</span>
           </div>
 
-          <div className="bg-[#FAF8F5] border border-[#E8E3DA] p-6 space-y-3">
-            <div className="w-10 h-10 bg-white border border-[#E8E3DA] flex items-center justify-center text-emerald-600">
+          <div className="bg-[#FAF8F5] border border-[#EAE6DF] p-6 space-y-3">
+            <div className="w-10 h-10 bg-white border border-[#EAE6DF] flex items-center justify-center text-emerald-600">
               <MessageSquare className="w-5 h-5" />
             </div>
             <h3 className="font-bold text-xs uppercase tracking-wider text-gray-900">
@@ -87,8 +87,8 @@ export default function ContactPage() {
             <span className="text-[11px] text-emerald-700 font-medium block">Instant Replies</span>
           </div>
 
-          <div className="bg-[#FAF8F5] border border-[#E8E3DA] p-6 space-y-3">
-            <div className="w-10 h-10 bg-white border border-[#E8E3DA] flex items-center justify-center text-[#B38E5D]">
+          <div className="bg-[#FAF8F5] border border-[#EAE6DF] p-6 space-y-3">
+            <div className="w-10 h-10 bg-white border border-[#EAE6DF] flex items-center justify-center text-[#0F766E]">
               <Mail className="w-5 h-5" />
             </div>
             <h3 className="font-bold text-xs uppercase tracking-wider text-gray-900">
@@ -97,22 +97,22 @@ export default function ContactPage() {
             <p className="text-xs text-gray-600">For formal tender inquiries & GST invoicing.</p>
             <a
               href="mailto:support@instantstationary.com"
-              className="font-bold text-xs text-[#1C1C1C] hover:text-[#B38E5D] block pt-1 truncate"
+              className="font-bold text-xs text-[#141416] hover:text-[#0F766E] block pt-1 truncate"
             >
               support@instantstationary.com
             </a>
             <span className="text-[11px] text-gray-400 block">Response within 24 hours</span>
           </div>
 
-          <div className="bg-[#FAF8F5] border border-[#E8E3DA] p-6 space-y-3">
-            <div className="w-10 h-10 bg-white border border-[#E8E3DA] flex items-center justify-center text-[#B38E5D]">
+          <div className="bg-[#FAF8F5] border border-[#EAE6DF] p-6 space-y-3">
+            <div className="w-10 h-10 bg-white border border-[#EAE6DF] flex items-center justify-center text-[#0F766E]">
               <MapPin className="w-5 h-5" />
             </div>
             <h3 className="font-bold text-xs uppercase tracking-wider text-gray-900">
               Store Location
             </h3>
             <p className="text-xs text-gray-600">Visit our flagship retail & wholesale outlet.</p>
-            <address className="not-italic text-xs text-[#1C1C1C] font-medium pt-1">
+            <address className="not-italic text-xs text-[#141416] font-medium pt-1">
               Mowa, Dubey Colony, Near Durga Temple, Raipur, CG - 492001
             </address>
           </div>
@@ -121,9 +121,9 @@ export default function ContactPage() {
         {/* Form and Map Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start mb-16">
           {/* Left: Contact Form */}
-          <div className="lg:col-span-7 bg-[#FAF8F5] border border-[#E8E3DA] p-8 sm:p-10">
+          <div className="lg:col-span-7 bg-[#FAF8F5] border border-[#EAE6DF] p-8 sm:p-10">
             <div className="mb-6">
-              <span className="text-[10px] uppercase font-bold text-[#B38E5D] tracking-widest">
+              <span className="text-[10px] uppercase font-bold text-[#0F766E] tracking-widest">
                 Send a Message
               </span>
               <h2 className="font-serif text-2xl font-bold uppercase text-gray-900 mt-1">
@@ -143,7 +143,7 @@ export default function ContactPage() {
                 </p>
                 <button
                   onClick={() => setFormSubmitted(false)}
-                  className="mt-2 px-6 py-2 bg-[#1C1C1C] text-white text-xs font-bold uppercase tracking-luxury"
+                  className="mt-2 px-6 py-2 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury"
                 >
                   Send Another Message
                 </button>
@@ -161,7 +161,7 @@ export default function ContactPage() {
                       value={formData.name}
                       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                       placeholder="e.g. Rahul Verma"
-                      className="w-full bg-white border border-[#E8E3DA] p-3 focus:outline-none focus:border-black"
+                      className="w-full bg-white border border-[#EAE6DF] p-3 focus:outline-none focus:border-black"
                     />
                   </div>
                   <div>
@@ -174,7 +174,7 @@ export default function ContactPage() {
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                       placeholder="name@example.com"
-                      className="w-full bg-white border border-[#E8E3DA] p-3 focus:outline-none focus:border-black"
+                      className="w-full bg-white border border-[#EAE6DF] p-3 focus:outline-none focus:border-black"
                     />
                   </div>
                 </div>
@@ -190,7 +190,7 @@ export default function ContactPage() {
                       value={formData.phone}
                       onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                       placeholder="10-digit mobile"
-                      className="w-full bg-white border border-[#E8E3DA] p-3 focus:outline-none focus:border-black"
+                      className="w-full bg-white border border-[#EAE6DF] p-3 focus:outline-none focus:border-black"
                     />
                   </div>
 
@@ -201,7 +201,7 @@ export default function ContactPage() {
                     <select
                       value={formData.subject}
                       onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
-                      className="w-full bg-white border border-[#E8E3DA] p-3 focus:outline-none focus:border-black cursor-pointer"
+                      className="w-full bg-white border border-[#EAE6DF] p-3 focus:outline-none focus:border-black cursor-pointer"
                     >
                       <option value="general">General Inquiry</option>
                       <option value="bulk">Bulk Order & Wholesale</option>
@@ -223,13 +223,13 @@ export default function ContactPage() {
                     value={formData.message}
                     onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                     placeholder="Describe what you need or how we can assist you..."
-                    className="w-full bg-white border border-[#E8E3DA] p-3 focus:outline-none focus:border-black"
+                    className="w-full bg-white border border-[#EAE6DF] p-3 focus:outline-none focus:border-black"
                   />
                 </div>
 
                 <button
                   type="submit"
-                  className="w-full py-4 bg-[#1C1C1C] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#B38E5D] transition-colors flex items-center justify-center gap-2"
+                  className="w-full py-4 bg-[#141416] text-white text-xs font-bold uppercase tracking-luxury hover:bg-[#0F766E] transition-colors flex items-center justify-center gap-2"
                 >
                   <Send className="w-4 h-4" />
                   <span>Send Message</span>
@@ -241,10 +241,10 @@ export default function ContactPage() {
           {/* Right: Store Map & Hours */}
           <div className="lg:col-span-5 space-y-6">
             {/* Interactive Map Visual Mock */}
-            <div className="border border-[#E8E3DA] bg-[#FAF8F5] overflow-hidden">
-              <div className="h-64 bg-[#E8E3DA] relative flex items-center justify-center p-6 text-center">
-                <div className="space-y-2 bg-white/95 p-5 border border-[#1C1C1C] shadow-lg max-w-xs">
-                  <MapPin className="w-6 h-6 text-[#B38E5D] mx-auto" />
+            <div className="border border-[#EAE6DF] bg-[#FAF8F5] overflow-hidden">
+              <div className="h-64 bg-[#EAE6DF] relative flex items-center justify-center p-6 text-center">
+                <div className="space-y-2 bg-white/95 p-5 border border-[#141416] shadow-lg max-w-xs">
+                  <MapPin className="w-6 h-6 text-[#0F766E] mx-auto" />
                   <h4 className="font-bold text-xs uppercase text-gray-900">Instant Stationary</h4>
                   <p className="text-[11px] text-gray-600">
                     Mowa, Dubey Colony, Near Durga Temple, Raipur, Chhattisgarh
@@ -253,7 +253,7 @@ export default function ContactPage() {
                     href="https://maps.google.com/?q=Mowa,Dubey+Colony,Raipur"
                     target="_blank"
                     rel="noreferrer"
-                    className="inline-block pt-1 text-[11px] font-bold text-[#B38E5D] hover:underline uppercase tracking-wider"
+                    className="inline-block pt-1 text-[11px] font-bold text-[#0F766E] hover:underline uppercase tracking-wider"
                   >
                     Open in Google Maps →
                   </a>
@@ -262,8 +262,8 @@ export default function ContactPage() {
             </div>
 
             {/* Operating Hours Box */}
-            <div className="bg-[#1C1C1C] text-white p-6 border border-[#333333] space-y-3 text-xs">
-              <div className="flex items-center gap-2 text-[#B38E5D] font-bold uppercase tracking-wider">
+            <div className="bg-[#141416] text-white p-6 border border-[#333333] space-y-3 text-xs">
+              <div className="flex items-center gap-2 text-[#0F766E] font-bold uppercase tracking-wider">
                 <Clock className="w-4 h-4" />
                 <span>Store Business Hours</span>
               </div>
